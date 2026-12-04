@@ -149,6 +149,8 @@ code. From then on they are ordinary paired devices: send, get, search, assistan
 | Framing | 4-byte length + JSON for control, raw bytes for file data | HTTP, gRPC, Protobuf | JSON is easy to read while learning and debugging; raw bytes keep big files fast. Can move to Protobuf later without changing the flows |
 | One connection per action | Yes (MVP) | Long-lived connection | Simpler failure handling; TLS setup is ~10 ms on a LAN, invisible to the user |
 | Port | TCP 47821 (falls back to a random port, advertised via mDNS) | Fixed port only | A fixed default helps debugging; mDNS tells the peer the real one |
+| Screen casting (phone → laptop) | Android's own screen capture (MediaProjection) → hardware H.264 (+ AAC sound) → our TLS connection → Edge's built-in WebCodecs decoder, drawn full screen | Miracast / Windows "Connect" app, scrcpy-style ADB, MJPEG frames, WebRTC | Nothing third-party: Edge ships with Windows and decodes H.264 in hardware; MediaCodec encodes in hardware, so 1080p60 costs little battery. MJPEG would be ~10× the data and blurrier. WebRTC needs a signalling server and STUN machinery for no gain on one Wi-Fi. ADB needs developer mode and a cable first. Miracast is flaky across Wi-Fi drivers and many laptops can't receive it |
+| Cast quality | Automatic: up to 1080p, 60 fps, 12 Mbit/s; when Wi-Fi can't keep up, frames waiting to be sent are dropped up to the next key frame and the bit rate steps down, then back up | Fixed settings, a picker | Never stutters or builds delay; nothing to choose |
 | Received file names | `.part` while writing, rename after checksum OK; `name (2).ext` if taken | Overwrite | No half-written or silently replaced files |
 
 ## 5. Platform constraints we design around
@@ -164,6 +166,13 @@ code. From then on they are ordinary paired devices: send, get, search, assistan
   user must allow it, or the phone can't connect. The tray app explains this.
 - **Same-network check:** mDNS only works inside one network, so "device not found on
   mDNS" is our signal for "not on the same Wi-Fi" — the hook for the phase 4 internet route.
+
+- **Screen casting:** Android shows its own "Start casting?" confirmation every time (it can't
+  be skipped, and a laptop can only ask the phone to show it); while casting, a notification
+  with Stop is shown. The phone's sound comes along only from apps that allow it (most media
+  apps and Wren do), needs the microphone permission (Android's rule for capturing app
+  sound, though no microphone is used) and Android 10+. When the phone turns, the video is
+  re-created at the new size so a sideways screen fills the laptop.
 
 ## 6. Repository layout
 

@@ -13,6 +13,7 @@ import (
 	"os"
 	"path/filepath"
 	"strings"
+	"sync"
 	"time"
 
 	"github.com/NikhilChinna9579/lan-share/windows/internal/files"
@@ -106,6 +107,9 @@ func (c *Conn) expect(v any, types ...string) error {
 	if typ == "error" {
 		var e protocol.Error
 		json.Unmarshal(raw, &e)
+		if e.Code == "not_allowed" && strings.Contains(e.Message, "cast") {
+			return errors.New(e.Message)
+		}
 		if e.Code == "not_allowed" && strings.Contains(e.Message, "clipboard") {
 			return fmt.Errorf("%s has clipboard sharing turned off (LAN Share's settings there)", c.PeerName)
 		}
@@ -374,3 +378,60 @@ func (c *Conn) RequestClip() (string, error) {
 	}
 	return r.Text, nil
 }
+
+// RequestCast asks a phone to cast its screen here ("Show phone screen"). The phone asks
+// its person first and then connects back with cast_start.
+func (c *Conn) RequestCast() error {
+	if err := c.send(protocol.Message{Type: "cast_request"}); err != nil {
+		return err
+	}
+	return c.expect(nil, "cast_request_ok")
+}
+
+// Cast is a running screen cast from this side (the phone simulator uses it).
+type Cast struct {
+	c   *Conn
+	wmu sync.Mutex
+	// Keys receives a value whenever the laptop asks for a key frame.
+	Keys chan struct{}
+}
+
+// StartCast opens a cast: after cast_ok, write packets with Send until Close.
+func (c *Conn) StartCast(start protocol.CastStart) (*Cast, error) {
+	start.Type = "cast_start"
+	if err := c.send(start); err != nil {
+		return nil, err
+	}
+	if err := c.expect(nil, "cast_ok"); err != nil {
+		return nil, err
+	}
+	c.c.SetDeadline(time.Time{}) // a cast lasts as long as it lasts
+	k := &Cast{c: c, Keys: make(chan struct{}, 1)}
+	go func() {
+		for {
+			typ, _, err := protocol.ReadFrame(c.c)
+			if err != nil {
+				close(k.Keys)
+				return
+			}
+			if typ == "cast_key" {
+				select {
+				case k.Keys <- struct{}{}:
+				default:
+				}
+			}
+		}
+	}()
+	return k, nil
+}
+
+// Send writes one packet.
+func (k *Cast) Send(p protocol.Packet) error {
+	k.wmu.Lock()
+	defer k.wmu.Unlock()
+	return protocol.WritePacket(k.c.c, p)
+}
+
+// Close ends the cast.
+func (k *Cast) Close() error { return k.c.Close() }
+

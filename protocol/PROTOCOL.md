@@ -182,6 +182,35 @@ hidden or system file, a folder, or a file that isn't there). Only files directl
 the requested folder can be fetched. A device whose user turned browsing off answers
 `list_request` and `fetch_request` with `error` `not_allowed`.
 
+### Screen casting (phone → laptop)
+
+| Type | Direction | Fields |
+| --- | --- | --- |
+| `cast_request` | laptop → phone | — ("Show phone screen"). The phone asks its person with Android's own "Start casting?" confirmation, then connects back with `cast_start`. Reply `cast_request_ok`, or `error` `not_allowed` |
+| `cast_start` | phone → laptop | `w`, `h` (video size, pixels), `fps`, `audio` (`"aac"` or `""` for none), `rate` (Hz), `channels` |
+| `cast_ok` | laptop → phone | — then the stream below, until either side closes. Refused: `error` `not_allowed` |
+| `cast_key` | laptop → phone, during the stream | — please send a key frame soon (a viewer just opened, or it fell behind) |
+
+After `cast_ok` the phone sends **packets** (not frames) and the laptop may still send `cast_key` frames:
+
+```
++-----------+------------+--------------------+---------------------+-------------------+
+| kind: u8  | flags: u8  | length: uint32, BE | time: int64, BE, µs | payload, `length` |
++-----------+------------+--------------------+---------------------+-------------------+
+```
+
+| Kind | Payload | Flags |
+| --- | --- | --- |
+| 1 video | H.264, Annex B (start codes) | bit 0 key frame, bit 1 codec config (SPS + PPS) |
+| 2 audio | AAC-LC, raw (no ADTS) | bit 1 codec config (AudioSpecificConfig) |
+| 3 size | JSON `{"w":…, "h":…}`: the video changes size (the phone turned); new codec config follows | — |
+| 4 still here | — (sent at least every 2 s, so the 15 s idle timeout never ends a still screen) | — |
+
+- Maximum payload: 8 MiB. Larger → protocol error, close.
+- A codec config always comes before the first frame of its kind, and again after a size change.
+- Times are the phone's capture times, for keeping sound and picture together.
+- One cast at a time per laptop: a new `cast_start` ends the previous one.
+
 ## 6. Error codes
 
 `version`, `unknown_type`, `bad_frame`, `not_trusted`, `bad_folder`, `not_found`, `not_allowed`, `checksum`,

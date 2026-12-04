@@ -22,6 +22,12 @@ func openWindow(url, _ string) error {
 	return nil
 }
 
+// openCastWindow: elsewhere (tests), the viewer is opened by the test itself.
+func openCastWindow(url string) error {
+	fmt.Println("Cast viewer:", url)
+	return nil
+}
+
 var errUnsupported = errors.New("only available on Windows")
 
 func pickFiles() ([]string, error) { return nil, errUnsupported }

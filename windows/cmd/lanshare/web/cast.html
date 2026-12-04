@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Phone screen · LAN Share</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; font: 14px "Segoe UI", system-ui, sans-serif; color: #e8edf3; }
+  canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; object-fit: contain; display: block; }
+  #bar { position: fixed; top: 0; left: 0; right: 0; display: flex; align-items: center; gap: 10px; padding: 10px 14px;
+    background: linear-gradient(#000c, #0000); transition: opacity .3s; z-index: 2; }
+  #bar.hide { opacity: 0; pointer-events: none; }
+  #bar .grow { flex: 1; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  button { font: inherit; color: #fff; background: #ffffff26; border: 0; border-radius: 99px; padding: 8px 16px; cursor: pointer; }
+  button:hover { background: #ffffff40; }
+  button.stop { background: #e5484d; }
+  #msg { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+    text-align: center; padding: 24px; z-index: 1; }
+  #msg .big { font-size: 22px; font-weight: 600; }
+  #msg .small { color: #9fb0c2; max-width: 460px; line-height: 1.45; }
+  .gone { display: none !important; }
+</style>
+</head>
+<body>
+<canvas id="screen" width="16" height="9"></canvas>
+<div id="msg"><div class="big" id="msgBig">Waiting for your phone…</div>
+  <div class="small" id="msgSmall">On the phone: pull down Quick Settings and tap <b>Cast to laptop</b>, or open LAN Share and tap the cast button beside this laptop.</div></div>
+<div id="bar"><div class="grow" id="title">Phone screen</div>
+  <button id="soundBtn" class="gone" title="Sound on this laptop">🔊 Sound</button>
+  <button id="fullBtn" title="Full screen (F, or double-click)">⛶ Full screen</button>
+  <button id="stopBtn" class="stop gone" title="Stop casting (the phone stops too)">Stop casting</button></div>
+<script>
+"use strict";
+// The phone's screen: packets from /api/cast/stream (PROTOCOL.md §5, Screen casting),
+// decoded by the browser's own hardware decoders (WebCodecs) and drawn full screen.
+const token = new URLSearchParams(location.hash.slice(1)).get("t") || "";
+const $ = (id) => document.getElementById(id);
+const canvas = $("screen"), g = canvas.getContext("2d", { alpha: false, desynchronized: true });
+const stats = window.castStats = { packets: 0, video: 0, decoded: 0, audio: 0, played: 0, keys: 0, errors: 0, w: 0, h: 0, codec: "", casting: false };
+
+function post(path) { return fetch(path, { method: "POST", headers: { "X-Token": token, "Content-Type": "application/json" }, body: "{}" }).catch(() => {}); }
+function show(big, small) {
+  $("msg").classList.toggle("gone", !big);
+  if (big) { $("msgBig").textContent = big; $("msgSmall").innerHTML = small || ""; }
+}
+
+// ---------- the bar: shows on mouse move, hides after a moment
+let barTimer = 0;
+function wake() { $("bar").classList.remove("hide"); clearTimeout(barTimer); barTimer = setTimeout(() => { if (stats.casting) $("bar").classList.add("hide"); }, 2500); }
+document.addEventListener("mousemove", wake);
+function toggleFull() { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(() => {}); }
+document.addEventListener("dblclick", toggleFull);
+document.addEventListener("keydown", (e) => { if (e.key === "f" || e.key === "F") toggleFull(); });
+$("fullBtn").onclick = toggleFull;
+$("stopBtn").onclick = () => post("/api/cast/stop");
+
+// ---------- video: H.264 (Annex B) → VideoDecoder → canvas
+let decoder = null, videoCfg = null, codec = "", needKey = true, lastKeyAsk = 0;
+
+function nalUnits(b) { // [type, start] of each NAL unit after a start code
+  const out = [];
+  for (let i = 0; i + 3 < b.length; i++) {
+    if (b[i] === 0 && b[i + 1] === 0 && (b[i + 2] === 1 || (b[i + 2] === 0 && b[i + 3] === 1))) {
+      const s = i + (b[i + 2] === 1 ? 3 : 4);
+      out.push([b[s] & 31, s]); i = s;
+    }
+  }
+  return out;
+}
+function codecOf(cfg) { // "avc1.PPCCLL" from the SPS
+  const sps = nalUnits(cfg).find((n) => n[0] === 7);
+  if (!sps) return "avc1.42e01f";
+  const s = sps[1], hex = (x) => x.toString(16).padStart(2, "0");
+  return "avc1." + hex(cfg[s + 1]) + hex(cfg[s + 2]) + hex(cfg[s + 3]);
+}
+function askKey() { const now = performance.now(); if (now - lastKeyAsk > 700) { lastKeyAsk = now; stats.keys++; post("/api/cast/key"); } }
+
+function newDecoder() {
+  if (decoder && decoder.state !== "closed") try { decoder.close(); } catch (e) {}
+  decoder = new VideoDecoder({
+    output: (frame) => {
+      if (canvas.width !== frame.displayWidth || canvas.height !== frame.displayHeight) {
+        canvas.width = frame.displayWidth; canvas.height = frame.displayHeight;
+        stats.w = frame.displayWidth; stats.h = frame.displayHeight;
+      }
+      g.drawImage(frame, 0, 0);
+      frame.close();
+      stats.decoded++;
+      if (stats.decoded === 1 || !$("msg").classList.contains("gone")) show("");
+    },
+    error: (e) => { // start over from the next key frame (at most every 0.7 s)
+      stats.errors++; console.warn("video decoder:", e);
+      const now = performance.now();
+      if (now - (newDecoder.last || 0) > 700 && videoCfg) { newDecoder.last = now; setTimeout(() => { newDecoder(); needKey = true; askKey(); }, 0); }
+    },
+  });
+  // (the browser uses the graphics chip's decoder when it has one; "prefer-hardware" would fail without one)
+  decoder.configure({ codec, optimizeForLatency: true });
+}
+
+function video(p) {
+  if (p.flags & 2) { // codec config: (re)start the decoder
+    videoCfg = p.data; codec = stats.codec = codecOf(p.data);
+    newDecoder(); needKey = true;
+    return;
+  }
+  if (!decoder || decoder.state !== "configured") return;
+  const key = (p.flags & 1) !== 0;
+  if (!key && (needKey || decoder.decodeQueueSize > 6)) { // behind: skip to the next key frame
+    if (!needKey) { needKey = true; askKey(); }
+    return;
+  }
+  if (key) needKey = false;
+  let data = p.data;
+  if (key && !nalUnits(data.subarray(0, 64)).some((n) => n[0] === 7)) { // key frames carry SPS + PPS
+    data = new Uint8Array(videoCfg.length + p.data.length); data.set(videoCfg); data.set(p.data, videoCfg.length);
+  }
+  stats.video++;
+  try { decoder.decode(new EncodedVideoChunk({ type: key ? "key" : "delta", timestamp: p.time, data })); }
+  catch (e) { stats.errors++; needKey = true; askKey(); }
+}
+
+// ---------- sound: AAC → AudioDecoder → Web Audio, kept ~0.1 s behind so it stays in step
+let adec = null, actx = null, playAt = 0, soundOn = true;
+const RATES = [96000, 88200, 64000, 48000, 44100, 32000, 24000, 22050, 16000, 12000, 11025, 8000, 7350];
+$("soundBtn").onclick = () => { soundOn = !soundOn; $("soundBtn").textContent = soundOn ? "🔊 Sound" : "🔇 Muted"; if (actx) actx.resume(); };
+
+function audio(p) {
+  if (p.flags & 2) { // AudioSpecificConfig
+    const asc = p.data, rate = RATES[((asc[0] & 7) << 1) | (asc[1] >> 7)] || 48000, ch = (asc[1] >> 3) & 15 || 2;
+    if (adec && adec.state !== "closed") try { adec.close(); } catch (e) {}
+    if (!actx || actx.sampleRate !== rate) { if (actx) actx.close(); actx = new AudioContext({ latencyHint: "interactive", sampleRate: rate }); }
+    playAt = 0;
+    adec = new AudioDecoder({
+      output: (d) => {
+        stats.played++;
+        if (soundOn && actx.state === "running") {
+          const buf = actx.createBuffer(d.numberOfChannels, d.numberOfFrames, d.sampleRate);
+          for (let c = 0; c < d.numberOfChannels; c++) {
+            const plane = new Float32Array(d.numberOfFrames);
+            d.copyTo(plane, { planeIndex: c, format: "f32-planar" });
+            buf.copyToChannel(plane, c);
+          }
+          const now = actx.currentTime;
+          if (playAt < now + 0.02 || playAt > now + 0.4) playAt = now + 0.1; // (re)start ~0.1 s ahead
+          const src = actx.createBufferSource(); src.buffer = buf; src.connect(actx.destination); src.start(playAt);
+          playAt += buf.duration;
+        }
+        d.close();
+      },
+      error: (e) => { stats.errors++; console.warn("audio decoder:", e); },
+    });
+    adec.configure({ codec: "mp4a.40.2", sampleRate: rate, numberOfChannels: ch, description: asc });
+    actx.resume().catch(() => {});
+    $("soundBtn").classList.remove("gone");
+    return;
+  }
+  if (!adec || adec.state !== "configured") return;
+  stats.audio++;
+  try { adec.decode(new EncodedAudioChunk({ type: "key", timestamp: p.time, data: p.data })); } catch (e) { stats.errors++; }
+}
+document.addEventListener("click", () => actx && actx.resume()); // if the browser held sound back until a click
+
+// ---------- the stream
+async function refreshTitle() {
+  try {
+    const r = await fetch("/api/state", { headers: { "X-Token": token } });
+    const s = await r.json();
+    stats.casting = !!s.cast;
+    $("title").textContent = s.cast ? `${s.cast.name}'s screen` : "Phone screen";
+    document.title = s.cast ? `${s.cast.name} · LAN Share` : "Phone screen · LAN Share";
+    $("stopBtn").classList.toggle("gone", !s.cast);
+    if (!s.cast) show("Not casting right now", "On the phone: pull down Quick Settings and tap <b>Cast to laptop</b>, or open LAN Share and tap the cast button beside this laptop.");
+    else if (!stats.decoded) show(`Connecting to ${s.cast.name}…`, "");
+  } catch (e) {}
+}
+
+function packet(p) {
+  stats.packets++;
+  if (p.kind === 1) video(p);
+  else if (p.kind === 2) audio(p);
+  else if (p.kind === 3) { // a new cast, or the phone turned: wait for the new config
+    stats.decoded = 0; needKey = true; refreshTitle(); wake();
+  }
+}
+
+async function run() {
+  for (;;) {
+    try {
+      refreshTitle();
+      const r = await fetch("/api/cast/stream", { headers: { "X-Token": token } });
+      if (!r.ok) throw new Error(r.status);
+      const reader = r.body.getReader();
+      let buf = new Uint8Array(0);
+      for (;;) {
+        const { value, done } = await reader.read();
+        if (done) break;
+        if (buf.length) { const b = new Uint8Array(buf.length + value.length); b.set(buf); b.set(value, buf.length); buf = b; } else buf = value;
+        let off = 0;
+        while (buf.length - off >= 14) {
+          const dv = new DataView(buf.buffer, buf.byteOffset + off);
+          const len = dv.getUint32(2);
+          if (buf.length - off < 14 + len) break;
+          packet({ kind: buf[off], flags: buf[off + 1], time: Number(dv.getBigInt64(6)), data: buf.subarray(off + 14, off + 14 + len) });
+          off += 14 + len;
+        }
+        buf = off ? buf.slice(off) : buf;
+      }
+    } catch (e) { console.warn("stream:", e); }
+    show("Lost the laptop app", "Trying again…");
+    await new Promise((r) => setTimeout(r, 1000));
+  }
+}
+setInterval(refreshTitle, 3000);
+wake();
+run();
+</script>
+</body>
+</html>

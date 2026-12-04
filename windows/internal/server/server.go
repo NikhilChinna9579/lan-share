@@ -93,6 +93,12 @@ type Server struct {
 	// Approve, if set, is asked before accepting files and may block until the person
 	// answers (the sender waits up to a minute). false declines them.
 	Approve func(peerID, from string, offer protocol.FileOffer) bool
+	// OnCast, if set, takes a phone's screen cast (cast_start): it reads the stream until
+	// it ends and returns. Without it casts are refused.
+	OnCast func(peerID, from string, start protocol.CastStart, stream *CastStream)
+	// OnCastRequest, if set, answers cast_request (a laptop asking this device to cast):
+	// false refuses. Phones (and the phone simulator) set it.
+	OnCastRequest func(peerID, from string) bool
 
 	mu         sync.Mutex
 	pairCode   string
@@ -292,6 +298,28 @@ func (s *Server) handle(c *tls.Conn) {
 			} else {
 				err = protocol.WriteFrame(conn, protocol.MkdirOK{Type: "mkdir_ok", Name: name})
 			}
+		case "cast_start":
+			var start protocol.CastStart
+			if json.Unmarshal(raw, &start) != nil || start.W <= 0 || start.H <= 0 {
+				protocol.WriteFrame(conn, protocol.Error{Type: "error", Code: "bad_frame", Message: "cast_start needs a size"})
+				return
+			}
+			if s.OnCast == nil {
+				protocol.WriteFrame(conn, protocol.Error{Type: "error", Code: "not_allowed", Message: s.Name + " can't show casts"})
+				return
+			}
+			if protocol.WriteFrame(conn, protocol.Message{Type: "cast_ok"}) != nil {
+				return
+			}
+			st := &CastStream{conn: conn, raw: c}
+			s.OnCast(peerID, peer.Name, start, st)
+			return // the stream used up the connection
+		case "cast_request":
+			if s.OnCastRequest == nil || !s.OnCastRequest(peerID, peer.Name) {
+				err = protocol.WriteFrame(conn, protocol.Error{Type: "error", Code: "not_allowed", Message: s.Name + " can't cast its screen"})
+				break
+			}
+			err = protocol.WriteFrame(conn, protocol.Message{Type: "cast_request_ok"})
 		case "file_offer":
 			var offer protocol.FileOffer
 			if json.Unmarshal(raw, &offer) != nil {
@@ -617,3 +645,25 @@ func (i *idleConn) Write(p []byte) (int, error) {
 	i.c.SetDeadline(time.Now().Add(idleTimeout))
 	return i.c.Write(p)
 }
+
+// CastStream is a phone's screen cast after cast_ok: packets from the phone, and
+// cast_key requests back to it.
+type CastStream struct {
+	conn io.ReadWriter
+	raw  net.Conn
+	wmu  sync.Mutex
+}
+
+// Next returns the next packet; an error ends the cast.
+func (c *CastStream) Next() (protocol.Packet, error) { return protocol.ReadPacket(c.conn) }
+
+// RequestKey asks the phone for a key frame soon (a viewer opened, or fell behind).
+func (c *CastStream) RequestKey() error {
+	c.wmu.Lock()
+	defer c.wmu.Unlock()
+	return protocol.WriteFrame(c.conn, protocol.Message{Type: "cast_key"})
+}
+
+// Close ends the cast (the phone stops).
+func (c *CastStream) Close() error { return c.raw.Close() }
+

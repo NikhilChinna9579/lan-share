@@ -75,6 +75,9 @@ jobs:
         run: npm install --no-save playwright@1.48.2 && npx playwright install --with-deps chromium
       - name: Run
         run: timeout 320 node windows/e2e/e2e.js /tmp/lanshare /tmp/fakephone e2e-out
+      - name: Screen casting (phone simulator → viewer, decoded by Chrome)
+        if: always()
+        run: timeout 150 node windows/e2e/cast.js /tmp/lanshare /tmp/fakephone e2e-out/cast
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -126,6 +129,10 @@ jobs:
       - name: Run
         shell: bash
         run: node windows/e2e/e2e.js C:/lst/lanshare.exe C:/lst/fakephone.exe e2e-out-win
+      - name: Screen casting on real Windows (decoded by Chrome, as Edge does)
+        if: always()
+        shell: bash
+        run: node windows/e2e/cast.js C:/lst/lanshare.exe C:/lst/fakephone.exe e2e-out-win/cast
       - name: Install and uninstall on real Windows
         shell: bash
         timeout-minutes: 3
@@ -154,8 +161,8 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.11.1"
-      - name: Build debug APK and run unit tests (voice command parser)
-        run: gradle --no-daemon assembleDebug
+      - name: Build debug APK and run unit tests (screen casting logic)
+        run: gradle --no-daemon assembleDebug testDebugUnitTest
       # Signed release APK: only when the signing key is set up as repository secrets.
       - name: Build signed release APK
         env:

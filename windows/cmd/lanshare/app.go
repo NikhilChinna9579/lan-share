@@ -38,6 +38,7 @@ type app struct {
 	folders                *files.Folders
 	tracker                *presence.Tracker
 	srv                    *server.Server
+	cast                   *caster
 	node                   *mdns.Node
 	host                   string
 	port                   int
@@ -202,6 +203,10 @@ func (a *app) start() error {
 		AllowBrowse: func() bool { a.mu.Lock(); defer a.mu.Unlock(); return !a.settings.NoBrowse },
 		Approve:     a.approve, PartialDir: filepath.Join(a.dataDir, "partial"),
 		OnClip: a.clipFromPhone, ClipText: a.clipForPhone}
+	a.cast = newCaster()
+	a.cast.changed = a.hub.changed
+	a.cast.open = a.showCastWindow
+	a.srv.OnCast = a.cast.run
 	go xfer.CleanPartials(a.srv.PartialDir)
 	ln, err := net.Listen("tcp", fmt.Sprintf(":%d", *flagPort))
 	if err != nil {
@@ -567,6 +572,20 @@ func (a *app) stop() {
 }
 
 func (a *app) uiURL() string { return fmt.Sprintf("http://127.0.0.1:%d/#t=%s", a.apiPort, a.token) }
+
+// castURL is the viewer window for a phone's screen.
+func (a *app) castURL() string { return fmt.Sprintf("http://127.0.0.1:%d/cast#t=%s", a.apiPort, a.token) }
+
+// showCastWindow opens the viewer when a phone starts casting (full screen, sound allowed).
+func (a *app) showCastWindow() {
+	if *flagNoWindow {
+		fmt.Println("Cast viewer:", a.castURL()) // (tests open it themselves)
+		return
+	}
+	if err := openCastWindow(a.castURL()); err != nil {
+		log.Printf("could not open the cast window: %v", err)
+	}
+}
 
 func (a *app) showWindow() {
 	if a.hub.clients() > 0 {
@@ -1067,6 +1086,7 @@ func (a *app) stateJSON() []byte {
 			"clipPopup": clipPopupSupported,
 		},
 		"clipIn":    a.clipIn,
+		"cast":      a.cast.state(),
 		"clipOut":   a.clipOut,
 		"approvals": orEmpty(a.approvals),
 		"devices":   orEmpty(devs),

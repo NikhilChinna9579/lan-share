@@ -149,6 +149,10 @@ class PhoneServer(private val ctx: Context, private val myName: String, private 
                     conn.send(r)
                     Log.i("LanShare", "clipboard asked for by ${peer!!.name}: " + if (text != null) "${text.length} chars" else why)
                 }
+                "cast_request" -> { // the laptop's "Show phone screen": ask the person here
+                    conn.send(JSONObject().put("type", "cast_request_ok"))
+                    CastService.asked(ctx, peer!!)
+                }
                 "search_request" -> if (browsable()) {
                     val arr = JSONArray()
                     SharedFolders.search(ctx, msg.optString("query")).forEach { h ->

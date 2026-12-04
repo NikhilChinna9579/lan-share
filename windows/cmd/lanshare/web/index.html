@@ -216,6 +216,7 @@
     <symbol id="i-battery" viewBox="0 0 24 24"><path d="M15.67 4H14V2h-4v2H8.33C7.6 4 7 4.6 7 5.33v15.33C7 21.4 7.6 22 8.33 22h7.33c.74 0 1.34-.6 1.34-1.33V5.33C17 4.6 16.4 4 15.67 4z"/></symbol>
     <symbol id="i-charging" viewBox="0 0 24 24"><path d="M15.67 4H14V2h-4v2H8.33C7.6 4 7 4.6 7 5.33v15.33C7 21.4 7.6 22 8.33 22h7.33c.74 0 1.34-.6 1.34-1.33V5.33C17 4.6 16.4 4 15.67 4zM11 20v-5.5H9L13 7v5.5h2L11 20z"/></symbol>
     <symbol id="i-open" viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></symbol>
+    <symbol id="i-cast" viewBox="0 0 24 24"><path d="M21 3H3c-1.1 0-2 .9-2 2v3h2V5h18v14h-7v2h7c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM1 18v3h3c0-1.66-1.34-3-3-3zm0-4v2c2.76 0 5 2.24 5 5h2c0-3.87-3.13-7-7-7zm0-4v2c4.97 0 9 4.03 9 9h2c0-6.08-4.93-11-11-11z"/></symbol>
     <symbol id="i-qr" viewBox="0 0 24 24"><path d="M3 11h8V3H3v8zm2-6h4v4H5V5zM3 21h8v-8H3v8zm2-6h4v4H5v-4zM13 3v8h8V3h-8zm6 6h-4V5h4v4zm0 10h2v2h-2zm-6-6h2v2h-2zm2 2h2v2h-2zm-2 2h2v2h-2zm2 2h2v2h-2zm2-2h2v2h-2zm0-4h2v2h-2zm2 2h2v2h-2z"/></symbol>
   </defs>
 </svg>
@@ -294,6 +295,11 @@ function render() {
 
   // Banners: problems worth fixing, with the fix right there.
   let b = "";
+  if (S.cast) {
+    b += `<div class="banner">${icon("cast")}<div class="grow"><b>Showing ${esc(S.cast.name)}'s screen</b>
+      <p>${S.cast.w}×${S.cast.h}${S.cast.sound ? " · with sound" : ""}${S.cast.viewers ? "" : " · the viewer window is closed"}</p>
+      <button class="btn" data-act="castopen">${S.cast.viewers ? "Show the window" : "Open the window"}</button> <button class="btn ghost" data-act="caststop">Stop casting</button></div></div>`;
+  }
   for (const d of S.devices.filter((d) => d.cantReachUs && d.status === "online")) {
     b += `<div class="banner warn">${icon("shield")}<div class="grow"><b>${esc(d.name)} can't connect to this laptop</b>
       <p>This laptop can reach the phone, but not the other way round. Windows Firewall is almost certainly blocking LAN Share.</p>
@@ -384,6 +390,7 @@ function render() {
         <button class="btn tonal" data-act="send" data-id="${d.id}" ${d.status === "online" ? "" : "disabled"}>${icon("send")}<span class="lbl">Send</span></button>
         <button class="btn tonal" data-act="browse" data-id="${d.id}" ${d.status === "online" ? "" : "disabled"} title="Browse ${esc(d.name)}'s files">${icon("folder")}<span class="lbl">Browse</span></button>
         <button class="iconbtn" data-act="get" data-id="${d.id}" ${d.status === "online" ? "" : "disabled"} title="Get files from ${esc(d.name)}">${icon("down")}</button>
+        <button class="iconbtn" data-act="castreq" data-id="${d.id}" ${d.status === "online" ? "" : "disabled"} title="Show ${esc(d.name)}'s screen here">${icon("cast")}</button>
         <button class="iconbtn" data-act="devmenu" data-id="${d.id}" title="More">${icon("more")}</button></div>`;
     }).join("") + `<div class="center"><button class="btn ghost" data-act="pair">${icon("add")}Pair another phone</button></div>`;
   }
@@ -475,6 +482,7 @@ function renderModalNow() {
     el.innerHTML = head(esc(d.name)) + `<div class="rows">
       <button class="r" data-act="send" data-id="${d.id}" ${d.status === "online" ? "" : "disabled"}><span class="ic">${icon("send")}</span><span class="grow">Send files</span></button>
       <button class="r" data-act="get" data-id="${d.id}" ${d.status === "online" ? "" : "disabled"}><span class="ic">${icon("down")}</span><span class="grow">Browse this phone's files</span></button>
+      <button class="r" data-act="castreq" data-id="${d.id}" ${d.status === "online" ? "" : "disabled"}><span class="ic">${icon("cast")}</span><span class="grow"><div>Show this phone's screen</div><div class="t2">Full screen here, with sound. The phone asks you to confirm</div></span></button>
       <button class="r" data-act="pastefrom" data-id="${d.id}" ${d.status === "online" ? "" : "disabled"}><span class="ic">${icon("clip")}</span><span class="grow"><div>Paste from this phone</div><div class="t2">Gets what's copied there (LAN Share must be open on the phone)</div></span></button>
       <button class="r" data-act="forget" data-id="${d.id}"><span class="ic" style="background:var(--bad-soft);color:var(--bad)">${icon("close")}</span><span class="grow">Forget this phone</span></button></div>`;
   }
@@ -657,6 +665,14 @@ document.addEventListener("click", async (ev) => {
       case "toggleclip": return api("/api/settings", {clip: !S.me.clip});
       case "clipcopy": await api("/api/clip/again", {}); return toast("Copied. Paste with Ctrl+V.");
       case "clipopen": await api("/api/clip/open", {}); return toast("Opened in your browser.");
+      case "castreq": {
+        const d = S.devices.find((x) => x.id === t.dataset.id);
+        closeModal();
+        await api("/api/cast/request", {device: t.dataset.id});
+        return toast(`Asked ${d ? d.name : "the phone"}. Tap Start now on the phone, and its screen opens here.`);
+      }
+      case "castopen": return api("/api/cast/open", {});
+      case "caststop": return api("/api/cast/stop", {});
       case "pastefrom": {
         const d = S.devices.find((x) => x.id === t.dataset.id);
         closeModal();

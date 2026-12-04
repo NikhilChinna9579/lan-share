@@ -22,6 +22,9 @@ import (
 //go:embed web/index.html
 var indexHTML []byte
 
+//go:embed web/cast.html
+var castHTML []byte
+
 // ---------------------------------------------------------------- live updates
 
 // hub pushes the whole app state to every open window whenever something changes
@@ -142,6 +145,35 @@ func serveAPI(a *app, ln net.Listener) {
 		}
 	})
 
+	// Screen casting: the viewer page, its stream, and the buttons.
+	mux.HandleFunc("/cast", func(w http.ResponseWriter, r *http.Request) {
+		w.Header().Set("Content-Type", "text/html; charset=utf-8")
+		w.Header().Set("Cache-Control", "no-store")
+		w.Header().Set("Content-Security-Policy", "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'")
+		w.Write(castHTML)
+	})
+	mux.HandleFunc("/api/cast/stream", func(w http.ResponseWriter, r *http.Request) {
+		if !a.authorized(r) {
+			http.Error(w, "forbidden", http.StatusForbidden)
+			return
+		}
+		a.cast.serveStream(w, r, a.quit)
+	})
+	h("/api/cast/stop", func(*http.Request) (any, error) { a.cast.stop(); return nil, nil })
+	h("/api/cast/open", func(*http.Request) (any, error) { a.showCastWindow(); return nil, nil })
+	h("/api/cast/key", func(*http.Request) (any, error) { return nil, a.cast.keyFrame() })
+	h("/api/cast/request", func(r *http.Request) (any, error) { // "Show phone screen"
+		var in struct{ Device string }
+		if err := json.NewDecoder(r.Body).Decode(&in); err != nil {
+			return nil, err
+		}
+		c, _, err := a.dial(in.Device)
+		if err != nil {
+			return nil, err
+		}
+		defer c.Close()
+		return nil, c.RequestCast()
+	})
 	h("/api/ping", func(*http.Request) (any, error) { return nil, nil })
 	h("/api/state", func(*http.Request) (any, error) { return json.RawMessage(a.stateJSON()), nil })
 	h("/api/show", func(*http.Request) (any, error) { a.showWindow(); return nil, nil })
@@ -537,7 +569,7 @@ func (a *app) authorized(r *http.Request) bool {
 		return false
 	}
 	// Changes only by POST, so a link can't trigger anything.
-	return r.Method == http.MethodPost || r.URL.Path == "/api/events" || r.URL.Path == "/api/state" ||
+	return r.Method == http.MethodPost || r.URL.Path == "/api/events" || r.URL.Path == "/api/state" || r.URL.Path == "/api/cast/stream" ||
 		strings.HasPrefix(r.URL.Path, "/api/remote/")
 }
 

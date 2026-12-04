@@ -39,6 +39,29 @@ func openWindow(url, dataDir string) error {
 	return exec.Command("rundll32", "url.dll,FileProtocolHandler", url).Start()
 }
 
+// openCastWindow shows a phone's screen in its own full-screen Edge window. Its own profile
+// makes it its own browser process, so sound may start without a click and closing it
+// leaves the main window alone. Esc leaves full screen; closing it keeps the cast going
+// until Stop.
+func openCastWindow(url string) error {
+	for _, base := range []string{os.Getenv("ProgramFiles(x86)"), os.Getenv("ProgramFiles"), os.Getenv("LocalAppData")} {
+		if base == "" {
+			continue
+		}
+		edge := filepath.Join(base, "Microsoft", "Edge", "Application", "msedge.exe")
+		if _, err := os.Stat(edge); err != nil {
+			continue
+		}
+		profile := filepath.Join(os.Getenv("LocalAppData"), "LanShare", "cast")
+		cmd := exec.Command(edge, "--app="+url, "--user-data-dir="+profile, "--start-fullscreen",
+			"--autoplay-policy=no-user-gesture-required", "--no-first-run", "--no-default-browser-check",
+			"--disable-features=Translate,msEdgeSidebarV2", "--window-size=1280,720")
+		cmd.Dir = os.TempDir()
+		return cmd.Start()
+	}
+	return exec.Command("rundll32", "url.dll,FileProtocolHandler", url).Start()
+}
+
 // powershell runs a short script without flashing a console window.
 func powershell(script string) (string, error) {
 	cmd := exec.Command("powershell", "-NoProfile", "-NonInteractive", "-STA", "-Command",

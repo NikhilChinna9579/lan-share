@@ -387,6 +387,16 @@ class MainActivity : Activity() {
             alpha = if (isEnabled) 1f else 0.4f
             setOnClickListener { getFiles(d) }
         }
+        row.findViewById<ImageView>(R.id.cast).apply { // "Cast to laptop" (tap again to stop)
+            val on = CastService.castingTo?.id == d.id
+            visibility = if (d.isPhone) View.GONE else View.VISIBLE
+            isEnabled = on || s.state == Presence.State.ONLINE
+            alpha = if (isEnabled) 1f else 0.4f
+            imageTintList = android.content.res.ColorStateList.valueOf(getColor(if (on) R.color.online else R.color.primary))
+            contentDescription = if (on) "Stop casting to ${d.name}" else "Cast this screen to ${d.name}"
+            setOnClickListener { if (on) CastService.stop(this@MainActivity) else CastActivity.start(this@MainActivity, d) }
+            reportPos(this, "Cast ${d.name}")
+        }
         row.findViewById<View>(R.id.browse).apply { // its folders: tap a file to open, tick to save
             isEnabled = s.state == Presence.State.ONLINE
             alpha = if (isEnabled) 1f else 0.4f

@@ -41,6 +41,10 @@ func main() {
 	clipText := flag.String("clip-text", "", "this fake phone's clipboard, for 'paste from phone'")
 	allowPair := flag.String("allow-pair", "", "open pairing (like a phone showing its code) and write {code,id} to this file")
 	fetch := flag.String("fetch", "", "after starting, get folder:name from the paired laptop into inbox/Fetched")
+	castVideo := flag.String("cast", "", "cast this H.264 (Annex B) file to the paired laptop, looped (at once, or when the laptop asks with -cast-on-request)")
+	castAudio := flag.String("cast-audio", "", "with -cast: also this AAC (ADTS) file as the sound")
+	castFPS := flag.Int("cast-fps", 30, "with -cast: frames per second")
+	castOnRequest := flag.Bool("cast-on-request", false, "with -cast: wait until the laptop asks (Show phone screen)")
 	flag.Parse()
 
 	id, err := identity.LoadOrCreate(*data, *name)
@@ -136,6 +140,16 @@ func main() {
 		}()
 	}
 	srv.Platform = "android"
+	if *castVideo != "" {
+		srv.OnCastRequest = func(_, from string) bool {
+			log.Printf("%s asked to see the screen", from)
+			go func() { time.Sleep(300 * time.Millisecond); castTo(id, ts, *name, *castVideo, *castAudio, *castFPS) }()
+			return true
+		}
+		if !*castOnRequest {
+			go func() { time.Sleep(time.Second); castTo(id, ts, *name, *castVideo, *castAudio, *castFPS) }()
+		}
+	}
 	if *allowPair != "" {
 		code, _, err := srv.StartPairing()
 		check(err)

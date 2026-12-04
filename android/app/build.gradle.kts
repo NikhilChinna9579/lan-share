@@ -70,4 +70,6 @@ dependencies {
     // Google's QR scanner UI, provided by Play services: no camera permission needed
     // and almost nothing added to our APK.
     implementation("com.google.android.gms:play-services-code-scanner:16.1.0")
+    // Plain JVM tests for the logic that needs no phone (casting's size, queue, bitrate).
+    testImplementation("junit:junit:4.13.2")
 }

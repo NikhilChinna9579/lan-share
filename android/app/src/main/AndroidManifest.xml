@@ -13,6 +13,11 @@
     <!-- Staying ready to receive from laptops while the app is closed. -->
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <!-- "Cast to laptop": showing this screen on the laptop (Android confirms each time). -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+    <!-- Only so a cast can carry the sound apps play: Android ties capturing that to this
+         permission. The microphone itself is never used. Asked for only when casting. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
     <!-- "Received report.pdf" notifications (Android 13+ asks the user). -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <!-- Start receiving again after a restart, without opening the app. -->
@@ -84,6 +89,33 @@
             <intent-filter>
                 <action android:name="android.service.quicksettings.action.QS_TILE" />
             </intent-filter>
+        </service>
+
+        <!-- "Cast to laptop": picks the laptop, then Android's own "Start casting?". -->
+        <activity
+            android:name=".CastActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:taskAffinity=".cast"
+            android:theme="@style/Theme.LanShare.Invisible" />
+
+        <service
+            android:name=".CastService"
+            android:exported="false"
+            android:foregroundServiceType="mediaProjection" />
+
+        <!-- Quick Settings tile: "Cast to laptop", tap again to stop. -->
+        <service
+            android:name=".CastTile"
+            android:exported="true"
+            android:icon="@drawable/ic_cast"
+            android:label="Cast to laptop"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data android:name="android.service.quicksettings.TOGGLEABLE_TILE" android:value="true" />
         </service>
 
         <!-- The Copy button on "Copied on NIKHIL-PC". -->
