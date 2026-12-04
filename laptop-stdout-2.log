@@ -1,0 +1,5 @@
+2026/12/04 12:28:22 LAN Share dev started as "DESKTOP-NIKHIL" on 10.1.0.140:47900; window at http://127.0.0.1:44041/#t=2a7881a67f88b2d090c18a46bd48f7c3ff91d547cf764759
+UI: http://127.0.0.1:44041/#t=2a7881a67f88b2d090c18a46bd48f7c3ff91d547cf764759
+2026/12/04 12:28:22 online: sdk_gphone64_x86_64 is online 127.0.0.1
+2026/12/04 12:28:29 error: sdk_gphone64_x86_64 can't connect to this laptop Windows Firewall is probably blocking LAN Share. Open Settings → Allow through firewall.
+2026/12/04 12:28:40 offline: sdk_gphone64_x86_64 went offline 

@@ -1,0 +1,1456 @@
+--------- beginning of main
+12-04 12:21:24.866  4021  4021 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:21:24.883  4021  4021 I LanShare: history: loaded 0 items
+12-04 12:21:24.963  4021  4021 I LanShare: screen: unpaired
+12-04 12:21:24.968  4021  4079 I LanShare: direct share: 0 target(s)
+12-04 12:21:25.052  4021  4021 I LanShare: setup: shown
+12-04 12:21:25.097  4021  4021 I LanShare: setup: asking for 0 permission(s)
+12-04 12:21:25.104  4021  4021 I LanShare: setup: background
+12-04 12:21:36.319  4021  4021 I LanShare: setup: tile
+12-04 12:21:43.342  4021  4021 I LanShare: setup: add tile → 2
+12-04 12:21:43.342  4021  4021 I LanShare: setup: done
+12-04 12:21:47.268  4021  4021 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:21:47.278  4021  5017 I LanShare: direct share: 0 target(s)
+12-04 12:21:47.296  4021  4021 I LanShare: screen: unpaired
+12-04 12:21:50.712  5049  5049 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:21:50.752  5049  5049 I LanShare: history: loaded 0 items
+12-04 12:21:50.799  5049  5049 I LanShare: screen: unpaired
+12-04 12:21:50.822  5049  5088 I LanShare: direct share: 0 target(s)
+12-04 12:21:55.413  5049  5049 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:21:55.424  5049  5259 I LanShare: direct share: 0 target(s)
+12-04 12:21:55.430  5049  5049 I LanShare: screen: unpaired
+12-04 12:22:00.614  5385  5385 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:22:00.627  5385  5385 I LanShare: history: loaded 0 items
+12-04 12:22:00.696  5385  5385 I LanShare: screen: unpaired
+12-04 12:22:00.722  5385  5415 I LanShare: direct share: 0 target(s)
+12-04 12:22:01.129  5385  5415 I LanShare: direct share: 1 target(s)
+12-04 12:22:01.130  5385  5415 I LanShare: pair: ok with DESKTOP-NIKHIL
+12-04 12:22:01.677  5385  5385 I LanShare: activity: paired: Paired with DESKTOP-NIKHIL · 
+12-04 12:22:01.718  5385  5385 I LanShare: screen: home: DESKTOP-NIKHIL
+12-04 12:22:02.155  5385  5422 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:22:02.173  5385  5385 D LanShare: row: Downloads
+12-04 12:22:02.190  5385  5385 D LanShare: row: Documents
+12-04 12:22:02.196  5385  5385 D LanShare: row: Pictures
+12-04 12:22:02.201  5385  5385 D LanShare: row: Camera
+12-04 12:22:02.214  5385  5385 D LanShare: row: Movies
+12-04 12:22:02.233  5385  5385 D LanShare: row: Music
+12-04 12:22:02.249  5385  5385 D LanShare: row: Add a folder…
+12-04 12:22:02.261  5385  5385 D LanShare: row: Name: sdk_gphone64_x86_64
+12-04 12:22:02.278  5385  5385 D LanShare: row: Ask before receiving files
+12-04 12:22:02.289  5385  5385 D LanShare: row: Let laptops browse and get files
+12-04 12:22:02.306  5385  5385 D LanShare: row: Share the clipboard with laptops
+12-04 12:22:02.321  5385  5385 D LanShare: row: Add the “Send copied text” tile
+12-04 12:22:02.336  5385  5385 D LanShare: row: Ask before replacing my clipboard
+12-04 12:22:02.349  5385  5385 D LanShare: row: Send what I copy here automatically
+12-04 12:22:02.376  5385  5385 D LanShare: row: Let laptops see photos, videos and music
+12-04 12:22:02.386  5385  5385 D LanShare: row: Share a diagnostic log
+12-04 12:22:02.407  5385  5385 D LanShare: row: Stay reachable in the background
+12-04 12:22:02.454  5385  5385 I LanShare: sheet: Shared folders
+12-04 12:22:02.477  5385  5385 D LanShare: row: Downloads
+12-04 12:22:02.505  5385  5385 D LanShare: row: Documents
+12-04 12:22:02.528  5385  5385 D LanShare: row: Pictures
+12-04 12:22:02.547  5385  5385 D LanShare: row: Camera
+12-04 12:22:02.554  5385  5385 D LanShare: row: Movies
+12-04 12:22:02.559  5385  5385 D LanShare: row: Music
+12-04 12:22:02.574  5385  5385 D LanShare: row: Add a folder…
+12-04 12:22:02.582  5385  5385 D LanShare: row: Name: sdk_gphone64_x86_64
+12-04 12:22:02.597  5385  5385 D LanShare: row: Ask before receiving files
+12-04 12:22:02.606  5385  5385 D LanShare: row: Let laptops browse and get files
+12-04 12:22:02.619  5385  5385 D LanShare: row: Share the clipboard with laptops
+12-04 12:22:02.629  5385  5385 D LanShare: row: Add the “Send copied text” tile
+12-04 12:22:02.643  5385  5385 D LanShare: row: Ask before replacing my clipboard
+12-04 12:22:02.659  5385  5385 D LanShare: row: Send what I copy here automatically
+12-04 12:22:02.690  5385  5385 D LanShare: row: Let laptops see photos, videos and music
+12-04 12:22:02.708  5385  5385 D LanShare: row: Share a diagnostic log
+12-04 12:22:02.830  5385  5385 D LanShare: row: Stay reachable in the background
+12-04 12:22:03.948  5385  5385 I LanShare: receiving on port 47821
+12-04 12:22:04.034  5385  5385 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,801
+12-04 12:22:04.034  5385  5385 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,801
+12-04 12:22:04.277  5385  5385 D LanShare: ui: primary bottom 2358 of 2209
+12-04 12:22:11.671  5385  5472 I LanShare: transfer in started: Quarterly report.pdf (1 files) from DESKTOP-NIKHIL
+12-04 12:22:11.900  5385  5385 D LanShare: ui: Cancel at 869,493
+12-04 12:22:11.900  5385  5385 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,914
+12-04 12:22:11.900  5385  5385 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,914
+12-04 12:22:11.954  5385  5472 I LanShare: transfer in DONE: Quarterly report.pdf 
+12-04 12:22:11.954  5385  5472 I LanShare: activity: received: Received Quarterly report.pdf · From DESKTOP-NIKHIL · 2.9 MB in 0.3 s · in Downloads
+12-04 12:22:12.129  5385  5385 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,861
+12-04 12:22:12.129  5385  5385 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,861
+12-04 12:22:21.461  5385  6218 I LanShare: transfer out started: Quarterly report.pdf (1 files) to DESKTOP-NIKHIL
+12-04 12:22:21.590  5385  6218 I LanShare: transfer out DONE: Quarterly report.pdf 
+12-04 12:22:21.591  5385  6218 I LanShare: activity: sent: DESKTOP-NIKHIL got Quarterly report.pdf · From Downloads · 2.9 MB in 0.1 s
+12-04 12:22:21.592  5385  6218 I LanShare: served 1 files to DESKTOP-NIKHIL
+12-04 12:22:23.699  5385  6218 I LanShare: clipboard from DESKTOP-NIKHIL: 16 chars, offered (Copy button)
+12-04 12:22:29.873  5385  5385 I LanShare: clipboard from DESKTOP-NIKHIL: 16 chars (on the clipboard)
+12-04 12:22:29.873  5385  5385 I LanShare: clipboard: Copy took 55 ms
+12-04 12:22:29.873  5385  5385 I LanShare: clipboard: copied what came from DESKTOP-NIKHIL
+12-04 12:22:34.638  5385  6218 I LanShare: clipboard from DESKTOP-NIKHIL: 45 chars, offered (Copy button)
+12-04 12:22:42.255  5385  5385 I LanShare: link: opening https://example.com/lan-share-link
+12-04 12:22:48.431  6972  6972 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:22:48.450  6972  6972 I LanShare: history: loaded 3 items
+12-04 12:22:48.469  6972  6972 I LanShare: screen: home: DESKTOP-NIKHIL
+12-04 12:22:48.474  6972  6994 I LanShare: direct share: 1 target(s)
+12-04 12:22:48.547  6972  6972 I LanShare: receiving on port 47821
+12-04 12:22:48.588  6972  6972 I LanShare: test hook: ask_clip_off
+12-04 12:22:48.617  6972  7001 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:22:49.627  6972  6972 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:22:49.628  6972  6972 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:22:51.133  6972  7011 I LanShare: clipboard from DESKTOP-NIKHIL: 16 chars (on the clipboard)
+12-04 12:22:55.151  7059  7059 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:22:55.206  7059  7059 I LanShare: history: loaded 3 items
+12-04 12:22:55.364  7059  7059 I LanShare: screen: home: DESKTOP-NIKHIL
+12-04 12:22:55.730  7059  7081 I LanShare: direct share: 1 target(s)
+12-04 12:22:55.897  7059  7059 I LanShare: receiving on port 47821
+12-04 12:22:55.942  7059  7059 I LanShare: test hook: ask_clip_on
+12-04 12:22:56.592  7059  7089 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:22:58.730  7130  7130 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:22:58.750  7130  7130 I LanShare: history: loaded 3 items
+12-04 12:22:58.760  7130  7130 I LanShare: screen: home: DESKTOP-NIKHIL
+12-04 12:22:58.776  7130  7152 I LanShare: direct share: 1 target(s)
+12-04 12:22:58.860  7130  7130 I LanShare: receiving on port 47821
+12-04 12:22:58.863  7130  7159 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:22:58.892  7130  7130 I LanShare: test hook: send_clip
+12-04 12:23:00.886  7130  7130 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:23:00.886  7130  7130 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:23:00.919  7130  7130 I LanShare: clipboard auto: 23 chars to DESKTOP-NIKHIL
+12-04 12:23:01.109  7130  7130 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,859
+12-04 12:23:01.109  7130  7130 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,859
+12-04 12:23:01.734  7130  7171 I LanShare: clipboard sent to DESKTOP-NIKHIL: 23 chars
+12-04 12:23:01.745  7130  7171 I LanShare: activity: sent: Copied to DESKTOP-NIKHIL's clipboard · Hello from the phone 📱
+12-04 12:23:01.998  7130  7172 I LanShare: clipboard sent to DESKTOP-NIKHIL: 23 chars
+12-04 12:23:02.003  7130  7172 I LanShare: activity: sent: Copied to DESKTOP-NIKHIL's clipboard · Hello from the phone 📱
+12-04 12:23:02.775  7130  7130 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,801
+12-04 12:23:02.778  7130  7130 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,801
+12-04 12:23:05.132  7202  7202 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:23:05.164  7202  7202 I LanShare: history: loaded 5 items
+12-04 12:23:05.193  7202  7202 I LanShare: screen: home: DESKTOP-NIKHIL
+12-04 12:23:05.249  7202  7226 I LanShare: direct share: 1 target(s)
+12-04 12:23:05.428  7202  7202 I LanShare: receiving on port 47821
+12-04 12:23:05.449  7202  7202 I LanShare: test hook: paste_from
+12-04 12:23:05.509  7202  7241 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:23:06.590  7202  7202 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,859
+12-04 12:23:06.590  7202  7202 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,859
+12-04 12:23:06.644  7202  7246 I LanShare: clipboard from DESKTOP-NIKHIL: 18 chars (on the clipboard)
+12-04 12:23:06.644  7202  7246 I LanShare: clipboard pasted from DESKTOP-NIKHIL: 18 chars
+12-04 12:23:06.652  7202  7246 I LanShare: activity: received: Copied from DESKTOP-NIKHIL's clipboard · From the laptop 💻
+12-04 12:23:07.335  7202  7202 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,801
+12-04 12:23:07.335  7202  7202 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,801
+12-04 12:23:08.955  7202  7303 I LanShare: clipboard asked for by DESKTOP-NIKHIL: 18 chars
+12-04 12:23:13.591  7202  7303 I LanShare: clipboard asked for by DESKTOP-NIKHIL: LAN Share isn't open on the phone (Android only lets the app on screen read the clipboard)
+12-04 12:23:14.003  7202  7246 I LanShare: clipboard sent to DESKTOP-NIKHIL: 26 chars
+12-04 12:23:14.003  7202  7246 I LanShare: activity: sent: Copied to DESKTOP-NIKHIL's clipboard · https://example.com/shared
+12-04 12:23:14.143  7202  7202 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,859
+12-04 12:23:14.143  7202  7202 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,859
+12-04 12:23:14.520  7202  7202 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,801
+12-04 12:23:14.520  7202  7202 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,801
+12-04 12:23:16.972  7628  7628 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:23:16.986  7628  7628 I LanShare: history: loaded 7 items
+12-04 12:23:17.008  7628  7628 I LanShare: screen: home: DESKTOP-NIKHIL
+12-04 12:23:17.044  7628  7651 I LanShare: direct share: 1 target(s)
+12-04 12:23:17.132  7628  7628 I LanShare: receiving on port 47821
+12-04 12:23:17.173  7628  7628 I LanShare: test hook: copy_only:Copied on the phone 4417
+12-04 12:23:17.556  7628  7658 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:23:21.425  7628  7628 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:23:21.431  7628  7628 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:23:24.591  7722  7722 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:23:24.724  7722  7722 I LanShare: history: loaded 7 items
+12-04 12:23:24.811  7722  7722 I LanShare: screen: home: DESKTOP-NIKHIL
+12-04 12:23:24.812  7722  7744 I LanShare: direct share: 1 target(s)
+12-04 12:23:25.171  7722  7722 I LanShare: receiving on port 47821
+12-04 12:23:25.194  7722  7722 I LanShare: ready note: shown again (opened)
+12-04 12:23:25.251  7722  7756 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:23:26.572  7722  7722 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:23:26.572  7722  7722 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:23:26.625  7722  7722 I LanShare: clipboard auto: 24 chars to DESKTOP-NIKHIL
+12-04 12:23:27.331  7722  7797 I LanShare: clipboard sent to DESKTOP-NIKHIL: 24 chars
+12-04 12:23:27.333  7722  7797 I LanShare: activity: sent: Copied to DESKTOP-NIKHIL's clipboard · Copied on the phone 4417
+12-04 12:23:29.593  7835  7835 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:23:29.622  7835  7835 I LanShare: history: loaded 8 items
+12-04 12:23:29.651  7835  7835 I LanShare: screen: home: DESKTOP-NIKHIL
+12-04 12:23:29.673  7835  7856 I LanShare: direct share: 1 target(s)
+12-04 12:23:29.862  7835  7835 I LanShare: receiving on port 47821
+12-04 12:23:29.935  7835  7875 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:23:31.208  7835  7835 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:23:31.208  7835  7835 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:23:35.998  8179  8179 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:23:36.016  8179  8179 I LanShare: history: loaded 8 items
+12-04 12:23:36.028  8179  8179 I LanShare: screen: home: DESKTOP-NIKHIL
+12-04 12:23:36.030  8179  8200 I LanShare: direct share: 1 target(s)
+12-04 12:23:36.148  8179  8179 I LanShare: receiving on port 47821
+12-04 12:23:36.195  8179  8179 I LanShare: test hook: copy_only:Tile copy 5150
+12-04 12:23:36.455  8179  8179 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:23:36.455  8179  8179 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:23:36.692  8179  8207 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:23:44.002  8179  8179 I LanShare: tile: send copied text
+12-04 12:23:44.643  8179  8252 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:23:45.469  8179  8179 I LanShare: clip send: shown, 1 device(s), 14 chars
+12-04 12:23:45.514  8179  8179 D LanShare: ui: Send DESKTOP-NIKHIL at 0,0
+12-04 12:23:45.515  8179  8179 D LanShare: ui: Send DESKTOP-NIKHIL at 784,1261
+12-04 12:23:51.178  8179  8179 I LanShare: clip send: to DESKTOP-NIKHIL
+12-04 12:23:51.376  8179  8179 D LanShare: ui: Send DESKTOP-NIKHIL at 784,1261
+12-04 12:23:51.510  8179  8324 I LanShare: clipboard sent to DESKTOP-NIKHIL: 14 chars
+12-04 12:23:51.510  8179  8324 I LanShare: activity: sent: Copied to DESKTOP-NIKHIL's clipboard · Tile copy 5150
+12-04 12:23:59.504  8179  8218 I LanShare: transfer in started: b.jpg (2 files) from DESKTOP-NIKHIL
+12-04 12:23:59.570  8179  8218 I LanShare: transfer in DONE: a.jpg 
+12-04 12:23:59.571  8179  8218 I LanShare: activity: received: Received 2 files · From DESKTOP-NIKHIL · 146 KB in under 0.1 s · in Downloads/Trip
+12-04 12:24:00.792  8428  8428 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:24:00.851  8428  8428 I LanShare: history: loaded 10 items
+12-04 12:24:00.880  8428  8449 I LanShare: direct share: 1 target(s)
+12-04 12:24:00.892  8428  8428 I LanShare: screen: home: DESKTOP-NIKHIL
+12-04 12:24:01.070  8428  8428 I LanShare: receiving on port 47821
+12-04 12:24:01.087  8428  8428 I LanShare: test hook: ask_on
+12-04 12:24:01.706  8428  8455 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:24:02.048  8428  8428 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:24:02.049  8428  8428 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:24:02.175  8428  8428 I LanShare: clipboard auto: 14 chars to DESKTOP-NIKHIL
+12-04 12:24:02.771  8428  8466 I LanShare: clipboard sent to DESKTOP-NIKHIL: 14 chars
+12-04 12:24:02.774  8428  8466 I LanShare: activity: sent: Copied to DESKTOP-NIKHIL's clipboard · Tile copy 5150
+12-04 12:24:04.575  8428  8471 I LanShare: transfer in started: Contract.pdf (1 files) from DESKTOP-NIKHIL
+12-04 12:24:04.575  8428  8471 I LanShare: transfer in ASKING: Contract.pdf 
+12-04 12:24:04.579  8428  8471 I LanShare: approval: asking about Contract.pdf from DESKTOP-NIKHIL
+12-04 12:24:04.769  8428  8428 D LanShare: ui: Accept at 763,495
+12-04 12:24:04.769  8428  8428 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,865
+12-04 12:24:04.770  8428  8428 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,865
+12-04 12:24:06.155  8428  8471 I LanShare: approval: accepted Contract.pdf from DESKTOP-NIKHIL
+12-04 12:24:06.155  8428  8471 I LanShare: transfer in RUNNING: Contract.pdf 
+12-04 12:24:06.536  8428  8428 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,875
+12-04 12:24:06.536  8428  8428 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,875
+12-04 12:24:06.632  8428  8471 I LanShare: transfer in DONE: Contract.pdf 
+12-04 12:24:06.632  8428  8471 I LanShare: activity: received: Received Contract.pdf · From DESKTOP-NIKHIL · 88 KB in 0.5 s · in Downloads
+12-04 12:24:06.961  8428  8428 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,861
+12-04 12:24:06.961  8428  8428 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,861
+12-04 12:24:08.368  8556  8556 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:24:08.391  8556  8556 I LanShare: history: loaded 12 items
+12-04 12:24:08.406  8556  8556 I LanShare: screen: home: DESKTOP-NIKHIL
+12-04 12:24:08.407  8556  8580 I LanShare: direct share: 1 target(s)
+12-04 12:24:08.526  8556  8556 I LanShare: receiving on port 47821
+12-04 12:24:08.540  8556  8556 I LanShare: test hook: ask_off
+12-04 12:24:09.124  8556  8587 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:24:09.485  8556  8556 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:24:09.485  8556  8556 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:24:11.056  8631  8631 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:24:11.101  8631  8631 I LanShare: history: loaded 12 items
+12-04 12:24:11.116  8631  8631 I LanShare: screen: home: DESKTOP-NIKHIL
+12-04 12:24:11.130  8631  8652 I LanShare: direct share: 1 target(s)
+12-04 12:24:11.230  8631  8631 I LanShare: receiving on port 47821
+12-04 12:24:11.257  8631  8631 I LanShare: test hook: browse_off
+12-04 12:24:11.755  8631  8659 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:24:12.175  8631  8631 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:24:12.175  8631  8631 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:24:14.388  8703  8703 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:24:14.422  8703  8703 I LanShare: history: loaded 12 items
+12-04 12:24:14.431  8703  8724 I LanShare: direct share: 1 target(s)
+12-04 12:24:14.440  8703  8703 I LanShare: screen: home: DESKTOP-NIKHIL
+12-04 12:24:14.561  8703  8703 I LanShare: receiving on port 47821
+12-04 12:24:14.580  8703  8703 I LanShare: test hook: browse_on
+12-04 12:24:15.037  8703  8730 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:24:15.486  8703  8703 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:24:15.487  8703  8703 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:24:17.182  8771  8771 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:24:17.215  8771  8771 I LanShare: history: loaded 12 items
+12-04 12:24:17.229  8771  8792 I LanShare: direct share: 1 target(s)
+12-04 12:24:17.238  8771  8771 I LanShare: screen: home: DESKTOP-NIKHIL
+12-04 12:24:17.372  8771  8771 I LanShare: receiving on port 47821
+12-04 12:24:17.402  8771  8771 I LanShare: test hook: send_folder
+12-04 12:24:17.440  8771  8771 I LanShare: sheet: Save on DESKTOP-NIKHIL
+12-04 12:24:17.517  8771  8798 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:24:17.528  8771  8792 I LanShare: folders from DESKTOP-NIKHIL: Downloads, Documents, Desktop, Pictures
+12-04 12:24:18.651  8771  8771 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:24:18.651  8771  8771 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:24:18.831  8771  8771 D LanShare: row: Downloads
+12-04 12:24:18.838  8771  8771 D LanShare: row: Documents
+12-04 12:24:18.845  8771  8771 D LanShare: row: Desktop
+12-04 12:24:18.853  8771  8771 D LanShare: row: Pictures
+12-04 12:24:24.823  8771  8771 D LanShare: ui: primary bottom 2168 of 2209
+12-04 12:24:25.123  8771  8792 I LanShare: list Downloads/: 0 subfolders
+12-04 12:24:25.131  8771  8771 D LanShare: row: New folder…
+12-04 12:24:28.743  8771  8771 I LanShare: transfer out started: a.jpg (3 files) to DESKTOP-NIKHIL
+12-04 12:24:28.966  8771  8771 D LanShare: ui: Cancel at 869,493
+12-04 12:24:28.966  8771  8771 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,914
+12-04 12:24:28.966  8771  8771 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,914
+12-04 12:24:29.337  8771  8897 I LanShare: send to DESKTOP-NIKHIL: ok
+12-04 12:24:29.338  8771  8897 I LanShare: transfer out DONE: c.jpg 
+12-04 12:24:29.338  8771  8897 I LanShare: activity: sent: Sent 3 files to DESKTOP-NIKHIL · In Downloads · 293 KB in 0.6 s (492 KB/s)
+12-04 12:24:29.471  8771  8771 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,861
+12-04 12:24:29.471  8771  8771 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,861
+12-04 12:24:30.409  8929  8929 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:24:30.438  8929  8929 I LanShare: history: loaded 13 items
+12-04 12:24:30.440  8929  8953 I LanShare: direct share: 1 target(s)
+12-04 12:24:30.448  8929  8929 I LanShare: screen: home: DESKTOP-NIKHIL
+12-04 12:24:30.574  8929  8929 I LanShare: receiving on port 47821
+12-04 12:24:30.594  8929  8929 I LanShare: test hook: send_test
+12-04 12:24:31.013  8929  8929 I LanShare: chooseFolder: 1 file(s) for DESKTOP-NIKHIL at 10.1.0.140:47900
+12-04 12:24:31.045  8929  8959 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:24:31.820  8929  8929 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:24:31.820  8929  8929 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:24:31.857  8929  8929 I LanShare: sheet: Save on DESKTOP-NIKHIL
+12-04 12:24:32.403  8929  8953 I LanShare: folders from DESKTOP-NIKHIL: Downloads, Documents, Desktop, Pictures
+12-04 12:24:32.448  8929  8929 D LanShare: row: Downloads
+12-04 12:24:32.458  8929  8929 D LanShare: row: Documents
+12-04 12:24:32.466  8929  8929 D LanShare: row: Desktop
+12-04 12:24:32.478  8929  8929 D LanShare: row: Pictures
+12-04 12:24:39.837  8929  8929 D LanShare: ui: primary bottom 2168 of 2209
+12-04 12:24:40.123  8929  8953 I LanShare: list Pictures/: 0 subfolders
+12-04 12:24:40.131  8929  8929 D LanShare: row: New folder…
+12-04 12:24:45.008  8929  8929 I LanShare: transfer out started: IMG_2041.jpg (1 files) to DESKTOP-NIKHIL
+12-04 12:24:45.254  8929  8929 D LanShare: ui: Cancel at 869,493
+12-04 12:24:45.254  8929  8929 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,914
+12-04 12:24:45.254  8929  8929 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,914
+12-04 12:24:45.990  8929  9045 I LanShare: send to DESKTOP-NIKHIL: ok
+12-04 12:24:45.990  8929  9045 I LanShare: transfer out DONE: IMG_2041.jpg 
+12-04 12:24:45.992  8929  9045 I LanShare: activity: sent: Sent IMG_2041.jpg to DESKTOP-NIKHIL · In Pictures · 2.0 MB in 1.0 s (2.0 MB/s)
+12-04 12:24:46.112  8929  8929 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,861
+12-04 12:24:46.112  8929  8929 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,861
+12-04 12:24:48.267  9083  9083 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:24:48.290  9083  9083 I LanShare: history: loaded 14 items
+12-04 12:24:48.300  9083  9083 I LanShare: screen: home: DESKTOP-NIKHIL
+12-04 12:24:48.308  9083  9107 I LanShare: direct share: 1 target(s)
+12-04 12:24:48.429  9083  9083 I LanShare: receiving on port 47821
+12-04 12:24:48.446  9083  9083 I LanShare: test hook: send_big
+12-04 12:24:48.563  9083  9083 I LanShare: chooseFolder: 1 file(s) for DESKTOP-NIKHIL at 10.1.0.140:47900
+12-04 12:24:48.928  9083  9114 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:24:49.707  9083  9083 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:24:49.715  9083  9083 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:24:49.806  9083  9083 I LanShare: sheet: Save on DESKTOP-NIKHIL
+12-04 12:24:50.517  9083  9107 I LanShare: folders from DESKTOP-NIKHIL: Downloads, Documents, Desktop, Pictures
+12-04 12:24:50.697  9083  9083 D LanShare: row: Downloads
+12-04 12:24:50.706  9083  9083 D LanShare: row: Documents
+12-04 12:24:50.717  9083  9083 D LanShare: row: Desktop
+12-04 12:24:50.725  9083  9083 D LanShare: row: Pictures
+12-04 12:25:00.325  9083  9083 D LanShare: ui: primary bottom 2168 of 2209
+12-04 12:25:00.675  9083  9107 I LanShare: list Downloads/: 1 subfolders
+12-04 12:25:00.694  9083  9083 D LanShare: row: New folder…
+12-04 12:25:00.699  9083  9083 D LanShare: row: Trip
+12-04 12:25:04.277  9083  9083 I LanShare: transfer out started: Big video.mp4 (1 files) to DESKTOP-NIKHIL
+12-04 12:25:04.526  9083  9083 D LanShare: ui: Cancel at 869,493
+12-04 12:25:04.526  9083  9083 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,914
+12-04 12:25:04.526  9083  9083 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,914
+12-04 12:25:08.860  9083  9195 I LanShare: send to DESKTOP-NIKHIL: failed: java.net.SocketException: Socket closed
+12-04 12:25:08.860  9083  9195 I LanShare: transfer out CANCELLED: Big video.mp4 Cancelled. Nothing was kept on DESKTOP-NIKHIL.
+12-04 12:25:08.861  9083  9195 I LanShare: activity: info: Cancelled sending Big video.mp4 to DESKTOP-NIKHIL · 
+12-04 12:25:09.020  9083  9083 D LanShare: ui: Retry at 763,493
+12-04 12:25:09.020  9083  9083 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,861
+12-04 12:25:09.021  9083  9083 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,861
+12-04 12:25:10.616  9083  9083 I LanShare: transfer out started: Big video.mp4 (1 files) to DESKTOP-NIKHIL
+12-04 12:25:10.691  9083  9195 I LanShare: continuing Big video.mp4 from 15.8 MB
+12-04 12:25:10.888  9083  9083 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,914
+12-04 12:25:10.889  9083  9083 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,914
+12-04 12:25:55.529  9083  9195 I LanShare: send to DESKTOP-NIKHIL: ok
+12-04 12:25:55.529  9083  9195 I LanShare: transfer out DONE: Big video.mp4 
+12-04 12:25:55.530  9083  9195 I LanShare: activity: sent: Sent Big video.mp4 to DESKTOP-NIKHIL · In Downloads · 200.0 MB in 44 s (4.5 MB/s)
+12-04 12:25:55.577  9083  9083 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,861
+12-04 12:25:55.577  9083  9083 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,861
+12-04 12:25:56.752  9281  9281 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:25:56.792  9281  9281 I LanShare: history: loaded 16 items
+12-04 12:25:56.813  9281  9281 I LanShare: screen: home: DESKTOP-NIKHIL
+12-04 12:25:56.820  9281  9303 I LanShare: direct share: 1 target(s)
+12-04 12:25:56.944  9281  9281 I LanShare: receiving on port 47821
+12-04 12:25:57.416  9281  9311 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:25:57.764  9281  9281 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:25:57.765  9281  9281 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:26:04.145  9357  9357 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:26:04.167  9357  9357 I LanShare: history: loaded 16 items
+12-04 12:26:04.177  9357  9357 I LanShare: screen: home: DESKTOP-NIKHIL
+12-04 12:26:04.179  9357  9381 I LanShare: direct share: 1 target(s)
+12-04 12:26:04.295  9357  9357 I LanShare: receiving on port 47821
+12-04 12:26:04.312  9357  9357 I LanShare: test hook: pair_phone:10.0.2.2:47840:a80129f4cf5f2bbdd69ba514b0afb676a5256fee5927f2013aa4874f0b3e33ca:294393
+12-04 12:26:04.366  9357  9388 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:26:04.464  9357  9387 I LanShare: direct share: 2 target(s)
+12-04 12:26:04.468  9357  9387 I LanShare: pair phone: ok with Test phone
+12-04 12:26:05.069  9357  9357 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,859
+12-04 12:26:05.069  9357  9357 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,859
+12-04 12:26:05.179  9357  9357 I LanShare: activity: paired: Paired with Test phone · 
+12-04 12:26:05.197  9357  9357 I LanShare: screen: home: DESKTOP-NIKHIL, Test phone
+12-04 12:26:05.310  9357  9357 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,801
+12-04 12:26:05.310  9357  9357 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,801
+12-04 12:26:05.310  9357  9357 D LanShare: ui: Browse Test phone at 532,1043
+12-04 12:26:06.263  9357  9388 I LanShare: presence: a80129f4cf5f2bbdd69ba514b0afb676a5256fee5927f2013aa4874f0b3e33ca null -> ONLINE 10.1.0.140
+12-04 12:26:07.935  9433  9433 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:26:07.983  9433  9433 I LanShare: history: loaded 17 items
+12-04 12:26:08.003  9433  9433 I LanShare: screen: home: DESKTOP-NIKHIL, Test phone
+12-04 12:26:08.020  9433  9453 I LanShare: direct share: 2 target(s)
+12-04 12:26:08.136  9433  9433 I LanShare: receiving on port 47821
+12-04 12:26:08.155  9433  9433 I LanShare: test hook: send_to_phone
+12-04 12:26:08.189  9433  9433 I LanShare: transfer out started: Shared note.txt (1 files) to Test phone
+12-04 12:26:08.197  9433  9461 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:26:08.254  9433  9461 I LanShare: presence: a80129f4cf5f2bbdd69ba514b0afb676a5256fee5927f2013aa4874f0b3e33ca null -> ONLINE 10.1.0.140
+12-04 12:26:08.308  9433  9466 I LanShare: send to Test phone: ok
+12-04 12:26:08.308  9433  9466 I LanShare: transfer out DONE: Shared note.txt 
+12-04 12:26:08.310  9433  9466 I LanShare: activity: sent: Sent Shared note.txt to Test phone · In Downloads · 195 KB in 0.1 s (1.6 MB/s)
+12-04 12:26:09.008  9433  9433 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:26:09.008  9433  9433 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:26:09.009  9433  9433 D LanShare: ui: Browse Test phone at 532,832
+12-04 12:26:09.217  9433  9433 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,861
+12-04 12:26:09.217  9433  9433 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,861
+12-04 12:26:09.217  9433  9433 D LanShare: ui: Browse Test phone at 532,1103
+12-04 12:26:10.526  9433  9433 I LanShare: direct share to DESKTOP-NIKHIL: 0 file(s)
+12-04 12:26:11.045  9433  9466 I LanShare: clipboard sent to DESKTOP-NIKHIL: 18 chars
+12-04 12:26:11.045  9433  9466 I LanShare: activity: sent: Copied to DESKTOP-NIKHIL's clipboard · direct-share-check
+12-04 12:26:11.241  9433  9433 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,1072
+12-04 12:26:11.241  9433  9433 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,1072
+12-04 12:26:11.242  9433  9433 D LanShare: ui: Browse Test phone at 532,1314
+12-04 12:26:12.577  9523  9523 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:26:12.599  9523  9523 I LanShare: history: loaded 19 items
+12-04 12:26:12.618  9523  9523 I LanShare: screen: home: DESKTOP-NIKHIL, Test phone
+12-04 12:26:12.646  9523  9544 I LanShare: direct share: 2 target(s)
+12-04 12:26:12.765  9523  9523 I LanShare: receiving on port 47821
+12-04 12:26:12.783  9523  9523 I LanShare: test hook: allow_pair
+12-04 12:26:12.792  9523  9523 I LanShare: phone pairing open: code 293850 id a8f4b910fbbee12b38fa85428de66fc74c7cbddc95239c0832a12ee669179d2d
+12-04 12:26:13.324  9523  9551 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:26:13.633  9523  9523 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:26:13.634  9523  9523 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:26:13.634  9523  9523 D LanShare: ui: Browse Test phone at 532,832
+12-04 12:26:15.767  9523  9551 I LanShare: presence: a80129f4cf5f2bbdd69ba514b0afb676a5256fee5927f2013aa4874f0b3e33ca null -> OFFLINE 
+12-04 12:26:16.186  9523  9609 I LanShare: direct share: 3 target(s)
+12-04 12:26:16.187  9523  9609 I LanShare: activity: paired: Paired with Third phone · It can send to this phone, and you to it
+12-04 12:26:16.198  9523  9609 I LanShare: phone pairing: paired with Third phone
+12-04 12:26:16.453  9523  9523 D LanShare: ui: Cast Third phone at 405,1074
+12-04 12:26:16.453  9523  9523 D LanShare: ui: Browse Third phone at 532,1074
+12-04 12:26:17.487  9667  9667 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:26:17.523  9667  9667 I LanShare: history: loaded 20 items
+12-04 12:26:17.546  9667  9667 I LanShare: screen: home: DESKTOP-NIKHIL, Test phone, Third phone
+12-04 12:26:17.560  9667  9691 I LanShare: direct share: 3 target(s)
+12-04 12:26:17.711  9667  9667 I LanShare: receiving on port 47821
+12-04 12:26:18.316  9667  9698 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:26:18.642  9667  9667 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:26:18.643  9667  9667 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:26:18.643  9667  9667 D LanShare: ui: Browse Test phone at 532,832
+12-04 12:26:18.643  9667  9667 D LanShare: ui: Cast Third phone at 405,1074
+12-04 12:26:18.645  9667  9667 D LanShare: ui: Browse Third phone at 532,1074
+12-04 12:26:20.178  9667  9667 D LanShare: row: Paste from DESKTOP-NIKHIL
+12-04 12:26:20.302  9667  9667 I LanShare: sheet: Browse DESKTOP-NIKHIL
+12-04 12:26:20.837  9667  9691 I LanShare: get: folders from DESKTOP-NIKHIL: Downloads, Documents, Desktop, Pictures
+12-04 12:26:20.997  9667  9667 D LanShare: row: Paste from DESKTOP-NIKHIL
+12-04 12:26:21.011  9667  9698 I LanShare: presence: a80129f4cf5f2bbdd69ba514b0afb676a5256fee5927f2013aa4874f0b3e33ca null -> OFFLINE 
+12-04 12:26:21.013  9667  9667 D LanShare: row: Downloads
+12-04 12:26:21.028  9667  9667 D LanShare: row: Documents
+12-04 12:26:21.056  9667  9667 D LanShare: row: Desktop
+12-04 12:26:21.075  9667  9667 D LanShare: row: Pictures
+12-04 12:26:21.091  9667  9698 I LanShare: presence: c6c6263a289ab8098e3ffe8485efa1e0a24f147bbc450022af5b74fc8c0d9f7a null -> OFFLINE 
+12-04 12:26:23.761  9816  9816 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:26:23.797  9816  9816 I LanShare: history: loaded 20 items
+12-04 12:26:23.807  9816  9816 I LanShare: screen: home: DESKTOP-NIKHIL, Test phone, Third phone
+12-04 12:26:23.810  9816  9840 I LanShare: direct share: 3 target(s)
+12-04 12:26:23.941  9816  9816 I LanShare: receiving on port 47821
+12-04 12:26:23.958  9816  9816 I LanShare: test hook: get_sheet
+12-04 12:26:24.007  9816  9816 D LanShare: row: Paste from DESKTOP-NIKHIL
+12-04 12:26:24.012  9816  9816 I LanShare: sheet: Browse DESKTOP-NIKHIL
+12-04 12:26:24.093  9816  9847 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:26:24.123  9816  9840 I LanShare: get: folders from DESKTOP-NIKHIL: Downloads, Documents, Desktop, Pictures
+12-04 12:26:25.269  9816  9816 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:26:25.270  9816  9816 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:26:25.270  9816  9816 D LanShare: ui: Browse Test phone at 532,832
+12-04 12:26:25.271  9816  9816 D LanShare: ui: Cast Third phone at 405,1074
+12-04 12:26:25.271  9816  9816 D LanShare: ui: Browse Third phone at 532,1074
+12-04 12:26:25.541  9816  9816 D LanShare: row: Paste from DESKTOP-NIKHIL
+12-04 12:26:25.546  9816  9816 D LanShare: row: Downloads
+12-04 12:26:25.553  9816  9816 D LanShare: row: Documents
+12-04 12:26:25.561  9816  9816 D LanShare: row: Desktop
+12-04 12:26:25.571  9816  9816 D LanShare: row: Pictures
+12-04 12:26:26.807  9816  9847 I LanShare: presence: a80129f4cf5f2bbdd69ba514b0afb676a5256fee5927f2013aa4874f0b3e33ca null -> OFFLINE 
+12-04 12:26:26.818  9816  9847 I LanShare: presence: c6c6263a289ab8098e3ffe8485efa1e0a24f147bbc450022af5b74fc8c0d9f7a null -> OFFLINE 
+12-04 12:26:30.217  9816  9840 I LanShare: get: list Documents/: 0 folders, 41 files
+12-04 12:26:30.285  9816  9816 D LanShare: row: Plan.pdf
+12-04 12:26:30.290  9816  9816 D LanShare: row: IMG_20261101_40.jpg
+12-04 12:26:30.296  9816  9816 D LanShare: row: IMG_20261101_39.jpg
+12-04 12:26:30.302  9816  9816 D LanShare: row: IMG_20261101_38.jpg
+12-04 12:26:30.307  9816  9816 D LanShare: row: IMG_20261101_37.jpg
+12-04 12:26:30.312  9816  9816 D LanShare: row: IMG_20261101_36.jpg
+12-04 12:26:30.318  9816  9816 D LanShare: row: IMG_20261101_35.jpg
+12-04 12:26:30.323  9816  9816 D LanShare: row: IMG_20261101_34.jpg
+12-04 12:26:30.329  9816  9816 D LanShare: row: IMG_20261101_33.jpg
+12-04 12:26:30.334  9816  9816 D LanShare: row: IMG_20261101_32.jpg
+12-04 12:26:30.339  9816  9816 D LanShare: row: IMG_20261101_31.jpg
+12-04 12:26:30.346  9816  9816 D LanShare: row: IMG_20261101_30.jpg
+12-04 12:26:30.351  9816  9816 D LanShare: row: IMG_20261101_29.jpg
+12-04 12:26:30.357  9816  9816 D LanShare: row: IMG_20261101_28.jpg
+12-04 12:26:30.362  9816  9816 D LanShare: row: IMG_20261101_27.jpg
+12-04 12:26:30.367  9816  9816 D LanShare: row: IMG_20261101_26.jpg
+12-04 12:26:30.372  9816  9816 D LanShare: row: IMG_20261101_25.jpg
+12-04 12:26:30.378  9816  9816 D LanShare: row: IMG_20261101_24.jpg
+12-04 12:26:30.383  9816  9816 D LanShare: row: IMG_20261101_23.jpg
+12-04 12:26:30.388  9816  9816 D LanShare: row: IMG_20261101_22.jpg
+12-04 12:26:30.394  9816  9816 D LanShare: row: IMG_20261101_21.jpg
+12-04 12:26:30.399  9816  9816 D LanShare: row: IMG_20261101_20.jpg
+12-04 12:26:30.404  9816  9816 D LanShare: row: IMG_20261101_19.jpg
+12-04 12:26:30.410  9816  9816 D LanShare: row: IMG_20261101_18.jpg
+12-04 12:26:30.415  9816  9816 D LanShare: row: IMG_20261101_17.jpg
+12-04 12:26:30.420  9816  9816 D LanShare: row: IMG_20261101_16.jpg
+12-04 12:26:30.426  9816  9816 D LanShare: row: IMG_20261101_15.jpg
+12-04 12:26:30.431  9816  9816 D LanShare: row: IMG_20261101_14.jpg
+12-04 12:26:30.436  9816  9816 D LanShare: row: IMG_20261101_13.jpg
+12-04 12:26:30.442  9816  9816 D LanShare: row: IMG_20261101_12.jpg
+12-04 12:26:30.447  9816  9816 D LanShare: row: IMG_20261101_11.jpg
+12-04 12:26:30.452  9816  9816 D LanShare: row: IMG_20261101_10.jpg
+12-04 12:26:30.458  9816  9816 D LanShare: row: IMG_20261101_09.jpg
+12-04 12:26:30.463  9816  9816 D LanShare: row: IMG_20261101_08.jpg
+12-04 12:26:30.468  9816  9816 D LanShare: row: IMG_20261101_07.jpg
+12-04 12:26:30.474  9816  9816 D LanShare: row: IMG_20261101_06.jpg
+12-04 12:26:30.479  9816  9816 D LanShare: row: IMG_20261101_05.jpg
+12-04 12:26:30.485  9816  9816 D LanShare: row: IMG_20261101_04.jpg
+12-04 12:26:30.493  9816  9816 D LanShare: row: IMG_20261101_03.jpg
+12-04 12:26:30.500  9816  9816 D LanShare: row: IMG_20261101_02.jpg
+12-04 12:26:30.506  9816  9816 D LanShare: row: IMG_20261101_01.jpg
+12-04 12:26:30.653  9816  9816 D LanShare: ui: tick Plan.pdf at 959,648
+12-04 12:26:30.653  9816  9816 D LanShare: ui: tick IMG_20261101_40.jpg at 959,816
+12-04 12:26:30.653  9816  9816 D LanShare: ui: tick IMG_20261101_39.jpg at 959,984
+12-04 12:26:30.653  9816  9816 D LanShare: ui: tick IMG_20261101_38.jpg at 959,1152
+12-04 12:26:30.653  9816  9816 D LanShare: ui: tick IMG_20261101_37.jpg at 959,1320
+12-04 12:26:30.653  9816  9816 D LanShare: ui: tick IMG_20261101_36.jpg at 959,1488
+12-04 12:26:30.653  9816  9816 D LanShare: ui: tick IMG_20261101_35.jpg at 959,1656
+12-04 12:26:30.653  9816  9816 D LanShare: ui: tick IMG_20261101_34.jpg at 959,1824
+12-04 12:26:30.653  9816  9816 D LanShare: ui: tick IMG_20261101_33.jpg at 959,1992
+12-04 12:26:30.653  9816  9816 D LanShare: ui: tick IMG_20261101_32.jpg at 959,2160
+12-04 12:26:30.653  9816  9816 D LanShare: ui: tick IMG_20261101_31.jpg at 959,2328
+12-04 12:26:30.653  9816  9816 D LanShare: ui: tick IMG_20261101_30.jpg at 959,2496
+12-04 12:26:30.653  9816  9816 D LanShare: ui: tick IMG_20261101_29.jpg at 959,2664
+12-04 12:26:30.653  9816  9816 D LanShare: ui: tick IMG_20261101_28.jpg at 959,2832
+12-04 12:26:30.653  9816  9816 D LanShare: ui: tick IMG_20261101_27.jpg at 959,3000
+12-04 12:26:30.653  9816  9816 D LanShare: ui: tick IMG_20261101_26.jpg at 959,3168
+12-04 12:26:30.654  9816  9816 D LanShare: ui: tick IMG_20261101_25.jpg at 959,3336
+12-04 12:26:30.654  9816  9816 D LanShare: ui: tick IMG_20261101_24.jpg at 959,3504
+12-04 12:26:30.654  9816  9816 D LanShare: ui: tick IMG_20261101_23.jpg at 959,3672
+12-04 12:26:30.654  9816  9816 D LanShare: ui: tick IMG_20261101_22.jpg at 959,3840
+12-04 12:26:30.654  9816  9816 D LanShare: ui: tick IMG_20261101_21.jpg at 959,4008
+12-04 12:26:30.654  9816  9816 D LanShare: ui: tick IMG_20261101_20.jpg at 959,4176
+12-04 12:26:30.654  9816  9816 D LanShare: ui: tick IMG_20261101_19.jpg at 959,4344
+12-04 12:26:30.654  9816  9816 D LanShare: ui: tick IMG_20261101_18.jpg at 959,4512
+12-04 12:26:30.654  9816  9816 D LanShare: ui: tick IMG_20261101_17.jpg at 959,4680
+12-04 12:26:30.654  9816  9816 D LanShare: ui: tick IMG_20261101_16.jpg at 959,4848
+12-04 12:26:30.654  9816  9816 D LanShare: ui: tick IMG_20261101_15.jpg at 959,5016
+12-04 12:26:30.654  9816  9816 D LanShare: ui: tick IMG_20261101_14.jpg at 959,5184
+12-04 12:26:30.654  9816  9816 D LanShare: ui: tick IMG_20261101_13.jpg at 959,5352
+12-04 12:26:30.654  9816  9816 D LanShare: ui: tick IMG_20261101_12.jpg at 959,5520
+12-04 12:26:30.654  9816  9816 D LanShare: ui: tick IMG_20261101_11.jpg at 959,5688
+12-04 12:26:30.655  9816  9816 D LanShare: ui: tick IMG_20261101_10.jpg at 959,5856
+12-04 12:26:30.655  9816  9816 D LanShare: ui: tick IMG_20261101_09.jpg at 959,6024
+12-04 12:26:30.655  9816  9816 D LanShare: ui: tick IMG_20261101_08.jpg at 959,6192
+12-04 12:26:30.655  9816  9816 D LanShare: ui: tick IMG_20261101_07.jpg at 959,6360
+12-04 12:26:30.655  9816  9816 D LanShare: ui: tick IMG_20261101_06.jpg at 959,6528
+12-04 12:26:30.655  9816  9816 D LanShare: ui: tick IMG_20261101_05.jpg at 959,6696
+12-04 12:26:30.655  9816  9816 D LanShare: ui: tick IMG_20261101_04.jpg at 959,6864
+12-04 12:26:30.655  9816  9816 D LanShare: ui: tick IMG_20261101_03.jpg at 959,7032
+12-04 12:26:30.655  9816  9816 D LanShare: ui: tick IMG_20261101_02.jpg at 959,7200
+12-04 12:26:30.655  9816  9816 D LanShare: ui: tick IMG_20261101_01.jpg at 959,7368
+12-04 12:26:30.711  9816  9816 D LanShare: ui: primary bottom 2337 of 2209
+12-04 12:26:30.731  9816  9816 D LanShare: ui: tick Plan.pdf at 959,900
+12-04 12:26:30.731  9816  9816 D LanShare: ui: tick IMG_20261101_40.jpg at 959,1068
+12-04 12:26:30.731  9816  9816 D LanShare: ui: tick IMG_20261101_39.jpg at 959,1236
+12-04 12:26:30.731  9816  9816 D LanShare: ui: tick IMG_20261101_38.jpg at 959,1404
+12-04 12:26:30.731  9816  9816 D LanShare: ui: tick IMG_20261101_37.jpg at 959,1572
+12-04 12:26:30.732  9816  9816 D LanShare: ui: tick IMG_20261101_36.jpg at 959,1740
+12-04 12:26:30.732  9816  9816 D LanShare: ui: tick IMG_20261101_35.jpg at 959,1908
+12-04 12:26:30.732  9816  9816 D LanShare: ui: tick IMG_20261101_34.jpg at 959,2076
+12-04 12:26:30.732  9816  9816 D LanShare: ui: tick IMG_20261101_33.jpg at 959,2244
+12-04 12:26:30.732  9816  9816 D LanShare: ui: tick IMG_20261101_32.jpg at 959,2412
+12-04 12:26:30.732  9816  9816 D LanShare: ui: tick IMG_20261101_31.jpg at 959,2580
+12-04 12:26:30.732  9816  9816 D LanShare: ui: tick IMG_20261101_30.jpg at 959,2748
+12-04 12:26:30.732  9816  9816 D LanShare: ui: tick IMG_20261101_29.jpg at 959,2916
+12-04 12:26:30.732  9816  9816 D LanShare: ui: tick IMG_20261101_28.jpg at 959,3084
+12-04 12:26:30.732  9816  9816 D LanShare: ui: tick IMG_20261101_27.jpg at 959,3252
+12-04 12:26:30.732  9816  9816 D LanShare: ui: tick IMG_20261101_26.jpg at 959,3420
+12-04 12:26:30.732  9816  9816 D LanShare: ui: tick IMG_20261101_25.jpg at 959,3588
+12-04 12:26:30.732  9816  9816 D LanShare: ui: tick IMG_20261101_24.jpg at 959,3756
+12-04 12:26:30.732  9816  9816 D LanShare: ui: tick IMG_20261101_23.jpg at 959,3924
+12-04 12:26:30.732  9816  9816 D LanShare: ui: tick IMG_20261101_22.jpg at 959,4092
+12-04 12:26:30.732  9816  9816 D LanShare: ui: tick IMG_20261101_21.jpg at 959,4260
+12-04 12:26:30.733  9816  9816 D LanShare: ui: tick IMG_20261101_20.jpg at 959,4428
+12-04 12:26:30.733  9816  9816 D LanShare: ui: tick IMG_20261101_19.jpg at 959,4596
+12-04 12:26:30.733  9816  9816 D LanShare: ui: tick IMG_20261101_18.jpg at 959,4764
+12-04 12:26:30.733  9816  9816 D LanShare: ui: tick IMG_20261101_17.jpg at 959,4932
+12-04 12:26:30.733  9816  9816 D LanShare: ui: tick IMG_20261101_16.jpg at 959,5100
+12-04 12:26:30.733  9816  9816 D LanShare: ui: tick IMG_20261101_15.jpg at 959,5268
+12-04 12:26:30.733  9816  9816 D LanShare: ui: tick IMG_20261101_14.jpg at 959,5436
+12-04 12:26:30.733  9816  9816 D LanShare: ui: tick IMG_20261101_13.jpg at 959,5604
+12-04 12:26:30.733  9816  9816 D LanShare: ui: tick IMG_20261101_12.jpg at 959,5772
+12-04 12:26:30.733  9816  9816 D LanShare: ui: tick IMG_20261101_11.jpg at 959,5940
+12-04 12:26:30.733  9816  9816 D LanShare: ui: tick IMG_20261101_10.jpg at 959,6108
+12-04 12:26:30.733  9816  9816 D LanShare: ui: tick IMG_20261101_09.jpg at 959,6276
+12-04 12:26:30.733  9816  9816 D LanShare: ui: tick IMG_20261101_08.jpg at 959,6444
+12-04 12:26:30.733  9816  9816 D LanShare: ui: tick IMG_20261101_07.jpg at 959,6612
+12-04 12:26:30.733  9816  9816 D LanShare: ui: tick IMG_20261101_06.jpg at 959,6780
+12-04 12:26:30.733  9816  9816 D LanShare: ui: tick IMG_20261101_05.jpg at 959,6948
+12-04 12:26:30.733  9816  9816 D LanShare: ui: tick IMG_20261101_04.jpg at 959,7116
+12-04 12:26:30.734  9816  9816 D LanShare: ui: tick IMG_20261101_03.jpg at 959,7284
+12-04 12:26:30.734  9816  9816 D LanShare: ui: tick IMG_20261101_02.jpg at 959,7452
+12-04 12:26:30.734  9816  9816 D LanShare: ui: tick IMG_20261101_01.jpg at 959,7620
+12-04 12:26:34.920  9816  9816 I LanShare: transfer in started: Plan.pdf (1 files) from DESKTOP-NIKHIL
+12-04 12:26:35.244  9816  9816 D LanShare: ui: Cancel at 869,493
+12-04 12:26:35.244  9816  9816 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,914
+12-04 12:26:35.244  9816  9816 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,914
+12-04 12:26:35.244  9816  9816 D LanShare: ui: Browse Test phone at 532,1156
+12-04 12:26:35.244  9816  9816 D LanShare: ui: Cast Third phone at 405,1398
+12-04 12:26:35.245  9816  9816 D LanShare: ui: Browse Third phone at 532,1398
+12-04 12:26:35.431  9816  9995 I LanShare: open: Plan.pdf from DESKTOP-NIKHIL: fetched 50000 bytes
+12-04 12:26:35.432  9816  9995 I LanShare: transfer in DONE: Plan.pdf 
+12-04 12:26:35.467  9816  9816 D LanShare: row: Plan.pdf
+12-04 12:26:35.473  9816  9816 D LanShare: row: IMG_20261101_40.jpg
+12-04 12:26:35.479  9816  9816 D LanShare: row: IMG_20261101_39.jpg
+12-04 12:26:35.484  9816  9816 D LanShare: row: IMG_20261101_38.jpg
+12-04 12:26:35.490  9816  9816 D LanShare: row: IMG_20261101_37.jpg
+12-04 12:26:35.495  9816  9816 D LanShare: row: IMG_20261101_36.jpg
+12-04 12:26:35.501  9816  9816 D LanShare: row: IMG_20261101_35.jpg
+12-04 12:26:35.507  9816  9816 D LanShare: row: IMG_20261101_34.jpg
+12-04 12:26:35.512  9816  9816 D LanShare: row: IMG_20261101_33.jpg
+12-04 12:26:35.518  9816  9816 D LanShare: row: IMG_20261101_32.jpg
+12-04 12:26:35.524  9816  9816 D LanShare: row: IMG_20261101_31.jpg
+12-04 12:26:35.530  9816  9816 D LanShare: row: IMG_20261101_30.jpg
+12-04 12:26:35.535  9816  9816 D LanShare: row: IMG_20261101_29.jpg
+12-04 12:26:35.541  9816  9816 D LanShare: row: IMG_20261101_28.jpg
+12-04 12:26:35.547  9816  9816 D LanShare: row: IMG_20261101_27.jpg
+12-04 12:26:35.553  9816  9816 D LanShare: row: IMG_20261101_26.jpg
+12-04 12:26:35.558  9816  9816 D LanShare: row: IMG_20261101_25.jpg
+12-04 12:26:35.564  9816  9816 D LanShare: row: IMG_20261101_24.jpg
+12-04 12:26:35.570  9816  9816 D LanShare: row: IMG_20261101_23.jpg
+12-04 12:26:35.575  9816  9816 D LanShare: row: IMG_20261101_22.jpg
+12-04 12:26:35.581  9816  9816 D LanShare: row: IMG_20261101_21.jpg
+12-04 12:26:35.586  9816  9816 D LanShare: row: IMG_20261101_20.jpg
+12-04 12:26:35.593  9816  9816 D LanShare: row: IMG_20261101_19.jpg
+12-04 12:26:35.598  9816  9816 D LanShare: row: IMG_20261101_18.jpg
+12-04 12:26:35.604  9816  9816 D LanShare: row: IMG_20261101_17.jpg
+12-04 12:26:35.609  9816  9816 D LanShare: row: IMG_20261101_16.jpg
+12-04 12:26:35.615  9816  9816 D LanShare: row: IMG_20261101_15.jpg
+12-04 12:26:35.620  9816  9816 D LanShare: row: IMG_20261101_14.jpg
+12-04 12:26:35.626  9816  9816 D LanShare: row: IMG_20261101_13.jpg
+12-04 12:26:35.631  9816  9816 D LanShare: row: IMG_20261101_12.jpg
+12-04 12:26:35.637  9816  9816 D LanShare: row: IMG_20261101_11.jpg
+12-04 12:26:35.643  9816  9816 D LanShare: row: IMG_20261101_10.jpg
+12-04 12:26:35.649  9816  9816 D LanShare: row: IMG_20261101_09.jpg
+12-04 12:26:35.655  9816  9816 D LanShare: row: IMG_20261101_08.jpg
+12-04 12:26:35.660  9816  9816 D LanShare: row: IMG_20261101_07.jpg
+12-04 12:26:35.666  9816  9816 D LanShare: row: IMG_20261101_06.jpg
+12-04 12:26:35.672  9816  9816 D LanShare: row: IMG_20261101_05.jpg
+12-04 12:26:35.677  9816  9816 D LanShare: row: IMG_20261101_04.jpg
+12-04 12:26:35.683  9816  9816 D LanShare: row: IMG_20261101_03.jpg
+12-04 12:26:35.688  9816  9816 D LanShare: row: IMG_20261101_02.jpg
+12-04 12:26:35.693  9816  9816 D LanShare: row: IMG_20261101_01.jpg
+12-04 12:26:35.708  9816  9816 I LanShare: open: showing Plan.pdf
+12-04 12:26:35.876  9816  9816 D LanShare: ui: tick Plan.pdf at 959,900
+12-04 12:26:35.876  9816  9816 D LanShare: ui: tick IMG_20261101_40.jpg at 959,1068
+12-04 12:26:35.876  9816  9816 D LanShare: ui: tick IMG_20261101_39.jpg at 959,1236
+12-04 12:26:35.876  9816  9816 D LanShare: ui: tick IMG_20261101_38.jpg at 959,1404
+12-04 12:26:35.876  9816  9816 D LanShare: ui: tick IMG_20261101_37.jpg at 959,1572
+12-04 12:26:35.876  9816  9816 D LanShare: ui: tick IMG_20261101_36.jpg at 959,1740
+12-04 12:26:35.876  9816  9816 D LanShare: ui: tick IMG_20261101_35.jpg at 959,1908
+12-04 12:26:35.876  9816  9816 D LanShare: ui: tick IMG_20261101_34.jpg at 959,2076
+12-04 12:26:35.876  9816  9816 D LanShare: ui: tick IMG_20261101_33.jpg at 959,2244
+12-04 12:26:35.876  9816  9816 D LanShare: ui: tick IMG_20261101_32.jpg at 959,2412
+12-04 12:26:35.876  9816  9816 D LanShare: ui: tick IMG_20261101_31.jpg at 959,2580
+12-04 12:26:35.877  9816  9816 D LanShare: ui: tick IMG_20261101_30.jpg at 959,2748
+12-04 12:26:35.877  9816  9816 D LanShare: ui: tick IMG_20261101_29.jpg at 959,2916
+12-04 12:26:35.877  9816  9816 D LanShare: ui: tick IMG_20261101_28.jpg at 959,3084
+12-04 12:26:35.877  9816  9816 D LanShare: ui: tick IMG_20261101_27.jpg at 959,3252
+12-04 12:26:35.877  9816  9816 D LanShare: ui: tick IMG_20261101_26.jpg at 959,3420
+12-04 12:26:35.877  9816  9816 D LanShare: ui: tick IMG_20261101_25.jpg at 959,3588
+12-04 12:26:35.877  9816  9816 D LanShare: ui: tick IMG_20261101_24.jpg at 959,3756
+12-04 12:26:35.877  9816  9816 D LanShare: ui: tick IMG_20261101_23.jpg at 959,3924
+12-04 12:26:35.877  9816  9816 D LanShare: ui: tick IMG_20261101_22.jpg at 959,4092
+12-04 12:26:35.877  9816  9816 D LanShare: ui: tick IMG_20261101_21.jpg at 959,4260
+12-04 12:26:35.877  9816  9816 D LanShare: ui: tick IMG_20261101_20.jpg at 959,4428
+12-04 12:26:35.877  9816  9816 D LanShare: ui: tick IMG_20261101_19.jpg at 959,4596
+12-04 12:26:35.877  9816  9816 D LanShare: ui: tick IMG_20261101_18.jpg at 959,4764
+12-04 12:26:35.878  9816  9816 D LanShare: ui: tick IMG_20261101_17.jpg at 959,4932
+12-04 12:26:35.878  9816  9816 D LanShare: ui: tick IMG_20261101_16.jpg at 959,5100
+12-04 12:26:35.878  9816  9816 D LanShare: ui: tick IMG_20261101_15.jpg at 959,5268
+12-04 12:26:35.878  9816  9816 D LanShare: ui: tick IMG_20261101_14.jpg at 959,5436
+12-04 12:26:35.878  9816  9816 D LanShare: ui: tick IMG_20261101_13.jpg at 959,5604
+12-04 12:26:35.878  9816  9816 D LanShare: ui: tick IMG_20261101_12.jpg at 959,5772
+12-04 12:26:35.878  9816  9816 D LanShare: ui: tick IMG_20261101_11.jpg at 959,5940
+12-04 12:26:35.878  9816  9816 D LanShare: ui: tick IMG_20261101_10.jpg at 959,6108
+12-04 12:26:35.878  9816  9816 D LanShare: ui: tick IMG_20261101_09.jpg at 959,6276
+12-04 12:26:35.878  9816  9816 D LanShare: ui: tick IMG_20261101_08.jpg at 959,6444
+12-04 12:26:35.878  9816  9816 D LanShare: ui: tick IMG_20261101_07.jpg at 959,6612
+12-04 12:26:35.878  9816  9816 D LanShare: ui: tick IMG_20261101_06.jpg at 959,6780
+12-04 12:26:35.878  9816  9816 D LanShare: ui: tick IMG_20261101_05.jpg at 959,6948
+12-04 12:26:35.878  9816  9816 D LanShare: ui: tick IMG_20261101_04.jpg at 959,7116
+12-04 12:26:35.879  9816  9816 D LanShare: ui: tick IMG_20261101_03.jpg at 959,7284
+12-04 12:26:35.879  9816  9816 D LanShare: ui: tick IMG_20261101_02.jpg at 959,7452
+12-04 12:26:35.879  9816  9816 D LanShare: ui: tick IMG_20261101_01.jpg at 959,7620
+12-04 12:26:35.959  9816  9816 D LanShare: ui: primary bottom 2168 of 2209
+12-04 12:26:36.227  9816  9816 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,861
+12-04 12:26:36.227  9816  9816 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,861
+12-04 12:26:36.227  9816  9816 D LanShare: ui: Browse Test phone at 532,1103
+12-04 12:26:36.227  9816  9816 D LanShare: ui: Cast Third phone at 405,1345
+12-04 12:26:36.229  9816  9816 D LanShare: ui: Browse Third phone at 532,1345
+12-04 12:26:40.355 10160 10160 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:26:40.413 10160 10160 I LanShare: history: loaded 20 items
+12-04 12:26:40.462 10160 10160 I LanShare: screen: home: DESKTOP-NIKHIL, Test phone, Third phone
+12-04 12:26:40.508 10160 10181 I LanShare: direct share: 3 target(s)
+12-04 12:26:40.611 10160 10160 I LanShare: receiving on port 47821
+12-04 12:26:40.636 10160 10160 I LanShare: test hook: get_sheet
+12-04 12:26:40.677 10160 10160 D LanShare: row: Paste from DESKTOP-NIKHIL
+12-04 12:26:40.682 10160 10160 I LanShare: sheet: Browse DESKTOP-NIKHIL
+12-04 12:26:40.749 10160 10188 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:26:40.760 10160 10181 I LanShare: get: folders from DESKTOP-NIKHIL: Downloads, Documents, Desktop, Pictures
+12-04 12:26:42.033 10160 10160 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:26:42.033 10160 10160 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:26:42.037 10160 10160 D LanShare: ui: Browse Test phone at 532,832
+12-04 12:26:42.037 10160 10160 D LanShare: ui: Cast Third phone at 405,1074
+12-04 12:26:42.038 10160 10160 D LanShare: ui: Browse Third phone at 532,1074
+12-04 12:26:42.328 10160 10160 D LanShare: row: Paste from DESKTOP-NIKHIL
+12-04 12:26:42.339 10160 10160 D LanShare: row: Downloads
+12-04 12:26:42.368 10160 10160 D LanShare: row: Documents
+12-04 12:26:42.392 10160 10160 D LanShare: row: Desktop
+12-04 12:26:42.407 10160 10160 D LanShare: row: Pictures
+12-04 12:26:43.362 10160 10188 I LanShare: presence: a80129f4cf5f2bbdd69ba514b0afb676a5256fee5927f2013aa4874f0b3e33ca null -> OFFLINE 
+12-04 12:26:43.375 10160 10188 I LanShare: presence: c6c6263a289ab8098e3ffe8485efa1e0a24f147bbc450022af5b74fc8c0d9f7a null -> OFFLINE 
+12-04 12:26:46.588 10160 10181 I LanShare: get: list Documents/: 0 folders, 41 files
+12-04 12:26:46.656 10160 10160 D LanShare: row: Plan.pdf
+12-04 12:26:46.662 10160 10160 D LanShare: row: IMG_20261101_40.jpg
+12-04 12:26:46.667 10160 10160 D LanShare: row: IMG_20261101_39.jpg
+12-04 12:26:46.673 10160 10160 D LanShare: row: IMG_20261101_38.jpg
+12-04 12:26:46.678 10160 10160 D LanShare: row: IMG_20261101_37.jpg
+12-04 12:26:46.684 10160 10160 D LanShare: row: IMG_20261101_36.jpg
+12-04 12:26:46.690 10160 10160 D LanShare: row: IMG_20261101_35.jpg
+12-04 12:26:46.695 10160 10160 D LanShare: row: IMG_20261101_34.jpg
+12-04 12:26:46.701 10160 10160 D LanShare: row: IMG_20261101_33.jpg
+12-04 12:26:46.706 10160 10160 D LanShare: row: IMG_20261101_32.jpg
+12-04 12:26:46.712 10160 10160 D LanShare: row: IMG_20261101_31.jpg
+12-04 12:26:46.717 10160 10160 D LanShare: row: IMG_20261101_30.jpg
+12-04 12:26:46.723 10160 10160 D LanShare: row: IMG_20261101_29.jpg
+12-04 12:26:46.729 10160 10160 D LanShare: row: IMG_20261101_28.jpg
+12-04 12:26:46.734 10160 10160 D LanShare: row: IMG_20261101_27.jpg
+12-04 12:26:46.740 10160 10160 D LanShare: row: IMG_20261101_26.jpg
+12-04 12:26:46.746 10160 10160 D LanShare: row: IMG_20261101_25.jpg
+12-04 12:26:46.751 10160 10160 D LanShare: row: IMG_20261101_24.jpg
+12-04 12:26:46.757 10160 10160 D LanShare: row: IMG_20261101_23.jpg
+12-04 12:26:46.762 10160 10160 D LanShare: row: IMG_20261101_22.jpg
+12-04 12:26:46.768 10160 10160 D LanShare: row: IMG_20261101_21.jpg
+12-04 12:26:46.773 10160 10160 D LanShare: row: IMG_20261101_20.jpg
+12-04 12:26:46.779 10160 10160 D LanShare: row: IMG_20261101_19.jpg
+12-04 12:26:46.784 10160 10160 D LanShare: row: IMG_20261101_18.jpg
+12-04 12:26:46.789 10160 10160 D LanShare: row: IMG_20261101_17.jpg
+12-04 12:26:46.795 10160 10160 D LanShare: row: IMG_20261101_16.jpg
+12-04 12:26:46.801 10160 10160 D LanShare: row: IMG_20261101_15.jpg
+12-04 12:26:46.806 10160 10160 D LanShare: row: IMG_20261101_14.jpg
+12-04 12:26:46.812 10160 10160 D LanShare: row: IMG_20261101_13.jpg
+12-04 12:26:46.817 10160 10160 D LanShare: row: IMG_20261101_12.jpg
+12-04 12:26:46.823 10160 10160 D LanShare: row: IMG_20261101_11.jpg
+12-04 12:26:46.829 10160 10160 D LanShare: row: IMG_20261101_10.jpg
+12-04 12:26:46.834 10160 10160 D LanShare: row: IMG_20261101_09.jpg
+12-04 12:26:46.839 10160 10160 D LanShare: row: IMG_20261101_08.jpg
+12-04 12:26:46.845 10160 10160 D LanShare: row: IMG_20261101_07.jpg
+12-04 12:26:46.850 10160 10160 D LanShare: row: IMG_20261101_06.jpg
+12-04 12:26:46.856 10160 10160 D LanShare: row: IMG_20261101_05.jpg
+12-04 12:26:46.861 10160 10160 D LanShare: row: IMG_20261101_04.jpg
+12-04 12:26:46.867 10160 10160 D LanShare: row: IMG_20261101_03.jpg
+12-04 12:26:46.872 10160 10160 D LanShare: row: IMG_20261101_02.jpg
+12-04 12:26:46.878 10160 10160 D LanShare: row: IMG_20261101_01.jpg
+12-04 12:26:47.014 10160 10160 D LanShare: ui: tick Plan.pdf at 959,648
+12-04 12:26:47.014 10160 10160 D LanShare: ui: tick IMG_20261101_40.jpg at 959,816
+12-04 12:26:47.014 10160 10160 D LanShare: ui: tick IMG_20261101_39.jpg at 959,984
+12-04 12:26:47.014 10160 10160 D LanShare: ui: tick IMG_20261101_38.jpg at 959,1152
+12-04 12:26:47.014 10160 10160 D LanShare: ui: tick IMG_20261101_37.jpg at 959,1320
+12-04 12:26:47.015 10160 10160 D LanShare: ui: tick IMG_20261101_36.jpg at 959,1488
+12-04 12:26:47.015 10160 10160 D LanShare: ui: tick IMG_20261101_35.jpg at 959,1656
+12-04 12:26:47.015 10160 10160 D LanShare: ui: tick IMG_20261101_34.jpg at 959,1824
+12-04 12:26:47.015 10160 10160 D LanShare: ui: tick IMG_20261101_33.jpg at 959,1992
+12-04 12:26:47.015 10160 10160 D LanShare: ui: tick IMG_20261101_32.jpg at 959,2160
+12-04 12:26:47.015 10160 10160 D LanShare: ui: tick IMG_20261101_31.jpg at 959,2328
+12-04 12:26:47.015 10160 10160 D LanShare: ui: tick IMG_20261101_30.jpg at 959,2496
+12-04 12:26:47.015 10160 10160 D LanShare: ui: tick IMG_20261101_29.jpg at 959,2664
+12-04 12:26:47.015 10160 10160 D LanShare: ui: tick IMG_20261101_28.jpg at 959,2832
+12-04 12:26:47.016 10160 10160 D LanShare: ui: tick IMG_20261101_27.jpg at 959,3000
+12-04 12:26:47.016 10160 10160 D LanShare: ui: tick IMG_20261101_26.jpg at 959,3168
+12-04 12:26:47.016 10160 10160 D LanShare: ui: tick IMG_20261101_25.jpg at 959,3336
+12-04 12:26:47.016 10160 10160 D LanShare: ui: tick IMG_20261101_24.jpg at 959,3504
+12-04 12:26:47.016 10160 10160 D LanShare: ui: tick IMG_20261101_23.jpg at 959,3672
+12-04 12:26:47.016 10160 10160 D LanShare: ui: tick IMG_20261101_22.jpg at 959,3840
+12-04 12:26:47.016 10160 10160 D LanShare: ui: tick IMG_20261101_21.jpg at 959,4008
+12-04 12:26:47.016 10160 10160 D LanShare: ui: tick IMG_20261101_20.jpg at 959,4176
+12-04 12:26:47.016 10160 10160 D LanShare: ui: tick IMG_20261101_19.jpg at 959,4344
+12-04 12:26:47.017 10160 10160 D LanShare: ui: tick IMG_20261101_18.jpg at 959,4512
+12-04 12:26:47.017 10160 10160 D LanShare: ui: tick IMG_20261101_17.jpg at 959,4680
+12-04 12:26:47.017 10160 10160 D LanShare: ui: tick IMG_20261101_16.jpg at 959,4848
+12-04 12:26:47.017 10160 10160 D LanShare: ui: tick IMG_20261101_15.jpg at 959,5016
+12-04 12:26:47.017 10160 10160 D LanShare: ui: tick IMG_20261101_14.jpg at 959,5184
+12-04 12:26:47.017 10160 10160 D LanShare: ui: tick IMG_20261101_13.jpg at 959,5352
+12-04 12:26:47.017 10160 10160 D LanShare: ui: tick IMG_20261101_12.jpg at 959,5520
+12-04 12:26:47.017 10160 10160 D LanShare: ui: tick IMG_20261101_11.jpg at 959,5688
+12-04 12:26:47.017 10160 10160 D LanShare: ui: tick IMG_20261101_10.jpg at 959,5856
+12-04 12:26:47.018 10160 10160 D LanShare: ui: tick IMG_20261101_09.jpg at 959,6024
+12-04 12:26:47.018 10160 10160 D LanShare: ui: tick IMG_20261101_08.jpg at 959,6192
+12-04 12:26:47.018 10160 10160 D LanShare: ui: tick IMG_20261101_07.jpg at 959,6360
+12-04 12:26:47.018 10160 10160 D LanShare: ui: tick IMG_20261101_06.jpg at 959,6528
+12-04 12:26:47.018 10160 10160 D LanShare: ui: tick IMG_20261101_05.jpg at 959,6696
+12-04 12:26:47.018 10160 10160 D LanShare: ui: tick IMG_20261101_04.jpg at 959,6864
+12-04 12:26:47.018 10160 10160 D LanShare: ui: tick IMG_20261101_03.jpg at 959,7032
+12-04 12:26:47.018 10160 10160 D LanShare: ui: tick IMG_20261101_02.jpg at 959,7200
+12-04 12:26:47.018 10160 10160 D LanShare: ui: tick IMG_20261101_01.jpg at 959,7368
+12-04 12:26:47.078 10160 10160 D LanShare: ui: primary bottom 2337 of 2209
+12-04 12:26:47.120 10160 10160 D LanShare: ui: tick Plan.pdf at 959,900
+12-04 12:26:47.121 10160 10160 D LanShare: ui: tick IMG_20261101_40.jpg at 959,1068
+12-04 12:26:47.121 10160 10160 D LanShare: ui: tick IMG_20261101_39.jpg at 959,1236
+12-04 12:26:47.121 10160 10160 D LanShare: ui: tick IMG_20261101_38.jpg at 959,1404
+12-04 12:26:47.121 10160 10160 D LanShare: ui: tick IMG_20261101_37.jpg at 959,1572
+12-04 12:26:47.121 10160 10160 D LanShare: ui: tick IMG_20261101_36.jpg at 959,1740
+12-04 12:26:47.121 10160 10160 D LanShare: ui: tick IMG_20261101_35.jpg at 959,1908
+12-04 12:26:47.121 10160 10160 D LanShare: ui: tick IMG_20261101_34.jpg at 959,2076
+12-04 12:26:47.121 10160 10160 D LanShare: ui: tick IMG_20261101_33.jpg at 959,2244
+12-04 12:26:47.121 10160 10160 D LanShare: ui: tick IMG_20261101_32.jpg at 959,2412
+12-04 12:26:47.121 10160 10160 D LanShare: ui: tick IMG_20261101_31.jpg at 959,2580
+12-04 12:26:47.121 10160 10160 D LanShare: ui: tick IMG_20261101_30.jpg at 959,2748
+12-04 12:26:47.121 10160 10160 D LanShare: ui: tick IMG_20261101_29.jpg at 959,2916
+12-04 12:26:47.121 10160 10160 D LanShare: ui: tick IMG_20261101_28.jpg at 959,3084
+12-04 12:26:47.121 10160 10160 D LanShare: ui: tick IMG_20261101_27.jpg at 959,3252
+12-04 12:26:47.121 10160 10160 D LanShare: ui: tick IMG_20261101_26.jpg at 959,3420
+12-04 12:26:47.121 10160 10160 D LanShare: ui: tick IMG_20261101_25.jpg at 959,3588
+12-04 12:26:47.121 10160 10160 D LanShare: ui: tick IMG_20261101_24.jpg at 959,3756
+12-04 12:26:47.122 10160 10160 D LanShare: ui: tick IMG_20261101_23.jpg at 959,3924
+12-04 12:26:47.122 10160 10160 D LanShare: ui: tick IMG_20261101_22.jpg at 959,4092
+12-04 12:26:47.122 10160 10160 D LanShare: ui: tick IMG_20261101_21.jpg at 959,4260
+12-04 12:26:47.122 10160 10160 D LanShare: ui: tick IMG_20261101_20.jpg at 959,4428
+12-04 12:26:47.122 10160 10160 D LanShare: ui: tick IMG_20261101_19.jpg at 959,4596
+12-04 12:26:47.122 10160 10160 D LanShare: ui: tick IMG_20261101_18.jpg at 959,4764
+12-04 12:26:47.122 10160 10160 D LanShare: ui: tick IMG_20261101_17.jpg at 959,4932
+12-04 12:26:47.122 10160 10160 D LanShare: ui: tick IMG_20261101_16.jpg at 959,5100
+12-04 12:26:47.122 10160 10160 D LanShare: ui: tick IMG_20261101_15.jpg at 959,5268
+12-04 12:26:47.122 10160 10160 D LanShare: ui: tick IMG_20261101_14.jpg at 959,5436
+12-04 12:26:47.122 10160 10160 D LanShare: ui: tick IMG_20261101_13.jpg at 959,5604
+12-04 12:26:47.122 10160 10160 D LanShare: ui: tick IMG_20261101_12.jpg at 959,5772
+12-04 12:26:47.122 10160 10160 D LanShare: ui: tick IMG_20261101_11.jpg at 959,5940
+12-04 12:26:47.122 10160 10160 D LanShare: ui: tick IMG_20261101_10.jpg at 959,6108
+12-04 12:26:47.122 10160 10160 D LanShare: ui: tick IMG_20261101_09.jpg at 959,6276
+12-04 12:26:47.123 10160 10160 D LanShare: ui: tick IMG_20261101_08.jpg at 959,6444
+12-04 12:26:47.123 10160 10160 D LanShare: ui: tick IMG_20261101_07.jpg at 959,6612
+12-04 12:26:47.123 10160 10160 D LanShare: ui: tick IMG_20261101_06.jpg at 959,6780
+12-04 12:26:47.123 10160 10160 D LanShare: ui: tick IMG_20261101_05.jpg at 959,6948
+12-04 12:26:47.123 10160 10160 D LanShare: ui: tick IMG_20261101_04.jpg at 959,7116
+12-04 12:26:47.123 10160 10160 D LanShare: ui: tick IMG_20261101_03.jpg at 959,7284
+12-04 12:26:47.123 10160 10160 D LanShare: ui: tick IMG_20261101_02.jpg at 959,7452
+12-04 12:26:47.123 10160 10160 D LanShare: ui: tick IMG_20261101_01.jpg at 959,7620
+12-04 12:26:49.820 10160 10160 I LanShare: open: Plan.pdf from the cache
+12-04 12:26:49.909 10160 10160 D LanShare: row: Plan.pdf
+12-04 12:26:49.916 10160 10160 D LanShare: row: IMG_20261101_40.jpg
+12-04 12:26:49.921 10160 10160 D LanShare: row: IMG_20261101_39.jpg
+12-04 12:26:49.926 10160 10160 D LanShare: row: IMG_20261101_38.jpg
+12-04 12:26:49.932 10160 10160 D LanShare: row: IMG_20261101_37.jpg
+12-04 12:26:49.937 10160 10160 D LanShare: row: IMG_20261101_36.jpg
+12-04 12:26:49.942 10160 10160 D LanShare: row: IMG_20261101_35.jpg
+12-04 12:26:49.947 10160 10160 D LanShare: row: IMG_20261101_34.jpg
+12-04 12:26:49.953 10160 10160 D LanShare: row: IMG_20261101_33.jpg
+12-04 12:26:49.958 10160 10160 D LanShare: row: IMG_20261101_32.jpg
+12-04 12:26:49.964 10160 10160 D LanShare: row: IMG_20261101_31.jpg
+12-04 12:26:49.969 10160 10160 D LanShare: row: IMG_20261101_30.jpg
+12-04 12:26:49.975 10160 10160 D LanShare: row: IMG_20261101_29.jpg
+12-04 12:26:49.980 10160 10160 D LanShare: row: IMG_20261101_28.jpg
+12-04 12:26:49.986 10160 10160 D LanShare: row: IMG_20261101_27.jpg
+12-04 12:26:49.991 10160 10160 D LanShare: row: IMG_20261101_26.jpg
+12-04 12:26:49.997 10160 10160 D LanShare: row: IMG_20261101_25.jpg
+12-04 12:26:50.002 10160 10160 D LanShare: row: IMG_20261101_24.jpg
+12-04 12:26:50.008 10160 10160 D LanShare: row: IMG_20261101_23.jpg
+12-04 12:26:50.014 10160 10160 D LanShare: row: IMG_20261101_22.jpg
+12-04 12:26:50.019 10160 10160 D LanShare: row: IMG_20261101_21.jpg
+12-04 12:26:50.025 10160 10160 D LanShare: row: IMG_20261101_20.jpg
+12-04 12:26:50.031 10160 10160 D LanShare: row: IMG_20261101_19.jpg
+12-04 12:26:50.037 10160 10160 D LanShare: row: IMG_20261101_18.jpg
+12-04 12:26:50.043 10160 10160 D LanShare: row: IMG_20261101_17.jpg
+12-04 12:26:50.048 10160 10160 D LanShare: row: IMG_20261101_16.jpg
+12-04 12:26:50.054 10160 10160 D LanShare: row: IMG_20261101_15.jpg
+12-04 12:26:50.061 10160 10160 D LanShare: row: IMG_20261101_14.jpg
+12-04 12:26:50.068 10160 10160 D LanShare: row: IMG_20261101_13.jpg
+12-04 12:26:50.075 10160 10160 D LanShare: row: IMG_20261101_12.jpg
+12-04 12:26:50.082 10160 10160 D LanShare: row: IMG_20261101_11.jpg
+12-04 12:26:50.091 10160 10160 D LanShare: row: IMG_20261101_10.jpg
+12-04 12:26:50.100 10160 10160 D LanShare: row: IMG_20261101_09.jpg
+12-04 12:26:50.110 10160 10160 D LanShare: row: IMG_20261101_08.jpg
+12-04 12:26:50.119 10160 10160 D LanShare: row: IMG_20261101_07.jpg
+12-04 12:26:50.129 10160 10160 D LanShare: row: IMG_20261101_06.jpg
+12-04 12:26:50.138 10160 10160 D LanShare: row: IMG_20261101_05.jpg
+12-04 12:26:50.148 10160 10160 D LanShare: row: IMG_20261101_04.jpg
+12-04 12:26:50.157 10160 10160 D LanShare: row: IMG_20261101_03.jpg
+12-04 12:26:50.167 10160 10160 D LanShare: row: IMG_20261101_02.jpg
+12-04 12:26:50.176 10160 10160 D LanShare: row: IMG_20261101_01.jpg
+12-04 12:26:50.193 10160 10160 I LanShare: open: showing Plan.pdf
+12-04 12:26:50.429 10160 10160 D LanShare: ui: tick Plan.pdf at 959,900
+12-04 12:26:50.429 10160 10160 D LanShare: ui: tick IMG_20261101_40.jpg at 959,1068
+12-04 12:26:50.429 10160 10160 D LanShare: ui: tick IMG_20261101_39.jpg at 959,1236
+12-04 12:26:50.429 10160 10160 D LanShare: ui: tick IMG_20261101_38.jpg at 959,1404
+12-04 12:26:50.429 10160 10160 D LanShare: ui: tick IMG_20261101_37.jpg at 959,1572
+12-04 12:26:50.429 10160 10160 D LanShare: ui: tick IMG_20261101_36.jpg at 959,1740
+12-04 12:26:50.429 10160 10160 D LanShare: ui: tick IMG_20261101_35.jpg at 959,1908
+12-04 12:26:50.429 10160 10160 D LanShare: ui: tick IMG_20261101_34.jpg at 959,2076
+12-04 12:26:50.429 10160 10160 D LanShare: ui: tick IMG_20261101_33.jpg at 959,2244
+12-04 12:26:50.429 10160 10160 D LanShare: ui: tick IMG_20261101_32.jpg at 959,2412
+12-04 12:26:50.429 10160 10160 D LanShare: ui: tick IMG_20261101_31.jpg at 959,2580
+12-04 12:26:50.429 10160 10160 D LanShare: ui: tick IMG_20261101_30.jpg at 959,2748
+12-04 12:26:50.429 10160 10160 D LanShare: ui: tick IMG_20261101_29.jpg at 959,2916
+12-04 12:26:50.430 10160 10160 D LanShare: ui: tick IMG_20261101_28.jpg at 959,3084
+12-04 12:26:50.430 10160 10160 D LanShare: ui: tick IMG_20261101_27.jpg at 959,3252
+12-04 12:26:50.430 10160 10160 D LanShare: ui: tick IMG_20261101_26.jpg at 959,3420
+12-04 12:26:50.430 10160 10160 D LanShare: ui: tick IMG_20261101_25.jpg at 959,3588
+12-04 12:26:50.430 10160 10160 D LanShare: ui: tick IMG_20261101_24.jpg at 959,3756
+12-04 12:26:50.430 10160 10160 D LanShare: ui: tick IMG_20261101_23.jpg at 959,3924
+12-04 12:26:50.430 10160 10160 D LanShare: ui: tick IMG_20261101_22.jpg at 959,4092
+12-04 12:26:50.430 10160 10160 D LanShare: ui: tick IMG_20261101_21.jpg at 959,4260
+12-04 12:26:50.430 10160 10160 D LanShare: ui: tick IMG_20261101_20.jpg at 959,4428
+12-04 12:26:50.430 10160 10160 D LanShare: ui: tick IMG_20261101_19.jpg at 959,4596
+12-04 12:26:50.430 10160 10160 D LanShare: ui: tick IMG_20261101_18.jpg at 959,4764
+12-04 12:26:50.430 10160 10160 D LanShare: ui: tick IMG_20261101_17.jpg at 959,4932
+12-04 12:26:50.430 10160 10160 D LanShare: ui: tick IMG_20261101_16.jpg at 959,5100
+12-04 12:26:50.430 10160 10160 D LanShare: ui: tick IMG_20261101_15.jpg at 959,5268
+12-04 12:26:50.430 10160 10160 D LanShare: ui: tick IMG_20261101_14.jpg at 959,5436
+12-04 12:26:50.430 10160 10160 D LanShare: ui: tick IMG_20261101_13.jpg at 959,5604
+12-04 12:26:50.431 10160 10160 D LanShare: ui: tick IMG_20261101_12.jpg at 959,5772
+12-04 12:26:50.431 10160 10160 D LanShare: ui: tick IMG_20261101_11.jpg at 959,5940
+12-04 12:26:50.431 10160 10160 D LanShare: ui: tick IMG_20261101_10.jpg at 959,6108
+12-04 12:26:50.431 10160 10160 D LanShare: ui: tick IMG_20261101_09.jpg at 959,6276
+12-04 12:26:50.431 10160 10160 D LanShare: ui: tick IMG_20261101_08.jpg at 959,6444
+12-04 12:26:50.431 10160 10160 D LanShare: ui: tick IMG_20261101_07.jpg at 959,6612
+12-04 12:26:50.431 10160 10160 D LanShare: ui: tick IMG_20261101_06.jpg at 959,6780
+12-04 12:26:50.431 10160 10160 D LanShare: ui: tick IMG_20261101_05.jpg at 959,6948
+12-04 12:26:50.431 10160 10160 D LanShare: ui: tick IMG_20261101_04.jpg at 959,7116
+12-04 12:26:50.431 10160 10160 D LanShare: ui: tick IMG_20261101_03.jpg at 959,7284
+12-04 12:26:50.431 10160 10160 D LanShare: ui: tick IMG_20261101_02.jpg at 959,7452
+12-04 12:26:50.431 10160 10160 D LanShare: ui: tick IMG_20261101_01.jpg at 959,7620
+12-04 12:26:50.471 10160 10160 D LanShare: ui: primary bottom 2168 of 2209
+12-04 12:26:52.154 10406 10406 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:26:52.207 10406 10406 I LanShare: history: loaded 20 items
+12-04 12:26:52.234 10406 10406 I LanShare: screen: home: DESKTOP-NIKHIL, Test phone, Third phone
+12-04 12:26:52.249 10406 10427 I LanShare: direct share: 3 target(s)
+12-04 12:26:52.375 10406 10406 I LanShare: receiving on port 47821
+12-04 12:26:52.390 10406 10406 I LanShare: test hook: get_sheet
+12-04 12:26:52.443 10406 10406 D LanShare: row: Paste from DESKTOP-NIKHIL
+12-04 12:26:52.448 10406 10406 I LanShare: sheet: Browse DESKTOP-NIKHIL
+12-04 12:26:52.495 10406 10434 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:26:52.521 10406 10427 I LanShare: get: folders from DESKTOP-NIKHIL: Downloads, Documents, Desktop, Pictures
+12-04 12:26:53.667 10406 10406 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:26:53.667 10406 10406 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:26:53.768 10406 10406 D LanShare: ui: Browse Test phone at 532,832
+12-04 12:26:53.768 10406 10406 D LanShare: ui: Cast Third phone at 405,1074
+12-04 12:26:53.769 10406 10406 D LanShare: ui: Browse Third phone at 532,1074
+12-04 12:26:53.912 10406 10406 D LanShare: row: Paste from DESKTOP-NIKHIL
+12-04 12:26:53.927 10406 10406 D LanShare: row: Downloads
+12-04 12:26:53.932 10406 10406 D LanShare: row: Documents
+12-04 12:26:53.938 10406 10406 D LanShare: row: Desktop
+12-04 12:26:53.945 10406 10406 D LanShare: row: Pictures
+12-04 12:26:55.246 10406 10434 I LanShare: presence: a80129f4cf5f2bbdd69ba514b0afb676a5256fee5927f2013aa4874f0b3e33ca null -> OFFLINE 
+12-04 12:26:55.257 10406 10434 I LanShare: presence: c6c6263a289ab8098e3ffe8485efa1e0a24f147bbc450022af5b74fc8c0d9f7a null -> OFFLINE 
+12-04 12:26:58.332 10406 10427 I LanShare: get: list Documents/: 0 folders, 41 files
+12-04 12:26:58.403 10406 10406 D LanShare: row: Plan.pdf
+12-04 12:26:58.408 10406 10406 D LanShare: row: IMG_20261101_40.jpg
+12-04 12:26:58.414 10406 10406 D LanShare: row: IMG_20261101_39.jpg
+12-04 12:26:58.419 10406 10406 D LanShare: row: IMG_20261101_38.jpg
+12-04 12:26:58.424 10406 10406 D LanShare: row: IMG_20261101_37.jpg
+12-04 12:26:58.429 10406 10406 D LanShare: row: IMG_20261101_36.jpg
+12-04 12:26:58.435 10406 10406 D LanShare: row: IMG_20261101_35.jpg
+12-04 12:26:58.441 10406 10406 D LanShare: row: IMG_20261101_34.jpg
+12-04 12:26:58.446 10406 10406 D LanShare: row: IMG_20261101_33.jpg
+12-04 12:26:58.452 10406 10406 D LanShare: row: IMG_20261101_32.jpg
+12-04 12:26:58.458 10406 10406 D LanShare: row: IMG_20261101_31.jpg
+12-04 12:26:58.463 10406 10406 D LanShare: row: IMG_20261101_30.jpg
+12-04 12:26:58.469 10406 10406 D LanShare: row: IMG_20261101_29.jpg
+12-04 12:26:58.475 10406 10406 D LanShare: row: IMG_20261101_28.jpg
+12-04 12:26:58.480 10406 10406 D LanShare: row: IMG_20261101_27.jpg
+12-04 12:26:58.486 10406 10406 D LanShare: row: IMG_20261101_26.jpg
+12-04 12:26:58.492 10406 10406 D LanShare: row: IMG_20261101_25.jpg
+12-04 12:26:58.497 10406 10406 D LanShare: row: IMG_20261101_24.jpg
+12-04 12:26:58.503 10406 10406 D LanShare: row: IMG_20261101_23.jpg
+12-04 12:26:58.508 10406 10406 D LanShare: row: IMG_20261101_22.jpg
+12-04 12:26:58.514 10406 10406 D LanShare: row: IMG_20261101_21.jpg
+12-04 12:26:58.519 10406 10406 D LanShare: row: IMG_20261101_20.jpg
+12-04 12:26:58.526 10406 10406 D LanShare: row: IMG_20261101_19.jpg
+12-04 12:26:58.531 10406 10406 D LanShare: row: IMG_20261101_18.jpg
+12-04 12:26:58.537 10406 10406 D LanShare: row: IMG_20261101_17.jpg
+12-04 12:26:58.543 10406 10406 D LanShare: row: IMG_20261101_16.jpg
+12-04 12:26:58.548 10406 10406 D LanShare: row: IMG_20261101_15.jpg
+12-04 12:26:58.554 10406 10406 D LanShare: row: IMG_20261101_14.jpg
+12-04 12:26:58.560 10406 10406 D LanShare: row: IMG_20261101_13.jpg
+12-04 12:26:58.565 10406 10406 D LanShare: row: IMG_20261101_12.jpg
+12-04 12:26:58.571 10406 10406 D LanShare: row: IMG_20261101_11.jpg
+12-04 12:26:58.576 10406 10406 D LanShare: row: IMG_20261101_10.jpg
+12-04 12:26:58.582 10406 10406 D LanShare: row: IMG_20261101_09.jpg
+12-04 12:26:58.587 10406 10406 D LanShare: row: IMG_20261101_08.jpg
+12-04 12:26:58.593 10406 10406 D LanShare: row: IMG_20261101_07.jpg
+12-04 12:26:58.599 10406 10406 D LanShare: row: IMG_20261101_06.jpg
+12-04 12:26:58.604 10406 10406 D LanShare: row: IMG_20261101_05.jpg
+12-04 12:26:58.610 10406 10406 D LanShare: row: IMG_20261101_04.jpg
+12-04 12:26:58.615 10406 10406 D LanShare: row: IMG_20261101_03.jpg
+12-04 12:26:58.620 10406 10406 D LanShare: row: IMG_20261101_02.jpg
+12-04 12:26:58.626 10406 10406 D LanShare: row: IMG_20261101_01.jpg
+12-04 12:26:58.768 10406 10406 D LanShare: ui: tick Plan.pdf at 959,648
+12-04 12:26:58.768 10406 10406 D LanShare: ui: tick IMG_20261101_40.jpg at 959,816
+12-04 12:26:58.768 10406 10406 D LanShare: ui: tick IMG_20261101_39.jpg at 959,984
+12-04 12:26:58.768 10406 10406 D LanShare: ui: tick IMG_20261101_38.jpg at 959,1152
+12-04 12:26:58.768 10406 10406 D LanShare: ui: tick IMG_20261101_37.jpg at 959,1320
+12-04 12:26:58.768 10406 10406 D LanShare: ui: tick IMG_20261101_36.jpg at 959,1488
+12-04 12:26:58.768 10406 10406 D LanShare: ui: tick IMG_20261101_35.jpg at 959,1656
+12-04 12:26:58.769 10406 10406 D LanShare: ui: tick IMG_20261101_34.jpg at 959,1824
+12-04 12:26:58.769 10406 10406 D LanShare: ui: tick IMG_20261101_33.jpg at 959,1992
+12-04 12:26:58.769 10406 10406 D LanShare: ui: tick IMG_20261101_32.jpg at 959,2160
+12-04 12:26:58.769 10406 10406 D LanShare: ui: tick IMG_20261101_31.jpg at 959,2328
+12-04 12:26:58.769 10406 10406 D LanShare: ui: tick IMG_20261101_30.jpg at 959,2496
+12-04 12:26:58.769 10406 10406 D LanShare: ui: tick IMG_20261101_29.jpg at 959,2664
+12-04 12:26:58.769 10406 10406 D LanShare: ui: tick IMG_20261101_28.jpg at 959,2832
+12-04 12:26:58.770 10406 10406 D LanShare: ui: tick IMG_20261101_27.jpg at 959,3000
+12-04 12:26:58.770 10406 10406 D LanShare: ui: tick IMG_20261101_26.jpg at 959,3168
+12-04 12:26:58.770 10406 10406 D LanShare: ui: tick IMG_20261101_25.jpg at 959,3336
+12-04 12:26:58.770 10406 10406 D LanShare: ui: tick IMG_20261101_24.jpg at 959,3504
+12-04 12:26:58.770 10406 10406 D LanShare: ui: tick IMG_20261101_23.jpg at 959,3672
+12-04 12:26:58.770 10406 10406 D LanShare: ui: tick IMG_20261101_22.jpg at 959,3840
+12-04 12:26:58.770 10406 10406 D LanShare: ui: tick IMG_20261101_21.jpg at 959,4008
+12-04 12:26:58.771 10406 10406 D LanShare: ui: tick IMG_20261101_20.jpg at 959,4176
+12-04 12:26:58.771 10406 10406 D LanShare: ui: tick IMG_20261101_19.jpg at 959,4344
+12-04 12:26:58.771 10406 10406 D LanShare: ui: tick IMG_20261101_18.jpg at 959,4512
+12-04 12:26:58.771 10406 10406 D LanShare: ui: tick IMG_20261101_17.jpg at 959,4680
+12-04 12:26:58.771 10406 10406 D LanShare: ui: tick IMG_20261101_16.jpg at 959,4848
+12-04 12:26:58.771 10406 10406 D LanShare: ui: tick IMG_20261101_15.jpg at 959,5016
+12-04 12:26:58.771 10406 10406 D LanShare: ui: tick IMG_20261101_14.jpg at 959,5184
+12-04 12:26:58.772 10406 10406 D LanShare: ui: tick IMG_20261101_13.jpg at 959,5352
+12-04 12:26:58.772 10406 10406 D LanShare: ui: tick IMG_20261101_12.jpg at 959,5520
+12-04 12:26:58.772 10406 10406 D LanShare: ui: tick IMG_20261101_11.jpg at 959,5688
+12-04 12:26:58.772 10406 10406 D LanShare: ui: tick IMG_20261101_10.jpg at 959,5856
+12-04 12:26:58.772 10406 10406 D LanShare: ui: tick IMG_20261101_09.jpg at 959,6024
+12-04 12:26:58.772 10406 10406 D LanShare: ui: tick IMG_20261101_08.jpg at 959,6192
+12-04 12:26:58.772 10406 10406 D LanShare: ui: tick IMG_20261101_07.jpg at 959,6360
+12-04 12:26:58.772 10406 10406 D LanShare: ui: tick IMG_20261101_06.jpg at 959,6528
+12-04 12:26:58.773 10406 10406 D LanShare: ui: tick IMG_20261101_05.jpg at 959,6696
+12-04 12:26:58.773 10406 10406 D LanShare: ui: tick IMG_20261101_04.jpg at 959,6864
+12-04 12:26:58.773 10406 10406 D LanShare: ui: tick IMG_20261101_03.jpg at 959,7032
+12-04 12:26:58.773 10406 10406 D LanShare: ui: tick IMG_20261101_02.jpg at 959,7200
+12-04 12:26:58.773 10406 10406 D LanShare: ui: tick IMG_20261101_01.jpg at 959,7368
+12-04 12:26:58.840 10406 10406 D LanShare: ui: primary bottom 2337 of 2209
+12-04 12:26:58.874 10406 10406 D LanShare: ui: tick Plan.pdf at 959,900
+12-04 12:26:58.875 10406 10406 D LanShare: ui: tick IMG_20261101_40.jpg at 959,1068
+12-04 12:26:58.875 10406 10406 D LanShare: ui: tick IMG_20261101_39.jpg at 959,1236
+12-04 12:26:58.878 10406 10406 D LanShare: ui: tick IMG_20261101_38.jpg at 959,1404
+12-04 12:26:58.878 10406 10406 D LanShare: ui: tick IMG_20261101_37.jpg at 959,1572
+12-04 12:26:58.878 10406 10406 D LanShare: ui: tick IMG_20261101_36.jpg at 959,1740
+12-04 12:26:58.878 10406 10406 D LanShare: ui: tick IMG_20261101_35.jpg at 959,1908
+12-04 12:26:58.878 10406 10406 D LanShare: ui: tick IMG_20261101_34.jpg at 959,2076
+12-04 12:26:58.878 10406 10406 D LanShare: ui: tick IMG_20261101_33.jpg at 959,2244
+12-04 12:26:58.878 10406 10406 D LanShare: ui: tick IMG_20261101_32.jpg at 959,2412
+12-04 12:26:58.878 10406 10406 D LanShare: ui: tick IMG_20261101_31.jpg at 959,2580
+12-04 12:26:58.878 10406 10406 D LanShare: ui: tick IMG_20261101_30.jpg at 959,2748
+12-04 12:26:58.878 10406 10406 D LanShare: ui: tick IMG_20261101_29.jpg at 959,2916
+12-04 12:26:58.878 10406 10406 D LanShare: ui: tick IMG_20261101_28.jpg at 959,3084
+12-04 12:26:58.879 10406 10406 D LanShare: ui: tick IMG_20261101_27.jpg at 959,3252
+12-04 12:26:58.879 10406 10406 D LanShare: ui: tick IMG_20261101_26.jpg at 959,3420
+12-04 12:26:58.879 10406 10406 D LanShare: ui: tick IMG_20261101_25.jpg at 959,3588
+12-04 12:26:58.879 10406 10406 D LanShare: ui: tick IMG_20261101_24.jpg at 959,3756
+12-04 12:26:58.879 10406 10406 D LanShare: ui: tick IMG_20261101_23.jpg at 959,3924
+12-04 12:26:58.879 10406 10406 D LanShare: ui: tick IMG_20261101_22.jpg at 959,4092
+12-04 12:26:58.879 10406 10406 D LanShare: ui: tick IMG_20261101_21.jpg at 959,4260
+12-04 12:26:58.879 10406 10406 D LanShare: ui: tick IMG_20261101_20.jpg at 959,4428
+12-04 12:26:58.879 10406 10406 D LanShare: ui: tick IMG_20261101_19.jpg at 959,4596
+12-04 12:26:58.879 10406 10406 D LanShare: ui: tick IMG_20261101_18.jpg at 959,4764
+12-04 12:26:58.879 10406 10406 D LanShare: ui: tick IMG_20261101_17.jpg at 959,4932
+12-04 12:26:58.879 10406 10406 D LanShare: ui: tick IMG_20261101_16.jpg at 959,5100
+12-04 12:26:58.880 10406 10406 D LanShare: ui: tick IMG_20261101_15.jpg at 959,5268
+12-04 12:26:58.880 10406 10406 D LanShare: ui: tick IMG_20261101_14.jpg at 959,5436
+12-04 12:26:58.880 10406 10406 D LanShare: ui: tick IMG_20261101_13.jpg at 959,5604
+12-04 12:26:58.880 10406 10406 D LanShare: ui: tick IMG_20261101_12.jpg at 959,5772
+12-04 12:26:58.880 10406 10406 D LanShare: ui: tick IMG_20261101_11.jpg at 959,5940
+12-04 12:26:58.880 10406 10406 D LanShare: ui: tick IMG_20261101_10.jpg at 959,6108
+12-04 12:26:58.880 10406 10406 D LanShare: ui: tick IMG_20261101_09.jpg at 959,6276
+12-04 12:26:58.880 10406 10406 D LanShare: ui: tick IMG_20261101_08.jpg at 959,6444
+12-04 12:26:58.880 10406 10406 D LanShare: ui: tick IMG_20261101_07.jpg at 959,6612
+12-04 12:26:58.880 10406 10406 D LanShare: ui: tick IMG_20261101_06.jpg at 959,6780
+12-04 12:26:58.880 10406 10406 D LanShare: ui: tick IMG_20261101_05.jpg at 959,6948
+12-04 12:26:58.881 10406 10406 D LanShare: ui: tick IMG_20261101_04.jpg at 959,7116
+12-04 12:26:58.881 10406 10406 D LanShare: ui: tick IMG_20261101_03.jpg at 959,7284
+12-04 12:26:58.881 10406 10406 D LanShare: ui: tick IMG_20261101_02.jpg at 959,7452
+12-04 12:26:58.881 10406 10406 D LanShare: ui: tick IMG_20261101_01.jpg at 959,7620
+12-04 12:26:59.531 10406 10406 D LanShare: row: Plan.pdf
+12-04 12:26:59.537 10406 10406 D LanShare: row: IMG_20261101_40.jpg
+12-04 12:26:59.544 10406 10406 D LanShare: row: IMG_20261101_39.jpg
+12-04 12:26:59.549 10406 10406 D LanShare: row: IMG_20261101_38.jpg
+12-04 12:26:59.555 10406 10406 D LanShare: row: IMG_20261101_37.jpg
+12-04 12:26:59.560 10406 10406 D LanShare: row: IMG_20261101_36.jpg
+12-04 12:26:59.566 10406 10406 D LanShare: row: IMG_20261101_35.jpg
+12-04 12:26:59.571 10406 10406 D LanShare: row: IMG_20261101_34.jpg
+12-04 12:26:59.576 10406 10406 D LanShare: row: IMG_20261101_33.jpg
+12-04 12:26:59.582 10406 10406 D LanShare: row: IMG_20261101_32.jpg
+12-04 12:26:59.587 10406 10406 D LanShare: row: IMG_20261101_31.jpg
+12-04 12:26:59.593 10406 10406 D LanShare: row: IMG_20261101_30.jpg
+12-04 12:26:59.598 10406 10406 D LanShare: row: IMG_20261101_29.jpg
+12-04 12:26:59.604 10406 10406 D LanShare: row: IMG_20261101_28.jpg
+12-04 12:26:59.609 10406 10406 D LanShare: row: IMG_20261101_27.jpg
+12-04 12:26:59.617 10406 10406 D LanShare: row: IMG_20261101_26.jpg
+12-04 12:26:59.627 10406 10406 D LanShare: row: IMG_20261101_25.jpg
+12-04 12:26:59.636 10406 10406 D LanShare: row: IMG_20261101_24.jpg
+12-04 12:26:59.645 10406 10406 D LanShare: row: IMG_20261101_23.jpg
+12-04 12:26:59.650 10406 10406 D LanShare: row: IMG_20261101_22.jpg
+12-04 12:26:59.656 10406 10406 D LanShare: row: IMG_20261101_21.jpg
+12-04 12:26:59.662 10406 10406 D LanShare: row: IMG_20261101_20.jpg
+12-04 12:26:59.667 10406 10406 D LanShare: row: IMG_20261101_19.jpg
+12-04 12:26:59.673 10406 10406 D LanShare: row: IMG_20261101_18.jpg
+12-04 12:26:59.680 10406 10406 D LanShare: row: IMG_20261101_17.jpg
+12-04 12:26:59.686 10406 10406 D LanShare: row: IMG_20261101_16.jpg
+12-04 12:26:59.691 10406 10406 D LanShare: row: IMG_20261101_15.jpg
+12-04 12:26:59.697 10406 10406 D LanShare: row: IMG_20261101_14.jpg
+12-04 12:26:59.703 10406 10406 D LanShare: row: IMG_20261101_13.jpg
+12-04 12:26:59.711 10406 10406 D LanShare: row: IMG_20261101_12.jpg
+12-04 12:26:59.719 10406 10406 D LanShare: row: IMG_20261101_11.jpg
+12-04 12:26:59.739 10406 10406 D LanShare: row: IMG_20261101_10.jpg
+12-04 12:26:59.769 10406 10406 D LanShare: row: IMG_20261101_09.jpg
+12-04 12:26:59.781 10406 10406 D LanShare: row: IMG_20261101_08.jpg
+12-04 12:26:59.793 10406 10406 D LanShare: row: IMG_20261101_07.jpg
+12-04 12:26:59.803 10406 10406 D LanShare: row: IMG_20261101_06.jpg
+12-04 12:26:59.813 10406 10406 D LanShare: row: IMG_20261101_05.jpg
+12-04 12:26:59.825 10406 10406 D LanShare: row: IMG_20261101_04.jpg
+12-04 12:26:59.833 10406 10406 D LanShare: row: IMG_20261101_03.jpg
+12-04 12:26:59.847 10406 10406 D LanShare: row: IMG_20261101_02.jpg
+12-04 12:26:59.865 10406 10406 D LanShare: row: IMG_20261101_01.jpg
+12-04 12:26:59.940 10406 10406 D LanShare: ui: tick Plan.pdf at 959,900
+12-04 12:26:59.940 10406 10406 D LanShare: ui: tick IMG_20261101_40.jpg at 959,1068
+12-04 12:26:59.940 10406 10406 D LanShare: ui: tick IMG_20261101_39.jpg at 959,1236
+12-04 12:26:59.941 10406 10406 D LanShare: ui: tick IMG_20261101_38.jpg at 959,1404
+12-04 12:26:59.941 10406 10406 D LanShare: ui: tick IMG_20261101_37.jpg at 959,1572
+12-04 12:26:59.941 10406 10406 D LanShare: ui: tick IMG_20261101_36.jpg at 959,1740
+12-04 12:26:59.941 10406 10406 D LanShare: ui: tick IMG_20261101_35.jpg at 959,1908
+12-04 12:26:59.941 10406 10406 D LanShare: ui: tick IMG_20261101_34.jpg at 959,2076
+12-04 12:26:59.941 10406 10406 D LanShare: ui: tick IMG_20261101_33.jpg at 959,2244
+12-04 12:26:59.941 10406 10406 D LanShare: ui: tick IMG_20261101_32.jpg at 959,2412
+12-04 12:26:59.941 10406 10406 D LanShare: ui: tick IMG_20261101_31.jpg at 959,2580
+12-04 12:26:59.941 10406 10406 D LanShare: ui: tick IMG_20261101_30.jpg at 959,2748
+12-04 12:26:59.941 10406 10406 D LanShare: ui: tick IMG_20261101_29.jpg at 959,2916
+12-04 12:26:59.941 10406 10406 D LanShare: ui: tick IMG_20261101_28.jpg at 959,3084
+12-04 12:26:59.942 10406 10406 D LanShare: ui: tick IMG_20261101_27.jpg at 959,3252
+12-04 12:26:59.942 10406 10406 D LanShare: ui: tick IMG_20261101_26.jpg at 959,3420
+12-04 12:26:59.942 10406 10406 D LanShare: ui: tick IMG_20261101_25.jpg at 959,3588
+12-04 12:26:59.942 10406 10406 D LanShare: ui: tick IMG_20261101_24.jpg at 959,3756
+12-04 12:26:59.942 10406 10406 D LanShare: ui: tick IMG_20261101_23.jpg at 959,3924
+12-04 12:26:59.942 10406 10406 D LanShare: ui: tick IMG_20261101_22.jpg at 959,4092
+12-04 12:26:59.942 10406 10406 D LanShare: ui: tick IMG_20261101_21.jpg at 959,4260
+12-04 12:26:59.942 10406 10406 D LanShare: ui: tick IMG_20261101_20.jpg at 959,4428
+12-04 12:26:59.942 10406 10406 D LanShare: ui: tick IMG_20261101_19.jpg at 959,4596
+12-04 12:26:59.942 10406 10406 D LanShare: ui: tick IMG_20261101_18.jpg at 959,4764
+12-04 12:26:59.943 10406 10406 D LanShare: ui: tick IMG_20261101_17.jpg at 959,4932
+12-04 12:26:59.943 10406 10406 D LanShare: ui: tick IMG_20261101_16.jpg at 959,5100
+12-04 12:26:59.943 10406 10406 D LanShare: ui: tick IMG_20261101_15.jpg at 959,5268
+12-04 12:26:59.943 10406 10406 D LanShare: ui: tick IMG_20261101_14.jpg at 959,5436
+12-04 12:26:59.943 10406 10406 D LanShare: ui: tick IMG_20261101_13.jpg at 959,5604
+12-04 12:26:59.943 10406 10406 D LanShare: ui: tick IMG_20261101_12.jpg at 959,5772
+12-04 12:26:59.943 10406 10406 D LanShare: ui: tick IMG_20261101_11.jpg at 959,5940
+12-04 12:26:59.943 10406 10406 D LanShare: ui: tick IMG_20261101_10.jpg at 959,6108
+12-04 12:26:59.943 10406 10406 D LanShare: ui: tick IMG_20261101_09.jpg at 959,6276
+12-04 12:26:59.943 10406 10406 D LanShare: ui: tick IMG_20261101_08.jpg at 959,6444
+12-04 12:26:59.943 10406 10406 D LanShare: ui: tick IMG_20261101_07.jpg at 959,6612
+12-04 12:26:59.944 10406 10406 D LanShare: ui: tick IMG_20261101_06.jpg at 959,6780
+12-04 12:26:59.944 10406 10406 D LanShare: ui: tick IMG_20261101_05.jpg at 959,6948
+12-04 12:26:59.944 10406 10406 D LanShare: ui: tick IMG_20261101_04.jpg at 959,7116
+12-04 12:26:59.944 10406 10406 D LanShare: ui: tick IMG_20261101_03.jpg at 959,7284
+12-04 12:26:59.944 10406 10406 D LanShare: ui: tick IMG_20261101_02.jpg at 959,7452
+12-04 12:26:59.944 10406 10406 D LanShare: ui: tick IMG_20261101_01.jpg at 959,7620
+12-04 12:26:59.967 10406 10406 D LanShare: ui: primary bottom 2168 of 2209
+12-04 12:27:02.371 10406 10577 I LanShare: save from cache: Plan.pdf ok
+12-04 12:27:02.372 10406 10577 I LanShare: activity: received: Got Plan.pdf from DESKTOP-NIKHIL · 49 KB · in Downloads (already opened, no download)
+12-04 12:27:04.481 10625 10625 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:27:04.532 10625 10625 I LanShare: history: loaded 21 items
+12-04 12:27:04.563 10625 10625 I LanShare: screen: home: DESKTOP-NIKHIL, Test phone, Third phone
+12-04 12:27:04.583 10625 10648 I LanShare: direct share: 3 target(s)
+12-04 12:27:04.699 10625 10625 I LanShare: receiving on port 47821
+12-04 12:27:04.721 10625 10625 I LanShare: test hook: rename:Nikhil's Pixel
+12-04 12:27:04.725 10625 10625 I LanShare: renamed this phone to Nikhil's Pixel
+12-04 12:27:05.183 10625 10655 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:27:05.476 10625 10625 I LanShare: receiving on port 47821
+12-04 12:27:05.496 10625 10625 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:27:05.504 10625 10625 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:27:05.504 10625 10625 D LanShare: ui: Browse Test phone at 532,832
+12-04 12:27:05.505 10625 10625 D LanShare: ui: Cast Third phone at 405,1074
+12-04 12:27:05.505 10625 10625 D LanShare: ui: Browse Third phone at 532,1074
+12-04 12:27:07.517 10625 10655 I LanShare: presence: a80129f4cf5f2bbdd69ba514b0afb676a5256fee5927f2013aa4874f0b3e33ca null -> OFFLINE 
+12-04 12:27:07.529 10625 10655 I LanShare: presence: c6c6263a289ab8098e3ffe8485efa1e0a24f147bbc450022af5b74fc8c0d9f7a null -> OFFLINE 
+12-04 12:27:12.544 10625 10655 I LanShare: direct share: 3 target(s)
+12-04 12:27:12.544 10625 10655 I LanShare: presence: DESKTOP-NIKHIL is now called NIKHIL-PC
+12-04 12:27:12.564 10625 10625 D LanShare: ui: Cast NIKHIL-PC at 405,590
+12-04 12:27:12.564 10625 10625 D LanShare: ui: Browse NIKHIL-PC at 532,590
+12-04 12:27:14.648 10777 10777 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:27:14.713 10777 10799 I LanShare: direct share: 3 target(s)
+12-04 12:27:14.736 10777 10777 I LanShare: history: loaded 21 items
+12-04 12:27:14.754 10777 10777 I LanShare: screen: home: NIKHIL-PC, Test phone, Third phone
+12-04 12:27:15.056 10777 10777 I LanShare: receiving on port 47821
+12-04 12:27:15.118 10777 10777 I LanShare: test hook: rename:
+12-04 12:27:15.124 10777 10777 I LanShare: renamed this phone to 
+12-04 12:27:15.518 10777 10805 I LanShare: direct share: 3 target(s)
+12-04 12:27:15.518 10777 10805 I LanShare: presence: NIKHIL-PC is now called DESKTOP-NIKHIL
+12-04 12:27:15.519 10777 10805 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:27:16.013 10777 10777 I LanShare: receiving on port 47821
+12-04 12:27:16.054 10777 10777 D LanShare: ui: Cast NIKHIL-PC at 405,590
+12-04 12:27:16.054 10777 10777 D LanShare: ui: Browse NIKHIL-PC at 532,590
+12-04 12:27:16.056 10777 10777 D LanShare: ui: Browse Test phone at 532,832
+12-04 12:27:16.056 10777 10777 D LanShare: ui: Cast Third phone at 405,1074
+12-04 12:27:16.057 10777 10777 D LanShare: ui: Browse Third phone at 532,1074
+12-04 12:27:16.195 10777 10777 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:27:16.195 10777 10777 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:27:18.312 10947 10947 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:27:18.359 10947 10947 I LanShare: history: loaded 21 items
+12-04 12:27:18.390 10947 10947 I LanShare: screen: home: DESKTOP-NIKHIL, Test phone, Third phone
+12-04 12:27:18.420 10947 10970 I LanShare: direct share: 3 target(s)
+12-04 12:27:18.554 10947 10947 I LanShare: receiving on port 47821
+12-04 12:27:18.573 10947 10947 I LanShare: test hook: add_offline
+12-04 12:27:18.622 10947 10947 I LanShare: direct share: 4 target(s)
+12-04 12:27:18.624 10947 10947 I LanShare: screen: home: DESKTOP-NIKHIL, Office PC, Test phone, Third phone
+12-04 12:27:19.110 10947 10977 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:27:19.562 10947 10947 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:27:19.562 10947 10947 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:27:19.562 10947 10947 D LanShare: ui: Cast Office PC at 405,832
+12-04 12:27:19.563 10947 10947 D LanShare: ui: Browse Office PC at 532,832
+12-04 12:27:19.563 10947 10947 D LanShare: ui: Browse Test phone at 532,1074
+12-04 12:27:19.563 10947 10947 D LanShare: ui: Cast Third phone at 405,1316
+12-04 12:27:19.563 10947 10947 D LanShare: ui: Browse Third phone at 532,1316
+12-04 12:27:22.158 10947 10977 I LanShare: presence: a80129f4cf5f2bbdd69ba514b0afb676a5256fee5927f2013aa4874f0b3e33ca null -> OFFLINE 
+12-04 12:27:22.174 10947 10977 I LanShare: presence: c6c6263a289ab8098e3ffe8485efa1e0a24f147bbc450022af5b74fc8c0d9f7a null -> OFFLINE 
+12-04 12:27:26.970 10947 10947 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:27:26.986 10947 10947 I LanShare: screen: home: DESKTOP-NIKHIL, Office PC, Test phone, Third phone
+12-04 12:27:27.181 10947 11060 I LanShare: direct share: 4 target(s)
+12-04 12:27:27.249 10947 11064 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:27:27.481 10947 10947 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:27:27.481 10947 10947 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:27:27.482 10947 10947 D LanShare: ui: Cast Office PC at 405,832
+12-04 12:27:27.482 10947 10947 D LanShare: ui: Browse Office PC at 532,832
+12-04 12:27:27.482 10947 10947 D LanShare: ui: Browse Test phone at 532,1074
+12-04 12:27:27.482 10947 10947 D LanShare: ui: Cast Third phone at 405,1316
+12-04 12:27:27.487 10947 10947 D LanShare: ui: Browse Third phone at 532,1316
+12-04 12:27:28.310 10947 10977 I LanShare: presence: 0000000000000000000000000000000000000000000000000000000000000000 null -> OFFLINE 
+12-04 12:27:29.947 11149 11149 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:27:29.976 11149 11149 I LanShare: history: loaded 21 items
+12-04 12:27:29.998 11149 11149 I LanShare: screen: home: DESKTOP-NIKHIL, Office PC, Test phone, Third phone
+12-04 12:27:30.032 11149 11172 I LanShare: direct share: 4 target(s)
+12-04 12:27:30.153 11149 11149 I LanShare: receiving on port 47821
+12-04 12:27:30.624 11149 11179 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:27:30.984 11149 11149 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:27:30.984 11149 11149 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:27:30.984 11149 11149 D LanShare: ui: Cast Office PC at 405,832
+12-04 12:27:30.985 11149 11149 D LanShare: ui: Browse Office PC at 532,832
+12-04 12:27:30.985 11149 11149 D LanShare: ui: Browse Test phone at 532,1074
+12-04 12:27:30.985 11149 11149 D LanShare: ui: Cast Third phone at 405,1316
+12-04 12:27:30.986 11149 11149 D LanShare: ui: Browse Third phone at 532,1316
+12-04 12:27:36.384 11149 11179 I LanShare: presence: 0000000000000000000000000000000000000000000000000000000000000000 null -> OFFLINE 
+12-04 12:27:36.390 11149 11179 I LanShare: presence: a80129f4cf5f2bbdd69ba514b0afb676a5256fee5927f2013aa4874f0b3e33ca null -> OFFLINE 
+12-04 12:27:36.407 11149 11179 I LanShare: presence: c6c6263a289ab8098e3ffe8485efa1e0a24f147bbc450022af5b74fc8c0d9f7a null -> OFFLINE 
+12-04 12:27:38.772 11149 11149 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:27:38.800 11149 11149 I LanShare: screen: home: DESKTOP-NIKHIL, Office PC, Test phone, Third phone
+12-04 12:27:38.854 11149 11257 I LanShare: direct share: 4 target(s)
+12-04 12:27:39.174 11149 11149 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:27:39.174 11149 11149 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:27:39.175 11149 11149 D LanShare: ui: Cast Office PC at 405,832
+12-04 12:27:39.175 11149 11149 D LanShare: ui: Browse Office PC at 532,832
+12-04 12:27:39.177 11149 11149 D LanShare: ui: Browse Test phone at 532,1074
+12-04 12:27:39.177 11149 11149 D LanShare: ui: Cast Third phone at 405,1316
+12-04 12:27:39.178 11149 11149 D LanShare: ui: Browse Third phone at 532,1316
+12-04 12:27:39.508 11149 11261 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:27:41.863 11298 11298 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:27:41.928 11298 11298 I LanShare: history: loaded 21 items
+12-04 12:27:41.943 11298 11298 I LanShare: screen: home: DESKTOP-NIKHIL, Office PC, Test phone, Third phone
+12-04 12:27:41.958 11298 11322 I LanShare: direct share: 4 target(s)
+12-04 12:27:42.104 11298 11298 I LanShare: receiving on port 47821
+12-04 12:27:42.576 11298 11329 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:27:42.930 11298 11298 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:27:42.931 11298 11298 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:27:42.931 11298 11298 D LanShare: ui: Cast Office PC at 405,832
+12-04 12:27:42.931 11298 11298 D LanShare: ui: Browse Office PC at 532,832
+12-04 12:27:42.931 11298 11298 D LanShare: ui: Browse Test phone at 532,1074
+12-04 12:27:42.932 11298 11298 D LanShare: ui: Cast Third phone at 405,1316
+12-04 12:27:42.932 11298 11298 D LanShare: ui: Browse Third phone at 532,1316
+12-04 12:27:48.284 11298 11329 I LanShare: presence: 0000000000000000000000000000000000000000000000000000000000000000 null -> OFFLINE 
+12-04 12:27:48.287 11298 11329 I LanShare: presence: a80129f4cf5f2bbdd69ba514b0afb676a5256fee5927f2013aa4874f0b3e33ca null -> OFFLINE 
+12-04 12:27:48.301 11298 11329 I LanShare: presence: c6c6263a289ab8098e3ffe8485efa1e0a24f147bbc450022af5b74fc8c0d9f7a null -> OFFLINE 
+12-04 12:27:53.851 11298 11298 I LanShare: direct share: 3 target(s)
+12-04 12:27:53.851 11298 11298 I LanShare: forgot Office PC
+12-04 12:27:53.853 11298 11298 I LanShare: screen: home: DESKTOP-NIKHIL, Test phone, Third phone
+12-04 12:27:53.981 11298 11298 D LanShare: ui: Browse Test phone at 532,832
+12-04 12:27:53.981 11298 11298 D LanShare: ui: Cast Third phone at 405,1074
+12-04 12:27:53.981 11298 11298 D LanShare: ui: Browse Third phone at 532,1074
+12-04 12:27:55.881 11500 11500 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:27:55.930 11500 11500 I LanShare: history: loaded 21 items
+12-04 12:27:55.943 11500 11500 I LanShare: screen: home: DESKTOP-NIKHIL, Test phone, Third phone
+12-04 12:27:55.946 11500 11522 I LanShare: direct share: 3 target(s)
+12-04 12:27:56.103 11500 11500 I LanShare: receiving on port 47821
+12-04 12:27:56.123 11500 11500 I LanShare: test hook: receiving
+12-04 12:27:56.125 11500 11500 I LanShare: transfer in started: Quarterly report.pdf (1 files) from DESKTOP-NIKHIL
+12-04 12:27:56.590 11500 11529 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:27:57.019 11500 11500 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:27:57.019 11500 11500 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:27:57.020 11500 11500 D LanShare: ui: Browse Test phone at 532,832
+12-04 12:27:57.020 11500 11500 D LanShare: ui: Cast Third phone at 405,1074
+12-04 12:27:57.020 11500 11500 D LanShare: ui: Browse Third phone at 532,1074
+12-04 12:27:57.238 11500 11500 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,914
+12-04 12:27:57.238 11500 11500 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,914
+12-04 12:27:57.239 11500 11500 D LanShare: ui: Browse Test phone at 532,1156
+12-04 12:27:57.239 11500 11500 D LanShare: ui: Cast Third phone at 405,1398
+12-04 12:27:57.239 11500 11500 D LanShare: ui: Browse Third phone at 532,1398
+12-04 12:27:59.017 11500 11529 I LanShare: presence: a80129f4cf5f2bbdd69ba514b0afb676a5256fee5927f2013aa4874f0b3e33ca null -> OFFLINE 
+12-04 12:27:59.028 11500 11529 I LanShare: presence: c6c6263a289ab8098e3ffe8485efa1e0a24f147bbc450022af5b74fc8c0d9f7a null -> OFFLINE 
+12-04 12:28:01.475 11628 11628 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:28:01.506 11628 11628 I LanShare: history: loaded 21 items
+12-04 12:28:01.518 11628 11628 I LanShare: screen: home: DESKTOP-NIKHIL, Test phone, Third phone
+12-04 12:28:01.539 11628 11652 I LanShare: direct share: 3 target(s)
+12-04 12:28:01.681 11628 11628 I LanShare: receiving on port 47821
+12-04 12:28:01.695 11628 11628 I LanShare: test hook: sheet
+12-04 12:28:01.729 11628 11628 D LanShare: row: 2025
+12-04 12:28:01.733 11628 11628 D LanShare: row: 2026
+12-04 12:28:01.738 11628 11628 D LanShare: row: Invoices
+12-04 12:28:01.742 11628 11628 D LanShare: row: Reports
+12-04 12:28:01.747 11628 11628 I LanShare: sheet: Save on DESKTOP-NIKHIL
+12-04 12:28:02.271 11628 11659 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:28:02.923 11628 11628 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:28:02.923 11628 11628 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:28:02.924 11628 11628 D LanShare: ui: Browse Test phone at 532,832
+12-04 12:28:02.924 11628 11628 D LanShare: ui: Cast Third phone at 405,1074
+12-04 12:28:02.924 11628 11628 D LanShare: ui: Browse Third phone at 532,1074
+12-04 12:28:03.228 11628 11628 D LanShare: ui: primary bottom 2168 of 2209
+12-04 12:28:04.707 11628 11659 I LanShare: presence: a80129f4cf5f2bbdd69ba514b0afb676a5256fee5927f2013aa4874f0b3e33ca null -> OFFLINE 
+12-04 12:28:04.723 11628 11659 I LanShare: presence: c6c6263a289ab8098e3ffe8485efa1e0a24f147bbc450022af5b74fc8c0d9f7a null -> OFFLINE 
+12-04 12:28:07.253 11765 11765 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:28:07.301 11765 11765 I LanShare: history: loaded 21 items
+12-04 12:28:07.315 11765 11765 I LanShare: screen: home: DESKTOP-NIKHIL, Test phone, Third phone
+12-04 12:28:07.324 11765 11788 I LanShare: direct share: 3 target(s)
+12-04 12:28:07.464 11765 11765 I LanShare: receiving on port 47821
+12-04 12:28:07.479 11765 11765 I LanShare: test hook: folders
+12-04 12:28:07.523 11765 11765 D LanShare: row: Downloads
+12-04 12:28:07.530 11765 11765 D LanShare: row: Documents
+12-04 12:28:07.537 11765 11765 D LanShare: row: Pictures
+12-04 12:28:07.544 11765 11765 D LanShare: row: Camera
+12-04 12:28:07.550 11765 11765 D LanShare: row: Movies
+12-04 12:28:07.555 11765 11765 D LanShare: row: Music
+12-04 12:28:07.561 11765 11765 D LanShare: row: Add a folder…
+12-04 12:28:07.565 11765 11765 D LanShare: row: Name: sdk_gphone64_x86_64
+12-04 12:28:07.570 11765 11765 D LanShare: row: Ask before receiving files
+12-04 12:28:07.575 11765 11765 D LanShare: row: Let laptops browse and get files
+12-04 12:28:07.580 11765 11765 D LanShare: row: Share the clipboard with laptops
+12-04 12:28:07.584 11765 11765 D LanShare: row: Add the “Send copied text” tile
+12-04 12:28:07.589 11765 11765 D LanShare: row: Ask before replacing my clipboard
+12-04 12:28:07.593 11765 11765 D LanShare: row: Send what I copy here automatically
+12-04 12:28:07.599 11765 11765 D LanShare: row: Let laptops see photos, videos and music
+12-04 12:28:07.604 11765 11765 D LanShare: row: Share a diagnostic log
+12-04 12:28:07.610 11765 11765 D LanShare: row: Stay reachable in the background
+12-04 12:28:07.615 11765 11765 I LanShare: sheet: Shared folders
+12-04 12:28:08.026 11765 11795 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:28:09.062 11765 11765 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:28:09.063 11765 11765 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:28:09.063 11765 11765 D LanShare: ui: Browse Test phone at 532,832
+12-04 12:28:09.066 11765 11765 D LanShare: ui: Cast Third phone at 405,1074
+12-04 12:28:09.066 11765 11765 D LanShare: ui: Browse Third phone at 532,1074
+12-04 12:28:09.358 11765 11765 D LanShare: row: Downloads
+12-04 12:28:09.375 11765 11765 D LanShare: row: Documents
+12-04 12:28:09.401 11765 11765 D LanShare: row: Pictures
+12-04 12:28:09.428 11765 11765 D LanShare: row: Camera
+12-04 12:28:09.439 11765 11765 D LanShare: row: Movies
+12-04 12:28:09.449 11765 11765 D LanShare: row: Music
+12-04 12:28:09.456 11765 11765 D LanShare: row: Add a folder…
+12-04 12:28:09.467 11765 11765 D LanShare: row: Name: sdk_gphone64_x86_64
+12-04 12:28:09.477 11765 11765 D LanShare: row: Ask before receiving files
+12-04 12:28:09.485 11765 11765 D LanShare: row: Let laptops browse and get files
+12-04 12:28:09.498 11765 11765 D LanShare: row: Share the clipboard with laptops
+12-04 12:28:09.506 11765 11765 D LanShare: row: Add the “Send copied text” tile
+12-04 12:28:09.521 11765 11765 D LanShare: row: Ask before replacing my clipboard
+12-04 12:28:09.542 11765 11765 D LanShare: row: Send what I copy here automatically
+12-04 12:28:09.554 11765 11765 D LanShare: row: Let laptops see photos, videos and music
+12-04 12:28:09.560 11765 11765 D LanShare: row: Share a diagnostic log
+12-04 12:28:09.570 11765 11765 D LanShare: row: Stay reachable in the background
+12-04 12:28:09.572 11765 11765 D LanShare: ui: primary bottom 2358 of 2209
+12-04 12:28:10.455 11765 11795 I LanShare: presence: a80129f4cf5f2bbdd69ba514b0afb676a5256fee5927f2013aa4874f0b3e33ca null -> OFFLINE 
+12-04 12:28:10.483 11765 11795 I LanShare: presence: c6c6263a289ab8098e3ffe8485efa1e0a24f147bbc450022af5b74fc8c0d9f7a null -> OFFLINE 
+12-04 12:28:12.092 11765 11765 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:28:12.121 11765 11765 I LanShare: screen: home: DESKTOP-NIKHIL, Test phone, Third phone
+12-04 12:28:12.244 11765 11875 I LanShare: direct share: 3 target(s)
+12-04 12:28:12.492 11765 11765 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:28:12.492 11765 11765 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:28:12.493 11765 11765 D LanShare: ui: Browse Test phone at 532,832
+12-04 12:28:12.493 11765 11765 D LanShare: ui: Cast Third phone at 405,1074
+12-04 12:28:12.493 11765 11765 D LanShare: ui: Browse Third phone at 532,1074
+12-04 12:28:12.786 11765 11879 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:28:15.261 11964 11964 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:28:15.287 11964 11964 I LanShare: history: loaded 21 items
+12-04 12:28:15.306 11964 11964 I LanShare: screen: home: DESKTOP-NIKHIL, Test phone, Third phone
+12-04 12:28:15.316 11964 11989 I LanShare: direct share: 3 target(s)
+12-04 12:28:15.444 11964 11964 I LanShare: receiving on port 47821
+12-04 12:28:15.465 11964 11964 I LanShare: test hook: folders
+12-04 12:28:15.517 11964 11964 D LanShare: row: Downloads
+12-04 12:28:15.523 11964 11964 D LanShare: row: Documents
+12-04 12:28:15.529 11964 11964 D LanShare: row: Pictures
+12-04 12:28:15.537 11964 11964 D LanShare: row: Camera
+12-04 12:28:15.542 11964 11964 D LanShare: row: Movies
+12-04 12:28:15.547 11964 11964 D LanShare: row: Music
+12-04 12:28:15.551 11964 11964 D LanShare: row: Add a folder…
+12-04 12:28:15.557 11964 11964 D LanShare: row: Name: sdk_gphone64_x86_64
+12-04 12:28:15.561 11964 11964 D LanShare: row: Ask before receiving files
+12-04 12:28:15.566 11964 11964 D LanShare: row: Let laptops browse and get files
+12-04 12:28:15.571 11964 11964 D LanShare: row: Share the clipboard with laptops
+12-04 12:28:15.575 11964 11964 D LanShare: row: Add the “Send copied text” tile
+12-04 12:28:15.580 11964 11964 D LanShare: row: Ask before replacing my clipboard
+12-04 12:28:15.584 11964 11964 D LanShare: row: Send what I copy here automatically
+12-04 12:28:15.589 11964 11964 D LanShare: row: Let laptops see photos, videos and music
+12-04 12:28:15.594 11964 11964 D LanShare: row: Share a diagnostic log
+12-04 12:28:15.599 11964 11964 D LanShare: row: Stay reachable in the background
+12-04 12:28:15.604 11964 11964 I LanShare: sheet: Shared folders
+12-04 12:28:15.931 11964 11996 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:28:16.995 11964 11964 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:28:16.995 11964 11964 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:28:16.995 11964 11964 D LanShare: ui: Browse Test phone at 532,832
+12-04 12:28:16.995 11964 11964 D LanShare: ui: Cast Third phone at 405,1074
+12-04 12:28:17.110 11964 11964 D LanShare: ui: Browse Third phone at 532,1074
+12-04 12:28:17.187 11964 11964 D LanShare: row: Downloads
+12-04 12:28:17.199 11964 11964 D LanShare: row: Documents
+12-04 12:28:17.207 11964 11964 D LanShare: row: Pictures
+12-04 12:28:17.217 11964 11964 D LanShare: row: Camera
+12-04 12:28:17.234 11964 11964 D LanShare: row: Movies
+12-04 12:28:17.249 11964 11964 D LanShare: row: Music
+12-04 12:28:17.257 11964 11964 D LanShare: row: Add a folder…
+12-04 12:28:17.262 11964 11964 D LanShare: row: Name: sdk_gphone64_x86_64
+12-04 12:28:17.267 11964 11964 D LanShare: row: Ask before receiving files
+12-04 12:28:17.273 11964 11964 D LanShare: row: Let laptops browse and get files
+12-04 12:28:17.278 11964 11964 D LanShare: row: Share the clipboard with laptops
+12-04 12:28:17.283 11964 11964 D LanShare: row: Add the “Send copied text” tile
+12-04 12:28:17.289 11964 11964 D LanShare: row: Ask before replacing my clipboard
+12-04 12:28:17.294 11964 11964 D LanShare: row: Send what I copy here automatically
+12-04 12:28:17.300 11964 11964 D LanShare: row: Let laptops see photos, videos and music
+12-04 12:28:17.305 11964 11964 D LanShare: row: Share a diagnostic log
+12-04 12:28:17.310 11964 11964 D LanShare: row: Stay reachable in the background
+12-04 12:28:17.311 11964 11964 D LanShare: ui: primary bottom 2358 of 2209
+12-04 12:28:18.764 11964 11996 I LanShare: presence: a80129f4cf5f2bbdd69ba514b0afb676a5256fee5927f2013aa4874f0b3e33ca null -> OFFLINE 
+12-04 12:28:18.775 11964 11996 I LanShare: presence: c6c6263a289ab8098e3ffe8485efa1e0a24f147bbc450022af5b74fc8c0d9f7a null -> OFFLINE 
+12-04 12:28:19.888 11964 11964 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:28:19.946 11964 11964 I LanShare: screen: home: DESKTOP-NIKHIL, Test phone, Third phone
+12-04 12:28:20.007 11964 12073 I LanShare: direct share: 3 target(s)
+12-04 12:28:20.436 11964 11964 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:28:20.436 11964 11964 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:28:20.437 11964 11964 D LanShare: ui: Browse Test phone at 532,832
+12-04 12:28:20.437 11964 11964 D LanShare: ui: Cast Third phone at 405,1074
+12-04 12:28:20.437 11964 11964 D LanShare: ui: Browse Third phone at 532,1074
+12-04 12:28:20.661 11964 12077 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> ONLINE 10.1.0.140
+12-04 12:28:23.892 12161 12161 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:28:23.929 12161 12161 I LanShare: history: loaded 21 items
+12-04 12:28:23.958 12161 12161 I LanShare: screen: home: DESKTOP-NIKHIL, Test phone, Third phone
+12-04 12:28:24.037 12161 12185 I LanShare: direct share: 3 target(s)
+12-04 12:28:24.129 12161 12161 I LanShare: receiving on port 47821
+12-04 12:28:25.038 12161 12161 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:28:25.038 12161 12161 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:28:25.044 12161 12161 D LanShare: ui: Browse Test phone at 532,832
+12-04 12:28:25.044 12161 12161 D LanShare: ui: Cast Third phone at 405,1074
+12-04 12:28:25.044 12161 12161 D LanShare: ui: Browse Third phone at 532,1074
+12-04 12:28:26.927 12161 12192 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> OFFLINE 
+12-04 12:28:26.932 12161 12192 I LanShare: presence: a80129f4cf5f2bbdd69ba514b0afb676a5256fee5927f2013aa4874f0b3e33ca null -> OFFLINE 
+12-04 12:28:26.953 12161 12192 I LanShare: presence: c6c6263a289ab8098e3ffe8485efa1e0a24f147bbc450022af5b74fc8c0d9f7a null -> OFFLINE 
+12-04 12:28:27.625 12161 12192 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 OFFLINE -> ONE_WAY 
+12-04 12:28:35.056 12301 12301 I LanShare: boot/update (android.intent.action.BOOT_COMPLETED): starting receiver
+12-04 12:28:35.086 12301 12301 I LanShare: history: loaded 21 items
+12-04 12:28:35.108 12301 12301 I LanShare: receiving on port 47821
+12-04 12:28:35.692 12345 12345 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:28:35.732 12345 12345 I LanShare: history: loaded 21 items
+12-04 12:28:35.753 12345 12345 I LanShare: screen: home: DESKTOP-NIKHIL, Test phone, Third phone
+12-04 12:28:35.761 12345 12368 I LanShare: direct share: 3 target(s)
+12-04 12:28:35.894 12345 12345 I LanShare: receiving on port 47821
+12-04 12:28:36.780 12345 12345 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:28:36.783 12345 12345 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:28:36.784 12345 12345 D LanShare: ui: Browse Test phone at 532,832
+12-04 12:28:36.784 12345 12345 D LanShare: ui: Cast Third phone at 405,1074
+12-04 12:28:36.784 12345 12345 D LanShare: ui: Browse Third phone at 532,1074
+12-04 12:28:38.828 12345 12375 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> OFFLINE 
+12-04 12:28:38.833 12345 12375 I LanShare: presence: a80129f4cf5f2bbdd69ba514b0afb676a5256fee5927f2013aa4874f0b3e33ca null -> OFFLINE 
+12-04 12:28:38.844 12345 12375 I LanShare: presence: c6c6263a289ab8098e3ffe8485efa1e0a24f147bbc450022af5b74fc8c0d9f7a null -> OFFLINE 
+12-04 12:28:40.934 12345 12345 I LanShare: history: cleared
+12-04 12:28:42.002 12500 12500 I LanShare: version: 0.6 · built 4 Dec 2026, 5:48 PM IST
+12-04 12:28:42.014 12500 12500 I LanShare: history: loaded 0 items
+12-04 12:28:42.028 12500 12500 I LanShare: screen: home: DESKTOP-NIKHIL, Test phone, Third phone
+12-04 12:28:42.051 12500 12524 I LanShare: direct share: 3 target(s)
+12-04 12:28:42.101 12500 12500 I LanShare: receiving on port 47821
+12-04 12:28:42.933 12500 12500 D LanShare: ui: Cast DESKTOP-NIKHIL at 405,590
+12-04 12:28:42.933 12500 12500 D LanShare: ui: Browse DESKTOP-NIKHIL at 532,590
+12-04 12:28:42.934 12500 12500 D LanShare: ui: Browse Test phone at 532,832
+12-04 12:28:42.934 12500 12500 D LanShare: ui: Cast Third phone at 405,1074
+12-04 12:28:42.934 12500 12500 D LanShare: ui: Browse Third phone at 532,1074
+12-04 12:28:45.025 12500 12531 I LanShare: presence: 8380cbdb72d339ef1ddf539b33d7fd5f4fe32e2e9d02147752e4a759aa82c829 null -> OFFLINE 
+12-04 12:28:45.029 12500 12531 I LanShare: presence: a80129f4cf5f2bbdd69ba514b0afb676a5256fee5927f2013aa4874f0b3e33ca null -> OFFLINE 
+12-04 12:28:45.086 12500 12531 I LanShare: presence: c6c6263a289ab8098e3ffe8485efa1e0a24f147bbc450022af5b74fc8c0d9f7a null -> OFFLINE 

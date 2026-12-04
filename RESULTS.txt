@@ -1,0 +1,92 @@
+[1s] ok    install APK
+[11s] ok    first launch shows pairing
+[11s] ok    first start asks with Android's own dialogs (only what isn't allowed yet)
+[11s] ok    …then “always run in the background?”
+[18s] ok    …then “add the Send copied text tile?”
+[26s] ok    …the tile answer comes back
+[27s] ok    …and setup is done
+[27s] ok    home screen shows which build this is (build time)
+[39s] ok    …only on the first start
+[40s] ok    laptop program started
+[40s] ok    laptop opened pairing
+[46s] ok    pairing works
+[48s] ok    shared-folder choice shown after pairing
+[51s] ok    laptop sees the phone online
+[51s] ok    phone sees the laptop online
+[54s] ok    laptop sent a file to the phone
+[54s] ok    file arrived on the phone intact size
+[54s] ok    phone shows it, with the time taken
+[62s] ok    laptop lists the phone's Downloads
+[63s] ok    laptop searches the phone's folders
+[64s] ok    laptop got a file from the phone, intact size
+[65s] ok    phone logs what it served
+[65s] ok    the laptop shows the phone's battery ("battery":100,"charging":true)
+[66s] ok    copied on the laptop: a notification with a Copy button (the default)
+[73s] ok    …Copy puts it on the phone's clipboard
+[74s] ok    …at once (55 ms), no repeated tapping
+[77s] ok    a link copied on the laptop: offered on the phone
+[85s] ok    …and its Open button opens the link
+[94s] ok    with asking off: straight onto the phone's clipboard
+[104s] ok    the phone sends what's copied
+[104s] ok    …and it's on the laptop's clipboard
+[110s] ok    paste from the laptop
+[111s] ok    laptop pastes from the phone while LAN Share is open there
+[111s] ok    …the phone's clipboard came over
+[115s] ok    …and says why not when it isn't open
+[117s] ok    Share → LAN Share with text puts it on the laptop's clipboard
+[117s] ok    …and the laptop offers Open for the link
+[130s] ok    copied on the phone: sent by itself when LAN Share opens
+[130s] ok    …and the laptop offers it (Copy button)
+[130s] ok    …without replacing the laptop's clipboard
+[130s] ok    …Copy on the laptop puts it there
+[137s] ok    …only once, not on every open
+[148s] ok    the tile opens a small window with what's copied and the devices
+[153s] ok    …in the middle of the screen
+[153s] ok    Send beside the laptop sends it
+[154s] ok    …and the window closes
+[154s] ok    …and the laptop shows it in its Copy box
+[154s] ok    …its clipboard untouched until Copy
+[154s] ok    LAN Share's notification has a “Send copied text” button
+[161s] note  couldn't swipe the notification away here; unlock check skipped
+[161s] ok    laptop sent a whole folder; layout kept on the phone
+[162s] ok    laptop made a new folder on the phone
+[166s] ok    phone asks before receiving
+[168s] ok    accepting on the phone
+[169s] ok    accepted file arrived
+[175s] ok    browsing off: laptop is told no
+[191s] ok    phone sent a whole folder; layout kept on the laptop
+[207s] ok    picked a folder on the laptop
+[208s] ok    phone sent a file to the laptop
+[208s] ok    file arrived on the laptop intact size
+[208s] ok    phone shows the time taken
+[231s] ok    cancel stops the transfer
+[232s] ok    cancel leaves nothing on the laptop
+[233s] ok    retry continues where it stopped (doesn't start over)
+[277s] ok    retry sends it again, intact size
+[284s] ok    history survives an app restart
+[289s] ok    paired with another phone using its code
+[292s] ok    file arrived on the other phone
+[292s] ok    paired laptop and phone appear as targets in the Share menu
+[292s] ok    Share → the laptop's target picks it without asking
+[294s] ok    …and the shared text is on that laptop
+[298s] ok    another phone paired with this one using the code
+[302s] ok    Browse on the main screen opens the laptop's folders
+[313s] ok    a folder of 40+ files: the Get button stays on screen
+[319s] ok    tap a laptop's file: fetched to open it
+[320s] ok    …and handed to a viewer (or a clear note if there's none)
+[320s] ok    opening doesn't fill Downloads
+[332s] ok    opening it again needs no download
+[345s] ok    phone browsed the laptop, ticked a file and got it
+[345s] ok    …copied from the opened file, not downloaded again
+[352s] ok    phone renamed: the laptop shows the new name
+[355s] ok    laptop renamed: the phone shows the new name
+[397s] ok    forgetting a laptop on the phone
+[414s] ok    settings offer 'stay reachable'
+[431s] ok    phone explains one-way (firewall) problem
+[432s] ok    laptop shows the firewall warning
+[437s] ok    receiving starts by itself after a phone restart
+[437s] skip  release check (signing key not set up yet)
+[443s] ok    Clear empties Recent activity
+[447s] ok    …and it stays empty after a restart
+[447s] ok    no crashes
+[447s] done: 0 failure(s)

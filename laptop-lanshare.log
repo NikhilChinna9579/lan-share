@@ -1,0 +1,46 @@
+2026/12/04 12:21:57 LAN Share dev started as "DESKTOP-NIKHIL" on 10.1.0.140:47900; window at http://127.0.0.1:39553/#t=dcc8fedc9a9ca33e66e121b2a50c8261a769004ba5aaf650
+2026/12/04 12:21:58 pairing open until 12:23:58
+2026/12/04 12:22:01 paired: Paired with sdk_gphone64_x86_64 It finds this laptop by itself from now on.
+2026/12/04 12:22:01 notify: Paired with sdk_gphone64_x86_64 — It will find this laptop by itself from now on.
+2026/12/04 12:22:04 online: sdk_gphone64_x86_64 is online 127.0.0.1
+2026/12/04 12:22:12 sent: Sent 1 file to sdk_gphone64_x86_64 test
+2026/12/04 12:22:21 received: Got Quarterly report.pdf from sdk_gphone64_x86_64 2.9 MB in 0.2 s · in Downloads
+2026/12/04 12:22:21 notify: Got Quarterly report.pdf — From sdk_gphone64_x86_64 · 2.9 MB in 0.2 s · in Downloads
+2026/12/04 12:22:23 clipboard: sent 16 characters to sdk_gphone64_x86_64
+2026/12/04 12:22:34 clipboard: sent 45 characters to sdk_gphone64_x86_64
+2026/12/04 12:22:51 clipboard: sent 16 characters to sdk_gphone64_x86_64
+2026/12/04 12:23:01 clipboard: 22 characters from sdk_gphone64_x86_64
+2026/12/04 12:23:01 notify: Copied from sdk_gphone64_x86_64 — Hello from the phone 📱 · paste with Ctrl+V
+2026/12/04 12:23:01 clipboard: 22 characters from sdk_gphone64_x86_64, offered (click to copy)
+2026/12/04 12:23:01 notify: Copied on sdk_gphone64_x86_64 — Hello from the phone 📱 · click to copy
+2026/12/04 12:23:14 clipboard: 26 characters from sdk_gphone64_x86_64 (a link)
+2026/12/04 12:23:14 notify: Link from sdk_gphone64_x86_64 · copied — https://example.com/shared · click to open
+2026/12/04 12:23:27 clipboard: 24 characters from sdk_gphone64_x86_64, offered (click to copy)
+2026/12/04 12:23:27 notify: Copied on sdk_gphone64_x86_64 — Copied on the phone 4417 · click to copy
+2026/12/04 12:23:28 clipboard: copied what a phone offered
+2026/12/04 12:23:29 offline: sdk_gphone64_x86_64 went offline 
+2026/12/04 12:23:35 online: sdk_gphone64_x86_64 is online 127.0.0.1
+2026/12/04 12:23:51 clipboard: 14 characters from sdk_gphone64_x86_64, offered (click to copy)
+2026/12/04 12:23:51 notify: Copied on sdk_gphone64_x86_64 — Tile copy 5150 · click to copy
+2026/12/04 12:23:59 sent: Sent 2 files to sdk_gphone64_x86_64 test
+2026/12/04 12:24:02 clipboard: 14 characters from sdk_gphone64_x86_64, offered (click to copy)
+2026/12/04 12:24:02 notify: Copied on sdk_gphone64_x86_64 — Tile copy 5150 · click to copy
+2026/12/04 12:24:06 sent: Sent 1 file to sdk_gphone64_x86_64 test
+2026/12/04 12:24:29 received: Received a.jpg From sdk_gphone64_x86_64 · 98 KB in under 0.1 s · in Downloads
+2026/12/04 12:24:29 received: Received b.jpg From sdk_gphone64_x86_64 · 98 KB in under 0.1 s · in Downloads
+2026/12/04 12:24:29 received: Received c.jpg From sdk_gphone64_x86_64 · 98 KB in under 0.1 s · in Downloads
+2026/12/04 12:24:29 notify: Received 3 files — From sdk_gphone64_x86_64 · 293 KB in under 0.1 s · in Downloads
+2026/12/04 12:24:46 received: Received IMG_2041.jpg From sdk_gphone64_x86_64 · 2.0 MB in 0.5 s · in Pictures
+2026/12/04 12:24:46 notify: Received IMG_2041.jpg — From sdk_gphone64_x86_64 · 2.0 MB in 0.5 s · in Pictures
+2026/12/04 12:25:09 error: Receiving from sdk_gphone64_x86_64 failed receiving Big video.mp4: unexpected EOF
+2026/12/04 12:25:55 received: Received Big video.mp4 From sdk_gphone64_x86_64 · 200.0 MB in 44 s · in Downloads
+2026/12/04 12:25:55 notify: Received Big video.mp4 — From sdk_gphone64_x86_64 · 200.0 MB in 44 s · in Downloads
+2026/12/04 12:26:11 clipboard: 18 characters from sdk_gphone64_x86_64
+2026/12/04 12:26:11 notify: Copied from sdk_gphone64_x86_64 — direct-share-check · paste with Ctrl+V
+2026/12/04 12:26:35 sent: sdk_gphone64_x86_64 got Plan.pdf From Documents · 49 KB in under 0.1 s
+2026/12/04 12:27:10 info: Renamed this laptop to NIKHIL-PC Phones see the new name from now on.
+2026/12/04 12:27:13 info: Renamed this laptop to DESKTOP-NIKHIL Phones see the new name from now on.
+2026/12/04 12:28:22 LAN Share dev started as "DESKTOP-NIKHIL" on 10.1.0.140:47900; window at http://127.0.0.1:44041/#t=2a7881a67f88b2d090c18a46bd48f7c3ff91d547cf764759
+2026/12/04 12:28:22 online: sdk_gphone64_x86_64 is online 127.0.0.1
+2026/12/04 12:28:29 error: sdk_gphone64_x86_64 can't connect to this laptop Windows Firewall is probably blocking LAN Share. Open Settings → Allow through firewall.
+2026/12/04 12:28:40 offline: sdk_gphone64_x86_64 went offline 
