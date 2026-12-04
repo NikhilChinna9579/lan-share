@@ -236,6 +236,13 @@ until_ok 10 "A shell settings get secure sysui_qs_tiles | grep -q ClipTile" || l
 # Android delivers a tile's tap only while Quick Settings is open (as when a person taps it).
 A shell cmd statusbar expand-settings; sleep 3
 mark; A shell cmd statusbar click-tile $PKG/.ClipTile 2>&1 | head -2
+# A busy emulator's System UI can drop the tap (as a person's tap can be): tap again if
+# the tile never got it. The test is about what happens after the tap.
+if ! until_ok 8 "seen 'tile: send copied text'"; then
+  log "note  the tile tap wasn't delivered; tapping again"
+  shade_closed; sleep 1; A shell cmd statusbar expand-settings; sleep 3
+  A shell cmd statusbar click-tile $PKG/.ClipTile 2>&1 | head -2
+fi
 expect 15 'clip send: shown, [1-9][0-9]* device\(s\), 14 chars' "the tile opens a small window with what's copied and the devices"
 sleep 1; shot 06d-clip-send-window
 # In the middle of the screen (not a sheet from the bottom).
