@@ -29,7 +29,15 @@ echo "ok: own window 'LAN Share', $views WebView2 processes, no Edge"
 curl -s -X POST -H "X-Token: $tok" -H "Content-Type: application/json" -d '{}' "$base/api/cast/open" > /dev/null
 wait_for "window: LAN Share · phone screen open (webview2)"
 sleep 3
-casts=$(ps "Add-Type -Namespace W -Name U -MemberDefinition '[DllImport(\"user32.dll\", CharSet=CharSet.Unicode)] public static extern System.IntPtr FindWindow(string c, string t);'; \$t = 'LAN Share ' + [char]0x00B7 + ' phone screen'; [int]([W.U]::FindWindow(\$null, \$t) -ne [System.IntPtr]::Zero)")
+cat > "$out/findwin.ps1" <<'PS'
+param([string]$title)
+Add-Type -Namespace W -Name U -MemberDefinition '[DllImport("user32.dll", CharSet=CharSet.Unicode)] public static extern System.IntPtr FindWindow(string c, string t);'
+if ($title -eq 'cast') { $title = 'LAN Share ' + [char]0x00B7 + ' phone screen' }
+if ([W.U]::FindWindow($null, $title) -ne [System.IntPtr]::Zero) { '1' } else { '0' }
+PS
+findwin() { powershell -NoProfile -NonInteractive -ExecutionPolicy Bypass -File "$(cygpath -w "$out/findwin.ps1")" "$1" | tr -d '\r'; }
+[ "$(findwin 'LAN Share')" = "1" ] || fail "window search itself doesn't work (main window not found)"
+casts=$(findwin cast)
 [ "$casts" = "1" ] || fail "the cast window isn't there"
 echo "ok: cast viewer window open"
 
