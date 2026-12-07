@@ -87,7 +87,7 @@ type clipNote struct {
 	Chars  int       `json:"chars"`
 	At     time.Time `json:"at"`
 	// Offered: not put on the clipboard yet; Copy (notification or window) does.
-	Offered bool `json:"offered,omitempty"`
+	Offered bool   `json:"offered,omitempty"`
 	Link    string `json:"link,omitempty"` // a web link in it: Open shows it in the browser
 }
 
@@ -560,6 +560,7 @@ func (a *app) answer(id string, ok bool) error {
 }
 
 func (a *app) stop() {
+	closeOwnWindows()
 	stopTray()
 	close(a.stopTracker)
 	a.mu.Lock()
@@ -574,7 +575,9 @@ func (a *app) stop() {
 func (a *app) uiURL() string { return fmt.Sprintf("http://127.0.0.1:%d/#t=%s", a.apiPort, a.token) }
 
 // castURL is the viewer window for a phone's screen.
-func (a *app) castURL() string { return fmt.Sprintf("http://127.0.0.1:%d/cast#t=%s", a.apiPort, a.token) }
+func (a *app) castURL() string {
+	return fmt.Sprintf("http://127.0.0.1:%d/cast#t=%s", a.apiPort, a.token)
+}
 
 // showCastWindow opens the viewer when a phone starts casting (full screen, sound allowed).
 func (a *app) showCastWindow() {
@@ -588,6 +591,9 @@ func (a *app) showCastWindow() {
 }
 
 func (a *app) showWindow() {
+	if focusOwnWindow() { // LAN Share's own window is open: bring it forward
+		return
+	}
 	if a.hub.clients() > 0 {
 		a.hub.send("focus", "{}") // a window is already open: just bring it forward
 		return

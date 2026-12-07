@@ -18,10 +18,15 @@ func hasConsole() bool {
 	return err == nil && h != 0 && h != syscall.InvalidHandle
 }
 
-// openWindow shows the UI in a chromeless Microsoft Edge "app" window with its own
-// profile, so it looks and behaves like a normal app and doesn't touch the user's
-// browser. Edge ships with Windows 10 and 11; if it's missing, the default browser opens.
+// openWindow shows the UI in LAN Share's own window (WebView2, see webview_windows.go);
+// only if that can't run, in Edge's app window.
 func openWindow(url, dataDir string) error {
+	return mainWin.show(url, "LAN Share", 480, 820, false, func() error { return openEdgeWindow(url, dataDir) })
+}
+
+// openEdgeWindow is the old way, kept for PCs without WebView2: a chromeless Microsoft Edge
+// "app" window with its own profile. If Edge is missing too, the default browser opens.
+func openEdgeWindow(url, dataDir string) error {
 	for _, base := range []string{os.Getenv("ProgramFiles(x86)"), os.Getenv("ProgramFiles"), os.Getenv("LocalAppData")} {
 		if base == "" {
 			continue
@@ -39,11 +44,14 @@ func openWindow(url, dataDir string) error {
 	return exec.Command("rundll32", "url.dll,FileProtocolHandler", url).Start()
 }
 
-// openCastWindow shows a phone's screen in its own full-screen Edge window. Its own profile
-// makes it its own browser process, so sound may start without a click and closing it
-// leaves the main window alone. Esc leaves full screen; closing it keeps the cast going
-// until Stop.
+// openCastWindow shows a phone's screen in its own full-screen LAN Share window (sound may
+// start without a click). Esc leaves full screen; closing it keeps the cast going until Stop.
 func openCastWindow(url string) error {
+	return castWin.show(url, "LAN Share · phone screen", 1280, 760, true, func() error { return openEdgeCastWindow(url) })
+}
+
+// openEdgeCastWindow: the cast viewer in a full-screen Edge window (no WebView2 here).
+func openEdgeCastWindow(url string) error {
 	for _, base := range []string{os.Getenv("ProgramFiles(x86)"), os.Getenv("ProgramFiles"), os.Getenv("LocalAppData")} {
 		if base == "" {
 			continue

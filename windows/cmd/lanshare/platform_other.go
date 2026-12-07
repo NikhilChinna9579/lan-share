@@ -34,6 +34,8 @@ func pickFiles() ([]string, error) { return nil, errUnsupported }
 func pickFolder() (string, error)  { return "", errUnsupported }
 func allowFirewall() error         { return errUnsupported }
 func autostartEnabled() bool       { return false }
+func focusOwnWindow() bool         { return false }
+func closeOwnWindows()             {}
 func setAutostart(bool) error      { return errUnsupported }
 
 func openPath(p string, _ bool) error { return exec.Command("xdg-open", p).Start() }

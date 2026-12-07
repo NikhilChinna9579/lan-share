@@ -48,9 +48,19 @@ function show(big, small) {
 let barTimer = 0;
 function wake() { $("bar").classList.remove("hide"); clearTimeout(barTimer); barTimer = setTimeout(() => { if (stats.casting) $("bar").classList.add("hide"); }, 2500); }
 document.addEventListener("mousemove", wake);
-function toggleFull() { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(() => {}); }
+// In LAN Share's own window the window itself goes full screen (window.lanshareFullscreen);
+// in a browser, the page does.
+let fullOn = !!window.lanshareFullscreen; // LAN Share's cast window opens full screen
+async function setFull(on) {
+  if (window.lanshareFullscreen) { fullOn = await window.lanshareFullscreen(on); return; }
+  if (on) document.documentElement.requestFullscreen().catch(() => {}); else if (document.fullscreenElement) document.exitFullscreen();
+}
+function toggleFull() { setFull(window.lanshareFullscreen ? !fullOn : !document.fullscreenElement); }
 document.addEventListener("dblclick", toggleFull);
-document.addEventListener("keydown", (e) => { if (e.key === "f" || e.key === "F") toggleFull(); });
+document.addEventListener("keydown", (e) => {
+  if (e.key === "f" || e.key === "F" || e.key === "F11") { e.preventDefault(); toggleFull(); }
+  else if (e.key === "Escape") setFull(false);
+});
 $("fullBtn").onclick = toggleFull;
 $("stopBtn").onclick = () => post("/api/cast/stop");
 

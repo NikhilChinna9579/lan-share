@@ -23,3 +23,7 @@ Thumbs.db
 # Generated in CI by go-winres (icon and version info for the .exe)
 *.syso
 winres/
+
+# local only: module mirrors for sandboxes without proxy.golang.org
+go.work
+go.work.sum

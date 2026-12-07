@@ -133,6 +133,11 @@ jobs:
         if: always()
         shell: bash
         run: node windows/e2e/cast.js C:/lst/lanshare.exe C:/lst/fakephone.exe e2e-out-win/cast
+      - name: LAN Share's own window on real Windows (WebView2, not Edge)
+        if: always()
+        shell: bash
+        timeout-minutes: 3
+        run: bash .github/scripts/windows-window-check.sh C:/lst/lanshare.exe e2e-out-win/window
       - name: Install and uninstall on real Windows
         shell: bash
         timeout-minutes: 3
