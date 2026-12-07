@@ -29,7 +29,7 @@ echo "ok: own window 'LAN Share', $views WebView2 processes, no Edge"
 curl -s -X POST -H "X-Token: $tok" -H "Content-Type: application/json" -d '{}' "$base/api/cast/open" > /dev/null
 wait_for "window: LAN Share · phone screen open (webview2)"
 sleep 3
-casts=$(ps "Add-Type -Namespace W -Name U -MemberDefinition '[DllImport(\"user32.dll\", CharSet=CharSet.Unicode)] public static extern System.IntPtr FindWindow(string c, string t);'; [int]([W.U]::FindWindow(\$null, 'LAN Share · phone screen') -ne [System.IntPtr]::Zero)")
+casts=$(ps "Add-Type -Namespace W -Name U -MemberDefinition '[DllImport(\"user32.dll\", CharSet=CharSet.Unicode)] public static extern System.IntPtr FindWindow(string c, string t);'; \$t = 'LAN Share ' + [char]0x00B7 + ' phone screen'; [int]([W.U]::FindWindow(\$null, \$t) -ne [System.IntPtr]::Zero)")
 [ "$casts" = "1" ] || fail "the cast window isn't there"
 echo "ok: cast viewer window open"
 
